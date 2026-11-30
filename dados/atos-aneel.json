@@ -182,6 +182,73 @@
           "resumo": "Regulamenta o faturamento e a prestação de informações do Encargo Complementar de Recursos (ECR), que reduz benefícios tarifários custeados pela CDE. As distribuidoras terão regime transitório de faturamento de janeiro a junho de 2027; o ONS deverá considerar o ECR nos benefícios incidentes sobre a TUST desde o início da vigência do mecanismo, sem postergação pelo prazo de adaptação de dados. A metodologia do Fator ECR, o Teto da CDE e a operacionalização definitiva pela CCEE serão regulamentados posteriormente. Vigente desde a publicação em 23/11/2026. Processo ANEEL nº 48500.022172/2026-77. DOU nº 219, Seção 1, p. 132. Aplicável aos benefícios tarifários abrangidos pelo ECR."
         }
       ]
+    },
+    "2026-11-25": {
+      "data": "2026-11-25",
+      "executado_em": null,
+      "status": "registro_editorial_fontes_verificadas",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retrospectiva em 30/11/2026. Datas correspondem às publicações oficiais ou comunicações institucionais identificadas; não representam varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "ANEEL · Aviso de Homologação e Adjudicação · Leilão nº 2/2026 (LRCAP)",
+          "url": "https://juridicoempauta.com.br/materia/1383062-aviso-de-homologacao-e-adjudicacao-diretoria-colegiada-agencia-nacional-de-energia",
+          "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-homologacao-e-adjudicacao-746194916",
+          "fonte_complementar": "https://www.ccee.org.br/documents/80415/37683754/InfoPLD_Diario27112026.pdf/4b3c5760-e48b-e0df-4734-f3c19279a53f",
+          "publicado_leis_org": null,
+          "data_dou": "2026-11-25",
+          "ativos": [
+            "ANEEL",
+            "LRCAP",
+            "Geração"
+          ],
+          "status": "publicacao_dou_espelho_confirmada_ccee",
+          "resumo": "Homologação parcial do resultado e adjudicação dos objetos do Leilão nº 2/2026 aos consórcios ION. Processo nº 48500.032821/2025-67. DOU de 25/11/2026, edição 221, Seção 3, p. 80. Inteiro teor em espelho do DOU, com publicação corroborada pelo InfoPLD Diário da CCEE de 27/11."
+        },
+        {
+          "titulo": "ANEEL · Resultado da CP nº 08/2026 · Ajustes do CUST",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-regras-para-ajuste-de-contratos-de-uso-do-sistema-de-transmissao",
+          "publicado_leis_org": null,
+          "data_dou": null,
+          "data_decisao": "2026-11-24",
+          "data_publicacao_institucional": "2026-11-25",
+          "ativos": [
+            "ANEEL",
+            "Geração",
+            "Transmissão"
+          ],
+          "status": "deliberacao_confirmada_fonte_institucional",
+          "resumo": "Em 24/11, a Diretoria aprovou regras para ajuste do início de execução do CUST de empreendimentos enquadrados na MP nº 1.212/2024 e na Lei nº 15.269/2025. A regulamentação contempla garantias, pedidos de antecipação e postergação e tratamento de créditos de EUST. Regra de transição: 15 dias a partir da publicação da resolução para apresentação dos pedidos ao ONS. Processo nº 48500.009874/2026-65. Comunicação oficial de 25/11; publicação e número da REN ainda não confirmados."
+        }
+      ]
+    },
+    "2026-11-27": {
+      "data": "2026-11-27",
+      "executado_em": null,
+      "status": "registro_editorial_fontes_verificadas",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retrospectiva em 30/11/2026. Datas correspondem às publicações oficiais ou comunicações institucionais identificadas; não representam varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "ANP · Aprovação de consulta pública para revisão da Resolução nº 52/2015",
+          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/revisao-da-norma-de-instalacoes-de-movimentacao-de-produtos-sera-tema-de-consulta-e-audiencia-publicas",
+          "publicado_leis_org": null,
+          "data_dou": null,
+          "data_decisao": "2026-11-27",
+          "data_publicacao_institucional": "2026-11-27",
+          "ativos": [
+            "ANP",
+            "Gás natural",
+            "Infraestrutura"
+          ],
+          "status": "deliberacao_confirmada_fonte_institucional",
+          "resumo": "A Diretoria aprovou a realização de consulta pública de 45 dias e audiência pública, bem como o relatório de AIR, para revisão das regras aplicáveis às instalações de movimentação de produtos. A proposta abrange autorizações, planejamento integrado da infraestrutura de gás natural e biometano, investimentos em gasodutos e acesso de terceiros. Número e datas de abertura e encerramento da consulta ainda não confirmados. Comunicação oficial de 27/11."
+        }
+      ]
     }
   },
   "ultimo_status": "inconclusivo",
