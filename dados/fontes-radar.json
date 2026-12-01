@@ -499,7 +499,8 @@
     "Não incluir a seção Agenda e ações ou blocos equivalentes de calendário e recomendações internas nas próximas edições, salvo pedido expresso do usuário. Preservar prazos pertinentes nas próprias notícias e no acompanhamento de processos.",
     "Título fixo da seção 02: Atos e decisões publicados. Não utilizar expressões como 'até o corte da edição', 'até o fechamento' ou semelhantes no texto editorial visível; manter datas de referência e registros técnicos de coleta quando necessários. Não duplicar notícias entre seções do Radar. Cada notícia deve permanecer em sua seção mais adequada; somente temas classificados como Prioridade alta podem reaparecer quando necessário, preferencialmente com informação complementar e sem duplicar sinalização. Preservar os registros próprios de processos e o histórico oficial de Atos do Dia.",
     "Atos do Dia: aplicar seleção estrita de materialidade para o CORE. Publicar atos verificáveis que tratem diretamente da Diamante ou dos seus ativos (outorgas, licenciamento, penalidades operacionais, CVU, contratos, receita, capacidade, obrigações e operação), ou normas/consultas formalizadas com pertinência concreta à geração termelétrica, à comercialização de energia ou gás e aos processos efetivamente acompanhados pelo CORE. Excluir menções nominais sem conteúdo regulatório material, resultados de terceiros sem vínculo comprovado, regras de segmentos ou regimes especiais não demonstrados como pertinentes, notícias genéricas e anúncios sem ato ou decisão formal relevante. O fato de o tema envolver energia, transmissão ou gás não basta. Casos setoriais sem nexo concreto permanecem fora de Atos do Dia; não presumir impactos. Preservar atos históricos materiais e não criar datas vazias.",
-    "CP ANP 25/2026 retirada do acompanhamento ativo em 01/12/2026 por decisão editorial do CORE, que informou não pretender contribuir. Não reinserir sem nova orientação ou fato material pertinente. Preservar registros históricos."
+    "CP ANP 25/2026 retirada do acompanhamento ativo em 01/12/2026 por decisão editorial do CORE, que informou não pretender contribuir. Não reinserir sem nova orientação ou fato material pertinente. Preservar registros históricos.",
+    "Texto fixo de apresentação da capa: \"Principais movimentos regulatórios e de mercado da semana.\" Não acrescentar complementos."
   ],
   "historico_evidencias": [
     {
@@ -4090,7 +4091,8 @@
           "Revisão solicitada pelo CORE: CP MME 243 e CP ANEEL 39 em cards separados na capa; decisão STF/ADI 8050 transferida para Atos e decisões, preservada prioridade alta.",
           "Revisão solicitada pelo CORE: restaurados os quatro cards de acompanhamento de processos da edição anterior; todos os campos de status apresentados como 'Status: xxx' para preenchimento manual, preservando descrição e fontes.",
           "Revisão solicitada pelo CORE: ícones de prioridade alta e relevância restritos à Capa e aos Atos e decisões publicados; removido ícone dos processos em acompanhamento; regra permanente atualizada.",
-          "Revisão solicitada pelo CORE: CP ANP 25/2026 retirada da edição por ausência de intenção de contribuição; não reinserir no acompanhamento ativo sem nova orientação ou fato material."
+          "Revisão solicitada pelo CORE: CP ANP 25/2026 retirada da edição por ausência de intenção de contribuição; não reinserir no acompanhamento ativo sem nova orientação ou fato material.",
+          "Texto de apresentação da capa simplificado conforme orientação do CORE."
         ],
         "verificacoes": [
           "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
