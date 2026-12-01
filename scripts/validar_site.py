@@ -73,6 +73,12 @@ for page in PAGES:
             continue
         parts = urlsplit(raw)
         if parts.scheme in ("http", "https"):
+            if parts.hostname != "corediamante.github.io" or not parts.path.startswith("/radar-core-diamante/"):
+                continue
+            relative = unquote(parts.path.removeprefix("/radar-core-diamante/")) or "index.html"
+            dest = (ROOT / relative).resolve()
+            if not dest.is_relative_to(ROOT.resolve()) or not dest.is_file():
+                ERRORS.append(f"{page.relative_to(ROOT)}: link do próprio site ausente {raw}")
             continue
         if parts.scheme or raw.startswith("//"):
             WARNINGS.append(f"{page.name}: URL não convencional: {raw}")
@@ -84,10 +90,44 @@ for page in PAGES:
         ERRORS.append(f"{page.name}: tema compartilhado ausente")
     if page.name == "index.html" and "assets/core-theme.css" not in html:
         ERRORS.append("index.html: tema compartilhado ausente")
+    if page.name == "index.html":
+        for section, body in re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>', html, re.S):
+            if section not in {"capa", "atos"} and re.search(r'class="[^"]*core-(?:critical|relevant)(?:-icon)?\b', body):
+                ERRORS.append(f"index.html: ícone de prioridade fora da capa e dos atos ({section})")
+        if len(re.findall(r'<article class="highlight\b', html)) != 2:
+            ERRORS.append("index.html: a capa deve ter exatamente dois destaques")
+    if page.name != "atos.html":
+        menu = re.search(r'<nav class="edition-menu"[^>]*>(.*?)</nav>', html, re.S)
+        if menu:
+            current = re.findall(r'<a href="([^"]+)" aria-current="page"', menu.group(1))
+            expected = "/radar-core-diamante/" + ("" if page.name == "index.html" else "edicoes/" + page.name)
+            if len(current) != 1 or urlsplit(current[0]).path != expected:
+                (ERRORS if page.name == "index.html" else WARNINGS).append(f"{page.name}: menu não identifica a edição visualizada")
 
 for data in (ROOT / "dados").glob("*.json"):
     try:
-        json.loads(data.read_text(encoding="utf-8"))
+        parsed = json.loads(data.read_text(encoding="utf-8"))
+        if data.name == "atos-aneel.json":
+            if not isinstance(parsed.get("dias"), dict):
+                raise ValueError("Histórico sem mapa de datas")
+            seen = set()
+            for day, record in parsed["dias"].items():
+                from datetime import date
+                if date.fromisoformat(day).isoformat() != day or record.get("data") != day:
+                    raise ValueError(f"Data de ato inconsistente: {day}")
+                acts = record.get("atos")
+                if not isinstance(acts, list) or not acts:
+                    raise ValueError(f"Data sem atos: {day}")
+                for act in acts:
+                    url = act.get("url", "")
+                    if not act.get("titulo") or not act.get("resumo") or urlsplit(url).scheme != "https" or not urlsplit(url).netloc:
+                        raise ValueError(f"Ato sem título, resumo ou fonte HTTPS: {day}")
+                    identity = (day, act["titulo"].strip(), url)
+                    if identity in seen:
+                        raise ValueError(f"Ato duplicado: {act['titulo']}")
+                    seen.add(identity)
+                    if act.get("data_dou") and act["data_dou"] != day:
+                        raise ValueError(f"Data do DOU divergente: {day}")
     except Exception as exc:
         ERRORS.append(f"{data.name}: JSON inválido: {exc}")
 

@@ -46,33 +46,53 @@ label{color:#e5a767}
 <header><div class="top"><div><small>DIAMANTE GERAÇÃO DE ENERGIA · CORE</small><h1>Atos do Dia</h1><p>Publicações oficiais relacionadas ao Grupo Diamante e seus ativos</p></div><a href="./index.html">Voltar ao Radar CORE</a></div></header>
 <main><div class="panel"><div class="controls"><div><label for="dia">Data da publicação</label><select id="dia" aria-label="Data da coleta"><option>Carregando...</option></select></div><div><strong>Ativos monitorados</strong><div>Diamante · CTJL · Pecém I/II · Itaqui</div></div></div><div id="estado" class="status" role="status">Consultando o histórico...</div><div id="cobertura" class="status warn" hidden></div></div><div id="resultados" aria-live="polite"></div><div class="foot">Publicações organizadas pela data oficial. Consulte a íntegra na fonte indicada. Referências em sites de reprodução são identificadas como fontes secundárias.</div></main>
 <script>
-const select=document.getElementById('dia'),estado=document.getElementById('estado'),area=document.getElementById('resultados');
-const node=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
-function render(day){
- area.replaceChildren();const d=window.dias[day];if(!d)return;
- const count=d.atos?.length||0;
- estado.textContent='Publicação: '+day.split('-').reverse().join('/')+' | Atos cadastrados: '+count;
- if(!count){area.append(node('div','empty','Nenhum ato cadastrado para esta data.'));return}
- for(const ato of d.atos){
-  const card=node('article','item');card.append(node('div','status','PUBLICAÇÃO · '+(ato.data_dou||day).split('-').reverse().join('/')),node('h3','',ato.titulo));
-  for(const t of ato.ativos||[])card.append(node('span','tag',t));
-  card.append(node('p','',ato.resumo||'Conferir íntegra e anexos.'));
-  if(/^https:\/\//.test(ato.url||'')){const a=node('a','','Consultar fonte');a.href=ato.url;a.target='_blank';a.rel='noopener noreferrer';card.append(a)}
-  area.append(card)
+(() => {
+ const select=document.getElementById('dia'),estado=document.getElementById('estado'),area=document.getElementById('resultados'),cobertura=document.getElementById('cobertura');
+ const node=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+ const formatDate=d=>d.split('-').reverse().join('/');
+ const datePattern=/^\d{4}-\d{2}-\d{2}$/;
+ let dias={};
+ function render(day){
+  area.replaceChildren();const d=dias[day];if(!d)return;
+  estado.textContent='Publicação: '+formatDate(day)+' | Atos cadastrados: '+d.atos.length;
+  for(const ato of d.atos){
+   const card=node('article','item');
+   card.append(node('div','status','PUBLICAÇÃO · '+formatDate(datePattern.test(ato.data_dou||'')?ato.data_dou:day)),node('h3','',ato.titulo));
+   for(const t of Array.isArray(ato.ativos)?ato.ativos:[])card.append(node('span','tag',String(t)));
+   card.append(node('p','',ato.resumo||'Conferir íntegra e anexos.'));
+   for(const [url,label] of [[ato.url,'Consultar fonte'],[ato.fonte_complementar,'Fonte complementar']]){
+    if(typeof url!=='string')continue;
+    try {const dest=new URL(url);if(dest.protocol!=='https:')continue;const a=node('a','',label);a.href=dest.href;a.target='_blank';a.rel='noopener noreferrer';if(label!=='Consultar fonte')a.style.marginLeft='16px';card.append(a)} catch {}
+   }
+   area.append(card);
+  }
  }
-}
-fetch('./dados/atos-aneel.json?atualizacao='+Math.floor(Date.now()/300000),{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{
- const cobertura=document.getElementById('cobertura');
- const ultima=data.ultima_execucao?new Date(data.ultima_execucao):null;
- const quando=ultima&&!Number.isNaN(ultima.getTime())?ultima.toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}):'não registrada';
- const st=String(data.ultimo_status||'não informado');
- if(!['sucesso','validado','coleta_validada'].includes(st)||!ultima||Date.now()-ultima.getTime()>48*3600*1000){
-  cobertura.hidden=false;
-  cobertura.textContent='Cobertura automática: '+st+' · Última execução: '+quando+'. Os registros editoriais podem ser mais recentes. A ausência de um ato nesta lista não comprova ausência de publicação.';
+ async function load(){
+  select.disabled=true;area.replaceChildren();estado.textContent='Consultando o histórico...';cobertura.hidden=true;
+  const controller=typeof AbortController==='function'?new AbortController():null;
+  const timer=controller?setTimeout(()=>controller.abort(),12000):null;
+  try{
+   const response=await fetch('./dados/atos-aneel.json?atualizacao='+Math.floor(Date.now()/300000),{cache:'no-store',...(controller?{signal:controller.signal}:{})});
+   if(!response.ok)throw Error('HTTP '+response.status);
+   const data=await response.json();
+   if(!data.dias||typeof data.dias!=='object'||Array.isArray(data.dias))throw Error('Formato de histórico inválido');
+   dias=Object.fromEntries(Object.entries(data.dias).filter(([key,d])=>datePattern.test(key)&&d&&Array.isArray(d.atos)&&d.atos.length&&d.atos.every(a=>a&&typeof a.titulo==='string')));
+   const ultima=data.ultima_execucao?new Date(data.ultima_execucao):null;
+   const validDate=ultima&&!Number.isNaN(ultima.getTime());
+   const quando=validDate?ultima.toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}):'não registrada';
+   const st=String(data.ultimo_status||'não informado');
+   if(!['sucesso','validado','coleta_validada'].includes(st)||!validDate||Date.now()-ultima.getTime()>48*3600*1000){
+    cobertura.hidden=false;cobertura.textContent='Cobertura automática: '+st+' · Última execução: '+quando+'. Os registros editoriais podem ser mais recentes. A ausência de um ato nesta lista não comprova ausência de publicação.';
+   }
+   const dates=Object.keys(dias).sort().reverse();select.replaceChildren();
+   if(!dates.length){estado.textContent='Nenhum ato cadastrado.';select.append(node('option','','Sem registros'));return}
+   for(const d of dates){const opt=node('option','',formatDate(d));opt.value=d;select.append(opt)}
+   select.disabled=false;render(select.value);
+  }catch(err){
+   select.replaceChildren(node('option','','Indisponível'));estado.textContent='Não foi possível carregar os atos. Tente novamente.';
+   const retry=node('button','btn','Tentar novamente');retry.type='button';retry.addEventListener('click',load,{once:true});area.append(retry);
+  }finally{if(timer!==null)clearTimeout(timer)}
  }
- window.dias=data.dias||{};const dates=Object.keys(window.dias).filter(key => window.dias[key].atos?.length).sort().reverse();select.replaceChildren();
- if(!dates.length){estado.textContent='Ainda não há coletas registradas.';return}
- for(const d of dates){const opt=node('option','',d.split('-').reverse().join('/'));opt.value=d;select.append(opt)}
- select.addEventListener('change',()=>render(select.value));render(dates[0])
-}).catch(err=>{select.replaceChildren();estado.textContent='Não foi possível carregar as edições dos atos: '+err.message});
+ select.addEventListener('change',()=>render(select.value));load();
+})();
 </script></body></html>
