@@ -3690,6 +3690,57 @@
       "edicao": "2026-12-01",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.dcide.com.br/produtos/pool-denergia/"
+    },
+    {
+      "id": "EVID-20261201-EAR-CSV",
+      "fonte_id": "F001",
+      "url_documento": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+      "titulo": "EAR_DIARIO_SUBSISTEMA_2026 (1).csv",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-11-29",
+      "data_referencia_fim": "2026-11-29",
+      "coletado_em": "2026-12-01",
+      "unidade": "% EARmáx",
+      "valor_ou_resumo": "SE 57,2020; S 82,0012; NE 58,5105; N 50,7975",
+      "status_validacao": "validado_arquivo_oficial_fornecido",
+      "metodo": "CSV oficial fornecido pelo usuário; leitura de 1332 registros, quatro subsistemas em 29/11 (máxima data). Campo ear_verif_subsistema_percentual; arredondamento a duas casas no painel.",
+      "edicao": "2026-12-01",
+      "substitui_id": "EVID-20261201-EAR",
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema"
+    },
+    {
+      "id": "EVID-20261201-COAL-ICE",
+      "fonte_id": "F026",
+      "url_documento": "https://www.ice.com/products/1137/globalCOAL-Newcastle-Coal-Futures/data?marketId=5659595",
+      "titulo": "ICE Newcastle Dec26 último negócio",
+      "data_publicacao": "2026-11-30",
+      "data_referencia_inicio": "2026-11-30",
+      "data_referencia_fim": "2026-11-30",
+      "coletado_em": "2026-12-01",
+      "unidade": "US$/t",
+      "valor_ou_resumo": "156,45",
+      "status_validacao": "validado_fonte_primaria",
+      "metodo": "Tabela indexada da ICE: Dec26 Last 156.450, Time(GMT) 30/11/2026 14:47, volume 49, snapshot 30/11 12:58:51 ET, atraso mínimo de 15 minutos. Não é ajuste.",
+      "edicao": "2026-12-01",
+      "substitui_id": "EVID-20261201-COAL",
+      "fonte_url_na_coleta": "https://www.ice.com/products/1137/globalCOAL-Newcastle-Coal-Futures/data?marketId=5310550&span=1"
+    },
+    {
+      "id": "EVID-20261201-FORWARD-RECONF",
+      "fonte_id": "F018",
+      "url_documento": "https://www.dcide.com.br/wp-content/uploads/2026/11/Boletim-Semanal-Semana-48.pdf",
+      "titulo": "Dcide semana 48 reconferida",
+      "data_publicacao": "2026-11-25",
+      "data_referencia_inicio": "2026-11-23",
+      "data_referencia_fim": "2026-11-23",
+      "coletado_em": "2026-12-01",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": "123,86; 224,53; 151,44; 251,96",
+      "status_validacao": "validado_ultimo_disponivel",
+      "metodo": "Boletim diretamente vinculado na página oficial da Dcide em 01/12. Semana 49 não localizada; endpoint Denergia inacessível.",
+      "edicao": "2026-12-01",
+      "substitui_id": "EVID-20261201-FORWARD",
+      "fonte_url_na_coleta": "https://www.dcide.com.br/produtos/pool-denergia/"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -3876,8 +3927,8 @@
   },
   "validacao_operacional": {
     "data": "2026-12-01",
-    "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; nível inicial EAR 27/11; Henry 24/11, Brent 27/11, Newcastle 30/11 fonte complementar.",
-    "curva_forward": "Último boletim Dcide localizado: semana 48, base 23/11 publicado 25/11. Não localizado semana 49.",
+    "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
+    "curva_forward": "Boletim Dcide semana 48 (base 23/11 publicado 25/11) reconferido diretamente na página oficial em 01/12; semana 49 não localizada.",
     "regulacao": "STF/ADI 8050 (decisão atribuída), ANP 25 prazo 02/12, MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release.",
     "processos": "Mantidos CER CTJL e TCU 005.914/2026-4 e 008.289/2025-5. Não reintroduzido reequilíbrio excluído.",
     "ultima_edicao": {
@@ -3887,11 +3938,10 @@
       "lacunas": [
         "Inteiro teor da decisão do STF não extraído no portal; resultado atribuído a cobertura especializada e cadastro da ADI confirmado.",
         "DOU/Leis.org e dados de pauta ANEEL não extraídos integralmente; não inferir ausência de atos.",
-        "EAR diário mais recente: CSV indisponível, usado nível inicial PMO 27/11.",
-        "Forward semana 49 não localizada; preservado boletim semana 48 de 25/11.",
-        "Newcastle: preço histórico de 30/11 por Investing; ajuste oficial ICE não confirmado.",
         "TCU 005.914/2026-4 prazo de 11/12 informado pelo CORE, sem confirmação documental nova; execução CCEE do CER ainda não confirmada.",
-        "Status interno da contribuição ao POTEE não revalidado nesta edição."
+        "Status interno da contribuição ao POTEE não revalidado nesta edição.",
+        "Forward semana 49 não localizada; boletim oficial semana 48 reconferido em 01/12.",
+        "Newcastle: último negócio diretamente confirmado pela ICE; preço de ajuste não apurado."
       ],
       "noticias_novas_materiais": true,
       "revisao_mercado_em": "2026-12-01",
@@ -3907,6 +3957,15 @@
           "CP MME 239/2026",
           "CCEE 933/26"
         ]
+      },
+      "reconferencia_mercado": {
+        "data": "2026-12-01",
+        "confirmados": [
+          "EAR observado CSV ONS 29/11 (arquivo fornecido)",
+          "Newcastle Dec26 ICE último negócio 30/11",
+          "Dcide boletim oficial semana 48, última publicação localizada"
+        ],
+        "pendencia": "Semana 49 da Dcide ainda não localizada."
       }
     }
   },
