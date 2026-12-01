@@ -4035,7 +4035,7 @@
     "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
     "curva_forward": "Boletim Dcide semana 48 (base 23/11 publicado 25/11) reconferido diretamente na página oficial em 01/12; semana 49 não localizada.",
     "regulacao": "STF/ADI 8050 (decisão atribuída), ANP 25 prazo 02/12, MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11. CP ANEEL 39/2026: resultado pautado no item 47 da 24ª RPO de 01/12.",
-    "processos": "Mantidos CER CTJL e TCU 005.914/2026-4 e 008.289/2025-5. Não reintroduzido reequilíbrio excluído.",
+    "processos": "Quatro cards de acompanhamento preservados conforme seleção do CORE: contribuições às consultas públicas, reajuste da RF do CER, TCU 005.914/2026-4 e TCU 008.289/2025-5. Status visíveis como placeholders para preenchimento manual solicitado em 01/12. Registros históricos de andamento preservados; processo de reequilíbrio continua excluído.",
     "ultima_edicao": {
       "edicao": "2026-12-01",
       "corte": "2026-12-01",
@@ -4088,7 +4088,8 @@
           "Revisão da redação técnica e prazos",
           "Revisão solicitada pelo CORE: CP ANP 25/2026 movida para Atos e decisões sem sinalização; CP MME 243/2026 deslocada para a capa, preservando classificação Relevante.",
           "CP ANEEL 39/2026 acrescentada ao segundo destaque da capa junto à CP MME 243/2026; resultado pautado para 01/12, sem confirmação de deliberação.",
-          "Revisão solicitada pelo CORE: CP MME 243 e CP ANEEL 39 em cards separados na capa; decisão STF/ADI 8050 transferida para Atos e decisões, preservada prioridade alta."
+          "Revisão solicitada pelo CORE: CP MME 243 e CP ANEEL 39 em cards separados na capa; decisão STF/ADI 8050 transferida para Atos e decisões, preservada prioridade alta.",
+          "Revisão solicitada pelo CORE: restaurados os quatro cards de acompanhamento de processos da edição anterior; todos os campos de status apresentados como 'Status: xxx' para preenchimento manual, preservando descrição e fontes."
         ],
         "verificacoes": [
           "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
