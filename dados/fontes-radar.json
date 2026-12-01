@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "atualizado_em": "2026-12-01",
+  "atualizado_em": "2026-12-01T13:04:00-03:00",
   "repositorio": "COREDIAMANTE/radar-core-diamante",
   "descricao": "Cadastro canônico de fontes, metodologia e histórico de evidências do Radar CORE. Cadastro não equivale a validação dos valores publicados.",
   "fontes": [
@@ -216,7 +216,7 @@
       "tipo": "primaria",
       "acesso": "público sem login; GET retornou HTTP 200 e JSON success=true em 16/10/2026",
       "metodo": "GET endpoint_publico. Ler data.indices_curva_forward_por_data: data_base, data_publicacao, descricao_semana e tabela. Tabela possui convencional_trimestre, convencional_longo_prazo, incentivada_50_trimestre e incentivada_50_longo_prazo. Converter indice para decimal. SE; Trimestre M+1 a M+3 e Longo Prazo A+1 a A+4. Não chamar de preço médio geral nem de curva completa BBCE.",
-      "validacao": "Endpoint público revalidado em 24/11/2026: data-base 23/11, publicação 24/11, semana 48; quatro índices por tipo de energia e horizonte no SE/CO.",
+      "validacao": "Endpoint público revalidado em 01/12/2026: data-base 30/11, publicação 01/12, semana 49; convencional trimestre 126,85, convencional longo prazo 223,74, incentivada 50% trimestre 154,21 e incentivada 50% longo prazo 250,99 R$/MWh no SE/CO.",
       "endpoint_publico": "https://widget-api.denergia.com.br/indices-curva-forward"
     },
     {
@@ -3849,6 +3849,40 @@
       "edicao": "2026-12-01",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/assuntos/noticias/"
+    },
+    {
+      "id": "EVID-20261201-F022-ENDPOINT",
+      "fonte_id": "F022",
+      "url_documento": "https://widget-api.denergia.com.br/indices-curva-forward",
+      "titulo": "Denergia: índices públicos da curva forward — semana 49",
+      "data_publicacao": "2026-12-01",
+      "data_referencia_inicio": "2026-11-30",
+      "data_referencia_fim": "2026-11-30",
+      "coletado_em": "2026-12-01T13:04:00-03:00",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": "SE/CO: convencional trimestre 126,85; convencional longo prazo 223,74; incentivada 50% trimestre 154,21; incentivada 50% longo prazo 250,99. Semana de 30/11 a 06/12.",
+      "status_validacao": "validado_endpoint_publico",
+      "metodo": "GET no endpoint público F022; leitura de data_referencia, data_base, data_publicacao, semana e quatro campos da tabela. Trimestre M+1 a M+3; longo prazo A+1 a A+4. Índices por produto/horizonte, não preço médio universal nem curva completa BBCE.",
+      "edicao": "2026-12-01",
+      "substitui_id": "EVID-20261201-FORWARD-RECONF",
+      "fonte_url_na_coleta": "https://widget-api.denergia.com.br/indices-curva-forward"
+    },
+    {
+      "id": "EVID-20261201-CP39-AGENDA-1304",
+      "fonte_id": "F028",
+      "url_documento": "https://dadosabertos.aneel.gov.br/dataset/pautas-e-atas-das-reunioes-publicas-da-diretoria",
+      "titulo": "24ª RPO ANEEL: resultado da CP 39/2026 em pauta",
+      "data_publicacao": "2026-11-27",
+      "data_referencia_inicio": "2026-12-01",
+      "data_referencia_fim": "2026-12-01",
+      "coletado_em": "2026-12-01T13:04:00-03:00",
+      "unidade": null,
+      "valor_ou_resumo": "Processo 48500.028922/2026-14 no item 47 da pauta. No corte, página de acompanhamento ainda não apresentava decisão para o item 47; não foi tratado como norma vigente.",
+      "status_validacao": "pauta_validada_resultado_pendente",
+      "metodo": "Pauta oficial e página de acompanhamento consultadas; existência e objeto confirmados. Ausência de decisão publicada no corte registrada como pendência, sem inferir ausência de deliberação.",
+      "edicao": "2026-12-01",
+      "substitui_id": "EVID-20261201-CP39",
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/reunioes-publicas/calendario"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -3882,7 +3916,7 @@
       "Preservar layout e correções manuais",
       "Publicar e verificar workflow geral e comparar site ao commit; em falha preservar última edição válida e informar"
     ],
-    "ultima_coleta_completa": "2026-11-24T13:03:00-03:00",
+    "ultima_coleta_completa": "2026-12-01T13:04:00-03:00",
     "intervalo_dias": 7,
     "inicio": "2026-10-16",
     "nova_edicao_por_execucao": true,
@@ -4036,26 +4070,25 @@
   "validacao_operacional": {
     "data": "2026-12-01",
     "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
-    "curva_forward": "Boletim Dcide semana 48 (base 23/11 publicado 25/11) reconferido diretamente na página oficial em 01/12; semana 49 não localizada.",
+    "curva_forward": "F022/Denergia revalidado no endpoint público em 01/12: base 30/11, publicação 01/12, semana 49; quatro índices do SE/CO separados por tipo de energia e horizonte.",
     "regulacao": "STF/ADI 8050 (decisão atribuída), MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11. CP ANEEL 39/2026: resultado pautado no item 47 da 24ª RPO de 01/12. CP MME 239/2026: envio das contribuições confirmado pelo CORE.",
-    "processos": "Quatro cards de acompanhamento preservados conforme seleção do CORE: contribuições às consultas públicas, reajuste da RF do CER, TCU 005.914/2026-4 e TCU 008.289/2025-5. Status visíveis como placeholders para preenchimento manual solicitado em 01/12. Registros históricos de andamento preservados; processo de reequilíbrio continua excluído.",
+    "processos": "Quatro processos permanentes preservados: contribuições CP MME 239/ANEEL 37, reajuste da RF do CER, TCU 005.914/2026-4 e TCU 008.289/2025-5. Processo de reequilíbrio 48500.011033/2026-18 permanece excluído da análise ativa.",
     "ultima_edicao": {
       "edicao": "2026-12-01",
-      "corte": "2026-12-01",
-      "cobertura": "Revisão editorial e de mercado manual, fontes datadas, sem duplicidades temáticas; histórico e Atos do Dia preservados.",
+      "corte": "2026-12-01T13:04:00-03:00",
+      "cobertura": "Edição principal semanal com notícias materiais publicadas após o corte de 24/11; Insight CORE, Mercado, Monitor, Agenda, Ações e Processos permanentes revisados. PLD CCEE 01/12; média 24–30/11; CMO/CVU ONS 28/11–04/12; EAR observado 29/11; F022 base 30/11/publicação 01/12; combustíveis com data e produto identificados.",
       "lacunas": [
-        "Inteiro teor da decisão do STF não extraído no portal; resultado atribuído a cobertura especializada e cadastro da ADI confirmado.",
-        "DOU/Leis.org e dados de pauta ANEEL não extraídos integralmente; não inferir ausência de atos.",
-        "TCU 005.914/2026-4 prazo de 11/12 informado pelo CORE, sem confirmação documental nova; execução CCEE do CER ainda não confirmada.",
-        "Forward semana 49 não localizada; boletim oficial semana 48 reconferido em 01/12.",
-        "Newcastle: último negócio diretamente confirmado pela ICE; preço de ajuste não apurado.",
-        "Consulta direta ao DJe STF por digital.stf.jus.br/publico/publicacao/1060074 retornou 403. Atlas e imprensa corroboram decisão.",
-        "Formulários PB-MRV e PBCE não localizados diretamente; prazo e abertura anunciada confirmados pelo Ministério da Fazenda.",
-        "CP ANEEL 39/2026: resultado pautado para 01/12; página direta da reunião ANEEL retornou 403, pauta confirmada por reprodução Eutrópio; deliberação ainda não verificada."
+        "CP ANEEL 39/2026: item 47 pautado em 01/12; resultado não publicado na fonte consultada no corte. Não tratar como norma vigente.",
+        "Inteiro teor da decisão cautelar da ADI 8.050 não foi extraído no portal STF; processo e relator confirmados, resultado atribuído à cobertura especializada.",
+        "TCU 005.914/2026-4: prazo de 11/12 informado pelo CORE, sem confirmação documental nova.",
+        "Operacionalização CCEE do aditivo de receita fixa do CTJL ainda não confirmada.",
+        "Newcastle Dec26: último negócio ICE de 30/11 confirmado; preço de ajuste não apurado.",
+        "Henry Hub spot: última observação disponível 24/11; Brent spot: fechamento de 27/11 divulgado em 30/11.",
+        "Atos do Dia permanece independente; cadência, arquivo e conteúdo não foram alterados."
       ],
       "noticias_novas_materiais": true,
-      "revisao_mercado_em": "2026-12-01",
-      "revisao_regulatoria_em": "2026-12-01",
+      "revisao_mercado_em": "2026-12-01T13:04:00-03:00",
+      "revisao_regulatoria_em": "2026-12-01T13:04:00-03:00",
       "prioridades_editoriais": {
         "criticas": [
           "ADI 8050 / ERCAP-SAE"
@@ -4094,7 +4127,8 @@
           "Revisão solicitada pelo CORE: CP ANP 25/2026 retirada da edição por ausência de intenção de contribuição; não reinserir no acompanhamento ativo sem nova orientação ou fato material.",
           "Texto de apresentação da capa simplificado conforme orientação do CORE.",
           "CP MME 239/2026: contribuições enviadas, conforme confirmação do usuário em 01/12/2026.",
-          "Auditoria técnica: metadados de mercado corrigidos; menu das oito edições históricas reparado sem mudar conteúdo; tratamento de falhas no carregamento de Atos do Dia; verificações de links internos, JSON, ícones e testes de regressão; coletores rejeitam dados incompletos, duplicados, nomes/códigos incompatíveis e revisões distintas de CVU."
+          "Auditoria técnica: metadados de mercado corrigidos; menu das oito edições históricas reparado sem mudar conteúdo; tratamento de falhas no carregamento de Atos do Dia; verificações de links internos, JSON, ícones e testes de regressão; coletores rejeitam dados incompletos, duplicados, nomes/códigos incompatíveis e revisões distintas de CVU.",
+          "Fechamento 13h04: F022 semana 49 atualizado; Insight CORE, Agenda e Ações incluídos; processo permanente ABCS restaurado; CP 39 mantida como pauta com resultado pendente."
         ],
         "verificacoes": [
           "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
@@ -4103,18 +4137,20 @@
           "Histórico 24/11 existente preservado"
         ],
         "pendencias": [
-          "Forward semana 49 não localizada",
-          "Íntegra STF bloqueada",
-          "InfoPLD PDF excede limite de extração na reconferência; média anterior mantida",
-          "Cobertura DOU incompleta",
-          "Andamentos internos CER e TCU"
+          "CP ANEEL 39/2026: item 47 pautado em 01/12; resultado não publicado na fonte consultada no corte. Não tratar como norma vigente.",
+          "Inteiro teor da decisão cautelar da ADI 8.050 não foi extraído no portal STF; processo e relator confirmados, resultado atribuído à cobertura especializada.",
+          "TCU 005.914/2026-4: prazo de 11/12 informado pelo CORE, sem confirmação documental nova.",
+          "Operacionalização CCEE do aditivo de receita fixa do CTJL ainda não confirmada.",
+          "Newcastle Dec26: último negócio ICE de 30/11 confirmado; preço de ajuste não apurado.",
+          "Henry Hub spot: última observação disponível 24/11; Brent spot: fechamento de 27/11 divulgado em 30/11.",
+          "Atos do Dia permanece independente; cadência, arquivo e conteúdo não foram alterados."
         ]
       },
       "auditoria_tecnica": {
         "data": "2026-12-01",
-        "revisao": "12",
-        "validacoes": "ONS CVU, CMO e EAR confirmados nos logs da execução 46643709585; PLD CCEE HTTP 403 nessa execução; valores publicados preservados.",
-        "publicacao": "Validação final e publicação sujeitas ao resultado do workflow Pages.",
+        "revisao": "13",
+        "validacoes": "ONS CVU, CMO e EAR reconferidos; PLD CCEE preservado com evidência; F022 revalidado diretamente no endpoint público em 01/12.",
+        "publicacao": "Aguardando workflow Pages e verificação do HTML público.",
         "pendencias": [
           "Acesso CCEE/DOU/Leis.org sujeito a bloqueios externos.",
           "Revisar recursos anuais dos coletores na transição para 2027.",
