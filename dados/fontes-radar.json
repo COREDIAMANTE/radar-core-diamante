@@ -4036,7 +4036,7 @@
     "data": "2026-12-01",
     "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
     "curva_forward": "Boletim Dcide semana 48 (base 23/11 publicado 25/11) reconferido diretamente na página oficial em 01/12; semana 49 não localizada.",
-    "regulacao": "STF/ADI 8050 (decisão atribuída), MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11. CP ANEEL 39/2026: resultado pautado no item 47 da 24ª RPO de 01/12.",
+    "regulacao": "STF/ADI 8050 (decisão atribuída), MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11. CP ANEEL 39/2026: resultado pautado no item 47 da 24ª RPO de 01/12. CP MME 239/2026: envio das contribuições confirmado pelo CORE.",
     "processos": "Quatro cards de acompanhamento preservados conforme seleção do CORE: contribuições às consultas públicas, reajuste da RF do CER, TCU 005.914/2026-4 e TCU 008.289/2025-5. Status visíveis como placeholders para preenchimento manual solicitado em 01/12. Registros históricos de andamento preservados; processo de reequilíbrio continua excluído.",
     "ultima_edicao": {
       "edicao": "2026-12-01",
@@ -4046,7 +4046,6 @@
         "Inteiro teor da decisão do STF não extraído no portal; resultado atribuído a cobertura especializada e cadastro da ADI confirmado.",
         "DOU/Leis.org e dados de pauta ANEEL não extraídos integralmente; não inferir ausência de atos.",
         "TCU 005.914/2026-4 prazo de 11/12 informado pelo CORE, sem confirmação documental nova; execução CCEE do CER ainda não confirmada.",
-        "Status interno da contribuição ao POTEE não revalidado nesta edição.",
         "Forward semana 49 não localizada; boletim oficial semana 48 reconferido em 01/12.",
         "Newcastle: último negócio diretamente confirmado pela ICE; preço de ajuste não apurado.",
         "Consulta direta ao DJe STF por digital.stf.jus.br/publico/publicacao/1060074 retornou 403. Atlas e imprensa corroboram decisão.",
@@ -4092,7 +4091,8 @@
           "Revisão solicitada pelo CORE: restaurados os quatro cards de acompanhamento de processos da edição anterior; todos os campos de status apresentados como 'Status: xxx' para preenchimento manual, preservando descrição e fontes.",
           "Revisão solicitada pelo CORE: ícones de prioridade alta e relevância restritos à Capa e aos Atos e decisões publicados; removido ícone dos processos em acompanhamento; regra permanente atualizada.",
           "Revisão solicitada pelo CORE: CP ANP 25/2026 retirada da edição por ausência de intenção de contribuição; não reinserir no acompanhamento ativo sem nova orientação ou fato material.",
-          "Texto de apresentação da capa simplificado conforme orientação do CORE."
+          "Texto de apresentação da capa simplificado conforme orientação do CORE.",
+          "CP MME 239/2026: contribuições enviadas, conforme confirmação do usuário em 01/12/2026."
         ],
         "verificacoes": [
           "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
@@ -4105,7 +4105,7 @@
           "Íntegra STF bloqueada",
           "InfoPLD PDF excede limite de extração na reconferência; média anterior mantida",
           "Cobertura DOU incompleta",
-          "Andamentos internos CER, TCU e envio POTEE"
+          "Andamentos internos CER e TCU"
         ]
       }
     }
