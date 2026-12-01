@@ -230,7 +230,8 @@
       "status": "registro_editorial_fontes_verificadas",
       "candidatos_verificados": null,
       "avisos": [
-        "Inclusão editorial retrospectiva em 30/11/2026. Datas correspondem às publicações oficiais ou comunicações institucionais identificadas; não representam varredura integral do DOU."
+        "Inclusão editorial retrospectiva em 30/11/2026. Datas correspondem às publicações oficiais ou comunicações institucionais identificadas; não representam varredura integral do DOU.",
+        "Complemento editorial de 01/12/2026: Portarias SNTEP/MME 3.267 e 3.268, publicadas em 27/11 e corroboradas pelas comunicações oficiais de 30/11. Acesso direto ao DOU e Leis.org indisponível; cobertura de 30/11 e 01/12 não integral. Metadados da coleta automática preservados."
       ],
       "atos": [
         {
@@ -247,6 +248,40 @@
           ],
           "status": "deliberacao_confirmada_fonte_institucional",
           "resumo": "A Diretoria aprovou a realização de consulta pública de 45 dias e audiência pública, bem como o relatório de AIR, para revisão das regras aplicáveis às instalações de movimentação de produtos. A proposta abrange autorizações, planejamento integrado da infraestrutura de gás natural e biometano, investimentos em gasodutos e acesso de terceiros. Número e datas de abertura e encerramento da consulta ainda não confirmados. Comunicação oficial de 27/11."
+        },
+        {
+          "titulo": "Portaria SNTEP/MME nº 3.267, de 25 de novembro de 2026 · Prorrogação da CP 239/2026",
+          "url": "https://atlaspublico.com.br/regulacao/dou/portaria-sntep-mme-n-3-267-de-25-de-novembro-de-2026-951526",
+          "fonte_complementar": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-prorroga-consulta-publica-para-modernizar-diretrizes-do-plano-de-outorgas-de-transmissao-de-energia-eletrica",
+          "publicado_leis_org": null,
+          "data_dou": "2026-11-27",
+          "data_ato": "2026-11-25",
+          "data_publicacao_institucional": "2026-11-30",
+          "ativos": [
+            "MME",
+            "POTEE",
+            "Transmissão"
+          ],
+          "status": "publicacao_dou_espelho_confirmada_mme",
+          "resumo": "Altera a Portaria SNTEP/MME nº 3.256/2026, prorrogando o período de contribuições à CP MME nº 239/2026, sobre as diretrizes de elaboração do POTEE, até 10/12/2026, conforme comunicação oficial do MME de 30/11. Processo nº 48360.000364/2026-74. DOU de 27/11, edição 223, Seção 1 extra, p. 13; inteiro teor em espelho do DOU."
+        },
+        {
+          "titulo": "Portaria SNTEP/MME nº 3.268, de 26 de novembro de 2026 · CP 243/2026",
+          "url": "https://atlaspublico.com.br/regulacao/dou/portaria-sntep-mme-n-3-268-de-26-de-novembro-de-2026-951527",
+          "fonte_complementar": "https://www.gov.br/mme/pt-br/assuntos/noticias/novembro-26/mme-abre-consulta-publica-sobre-flexibilidade-operativa-do-sistema-interligado-nacional",
+          "url_consulta": "https://brasilparticipativo.presidencia.gov.br/processes/cpmme243",
+          "publicado_leis_org": null,
+          "data_dou": "2026-11-27",
+          "data_ato": "2026-11-26",
+          "data_publicacao_institucional": "2026-11-30",
+          "ativos": [
+            "MME",
+            "EPE",
+            "Geração",
+            "Flexibilidade operativa"
+          ],
+          "status": "publicacao_dou_espelho_confirmada_mme",
+          "resumo": "Abre a CP MME nº 243/2026 sobre metodologia e métricas de avaliação da flexibilidade operativa do SIN. Notas Técnicas nº 271/2026/DPOG/SNTEP e EPE/DEE/SGR/095/2026. Contribuições até 11/01/2027. A consulta aborda aspectos conceituais da flexibilidade, sem definir limites de risco ou novos critérios de garantia de suprimento nesta etapa. Processo nº 48340.004797/2026-37. DOU de 27/11, edição 223, Seção 1 extra, p. 13; inteiro teor em espelho, corroborado pelo MME e Brasil Participativo."
         }
       ]
     }
