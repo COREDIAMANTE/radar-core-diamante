@@ -3829,6 +3829,23 @@
       "edicao": "2026-12-01",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.ccee.org.br/web/guest/noticias"
+    },
+    {
+      "id": "EVID-20261201-CP39",
+      "fonte_id": "F015",
+      "url_documento": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-propoe-consulta-publica-para-adequar-contratos-de-geradoras-e-comercializadoras-a-reforma-tributaria",
+      "titulo": "CP ANEEL 39/2026: adequação dos contratos à reforma tributária",
+      "data_publicacao": "2026-10-20",
+      "data_referencia_inicio": "2026-10-21",
+      "data_referencia_fim": "2026-12-01",
+      "coletado_em": "2026-12-01",
+      "unidade": null,
+      "valor_ou_resumo": "Consulta encerrada em 30/10; resultado pautado no item 47 da 24ª RPO, processo 48500.028922/2026-14, relator Gentil Nogueira de Sá Júnior.",
+      "status_validacao": "objeto_oficial_pauta_reproduzida_resultado_pendente",
+      "metodo": "Comunicado oficial ANEEL; pauta reproduzida em https://eutrop.io/agencias/aneel/reuniao-diretoria/24a-reuniao-ordinaria-aneel-2026; página oficial da reunião https://www2.aneel.gov.br/aplicacoes_liferay/noticias_area/dsp_detalheNoticia.cfm?idAreaNoticia=425&idNoticia=14842 retornou HTTP 403.",
+      "edicao": "2026-12-01",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/assuntos/noticias/"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -4017,7 +4034,7 @@
     "data": "2026-12-01",
     "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
     "curva_forward": "Boletim Dcide semana 48 (base 23/11 publicado 25/11) reconferido diretamente na página oficial em 01/12; semana 49 não localizada.",
-    "regulacao": "STF/ADI 8050 (decisão atribuída), ANP 25 prazo 02/12, MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11.",
+    "regulacao": "STF/ADI 8050 (decisão atribuída), ANP 25 prazo 02/12, MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11. CP ANEEL 39/2026: resultado pautado no item 47 da 24ª RPO de 01/12.",
     "processos": "Mantidos CER CTJL e TCU 005.914/2026-4 e 008.289/2025-5. Não reintroduzido reequilíbrio excluído.",
     "ultima_edicao": {
       "edicao": "2026-12-01",
@@ -4031,7 +4048,8 @@
         "Forward semana 49 não localizada; boletim oficial semana 48 reconferido em 01/12.",
         "Newcastle: último negócio diretamente confirmado pela ICE; preço de ajuste não apurado.",
         "Consulta direta ao DJe STF por digital.stf.jus.br/publico/publicacao/1060074 retornou 403. Atlas e imprensa corroboram decisão.",
-        "Formulários PB-MRV e PBCE não localizados diretamente; prazo e abertura anunciada confirmados pelo Ministério da Fazenda."
+        "Formulários PB-MRV e PBCE não localizados diretamente; prazo e abertura anunciada confirmados pelo Ministério da Fazenda.",
+        "CP ANEEL 39/2026: resultado pautado para 01/12; página direta da reunião ANEEL retornou 403, pauta confirmada por reprodução Eutrópio; deliberação ainda não verificada."
       ],
       "noticias_novas_materiais": true,
       "revisao_mercado_em": "2026-12-01",
@@ -4046,7 +4064,8 @@
           "CP MME 239/2026",
           "CCEE 933/26",
           "SBCE: PB-MRV e PBCE",
-          "PL 3.716/2026"
+          "PL 3.716/2026",
+          "CP ANEEL 39/2026"
         ]
       },
       "reconferencia_mercado": {
@@ -4067,7 +4086,8 @@
           "Data absoluta em chamada ANP",
           "Detalhamento calendários CCEE",
           "Revisão da redação técnica e prazos",
-          "Revisão solicitada pelo CORE: CP ANP 25/2026 movida para Atos e decisões sem sinalização; CP MME 243/2026 deslocada para a capa, preservando classificação Relevante."
+          "Revisão solicitada pelo CORE: CP ANP 25/2026 movida para Atos e decisões sem sinalização; CP MME 243/2026 deslocada para a capa, preservando classificação Relevante.",
+          "CP ANEEL 39/2026 acrescentada ao segundo destaque da capa junto à CP MME 243/2026; resultado pautado para 01/12, sem confirmação de deliberação."
         ],
         "verificacoes": [
           "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
