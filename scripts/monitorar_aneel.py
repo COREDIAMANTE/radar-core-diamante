@@ -154,7 +154,10 @@ def iter_articles(payload):
     if not payload.startswith(b"PK"):
         raise ValueError("INLABS nao retornou um ZIP valido")
     with zipfile.ZipFile(io.BytesIO(payload)) as archive:
-        for entry in archive.infolist():
+        entries = archive.infolist()
+        if len(entries) > 50000 or sum(e.file_size for e in entries) > 150_000_000:
+            raise ValueError("ZIP excede limite descompactado; cobertura parcial")
+        for entry in entries:
             if not entry.filename.lower().endswith(".xml"):
                 continue
             if entry.file_size > 8_000_000:

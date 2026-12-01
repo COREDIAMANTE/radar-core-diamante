@@ -6,6 +6,9 @@ from urllib.parse import urlsplit, unquote
 import json
 import re
 import sys
+import ast
+import shutil
+import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = [ROOT / "index.html", ROOT / "atos.html", *sorted((ROOT / "edicoes").glob("*.html"))]
@@ -130,6 +133,33 @@ for data in (ROOT / "dados").glob("*.json"):
                         raise ValueError(f"Data do DOU divergente: {day}")
     except Exception as exc:
         ERRORS.append(f"{data.name}: JSON inválido: {exc}")
+
+# Sintaxe dos scripts sem executar coletores ou acessar a rede.
+for script in (ROOT / "scripts").glob("*.py"):
+    try:
+        ast.parse(script.read_text(encoding="utf-8"), filename=str(script))
+    except (SyntaxError, UnicodeError) as exc:
+        ERRORS.append(f"{script.name}: {exc}")
+
+node = shutil.which("node")
+if node:
+    for page in PAGES:
+        if not page.is_file():
+            continue
+        for index, js in enumerate(re.findall(r"<script>(.*?)</script>", page.read_text(encoding="utf-8"), re.S), 1):
+            result = subprocess.run([node, "--check"], input=js, text=True,
+                                    capture_output=True, timeout=15)
+            if result.returncode:
+                ERRORS.append(f"{page.name}: sintaxe inválida no JavaScript inline {index}: {result.stderr[:500]}")
+else:
+    WARNINGS.append("Node.js indisponível; sintaxe JavaScript não verificada")
+
+# Testes de regressão totalmente locais; falha impede publicação.
+tests = subprocess.run([sys.executable, "-m", "unittest", "discover",
+                        "-s", str(ROOT / "scripts"), "-p", "test_*.py", "-v"],
+                       cwd=ROOT, timeout=30)
+if tests.returncode:
+    ERRORS.append("Falha nos testes locais de regressão")
 
 print(f"Radar CORE: {len(PAGES)} páginas, {len(ERRORS)} erros, {len(WARNINGS)} alertas")
 for message in WARNINGS[:30]:
