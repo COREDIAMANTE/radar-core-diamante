@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "atualizado_em": "2026-11-24T16:57:22.839Z",
+  "atualizado_em": "2026-12-01",
   "repositorio": "COREDIAMANTE/radar-core-diamante",
   "descricao": "Cadastro canônico de fontes, metodologia e histórico de evidências do Radar CORE. Cadastro não equivale a validação dos valores publicados.",
   "fontes": [
@@ -457,7 +457,8 @@
     "Seções de síntese e acompanhamento devem ser informativas: apresentar dados e marcos documentados, sem atribuir impactos à Diamante, aos ativos ou à Comercializadora e sem propor revisão de contratos ou ações internas, salvo solicitação expressa. Manter os ícones como classificação editorial de relevância, não como diagnóstico de impacto.",
     "Não incluir a seção Insight CORE, O que muda para o Grupo ou outras seções de análise de impacto não solicitadas. Manter notícias e indicadores informativos. Análises de impacto somente sob solicitação expressa, fora do informativo por padrão.",
     "Não incluir a seção Agenda e ações ou blocos equivalentes de calendário e recomendações internas nas próximas edições, salvo pedido expresso do usuário. Preservar prazos pertinentes nas próprias notícias e no acompanhamento de processos.",
-    "Título fixo da seção 02: Atos e decisões publicados. Não utilizar expressões como 'até o corte da edição', 'até o fechamento' ou semelhantes no texto editorial visível; manter datas de referência e registros técnicos de coleta quando necessários. Não duplicar notícias entre seções do Radar. Cada notícia deve permanecer em sua seção mais adequada; somente temas classificados como Prioridade alta podem reaparecer quando necessário, preferencialmente com informação complementar e sem duplicar sinalização. Preservar os registros próprios de processos e o histórico oficial de Atos do Dia."
+    "Título fixo da seção 02: Atos e decisões publicados. Não utilizar expressões como 'até o corte da edição', 'até o fechamento' ou semelhantes no texto editorial visível; manter datas de referência e registros técnicos de coleta quando necessários. Não duplicar notícias entre seções do Radar. Cada notícia deve permanecer em sua seção mais adequada; somente temas classificados como Prioridade alta podem reaparecer quando necessário, preferencialmente com informação complementar e sem duplicar sinalização. Preservar os registros próprios de processos e o histórico oficial de Atos do Dia.",
+    "Atos do Dia: aplicar seleção estrita de materialidade para o CORE. Publicar atos verificáveis que tratem diretamente da Diamante ou dos seus ativos (outorgas, licenciamento, penalidades operacionais, CVU, contratos, receita, capacidade, obrigações e operação), ou normas/consultas formalizadas com pertinência concreta à geração termelétrica, à comercialização de energia ou gás e aos processos efetivamente acompanhados pelo CORE. Excluir menções nominais sem conteúdo regulatório material, resultados de terceiros sem vínculo comprovado, regras de segmentos ou regimes especiais não demonstrados como pertinentes, notícias genéricas e anúncios sem ato ou decisão formal relevante. O fato de o tema envolver energia, transmissão ou gás não basta. Casos setoriais sem nexo concreto permanecem fora de Atos do Dia; não presumir impactos. Preservar atos históricos materiais e não criar datas vazias."
   ],
   "historico_evidencias": [
     {
@@ -3657,8 +3658,8 @@
   },
   "monitoramento_atos_aneel": {
     "versao": 1,
-    "atualizado_em": "2026-11-16",
-    "objetivo": "Identificar atos ANEEL com impacto direto ou potencial na Diamante e ativos, inclusive atos setoriais que não mencionam nominalmente a empresa.",
+    "atualizado_em": "2026-12-01",
+    "objetivo": "Identificar atos de materialidade regulatória, contratual, econômica ou operacional para a Diamante, seus ativos e processos efetivamente acompanhados pelo CORE; incluir atos setoriais somente quando houver nexo concreto.",
     "escopo": [
       "Despachos, resoluções, avisos, decisões, pautas e resultados de reuniões de diretoria",
       "Abertura, prorrogação, retificação, suspensão, reabertura e encerramento de consultas públicas e tomadas de subsídios",
@@ -3673,11 +3674,11 @@
       "Pecém II",
       "Itaqui"
     ],
-    "regra_relevancia": "Triar pelo objeto e efeitos sobre geração térmica e comercialização, não apenas por correspondência literal do nome da empresa.",
+    "regra_relevancia": "Atos do Dia: aplicar seleção estrita de materialidade para o CORE. Publicar atos verificáveis que tratem diretamente da Diamante ou dos seus ativos (outorgas, licenciamento, penalidades operacionais, CVU, contratos, receita, capacidade, obrigações e operação), ou normas/consultas formalizadas com pertinência concreta à geração termelétrica, à comercialização de energia ou gás e aos processos efetivamente acompanhados pelo CORE. Excluir menções nominais sem conteúdo regulatório material, resultados de terceiros sem vínculo comprovado, regras de segmentos ou regimes especiais não demonstrados como pertinentes, notícias genéricas e anúncios sem ato ou decisão formal relevante. O fato de o tema envolver energia, transmissão ou gás não basta. Casos setoriais sem nexo concreto permanecem fora de Atos do Dia; não presumir impactos. Preservar atos históricos materiais e não criar datas vazias.",
     "prioridades": {
       "alta": "Ato com efeito direto em contrato, receita, CVU, obrigação, leilão ou prazo aberto para contribuição relevante.",
-      "media": "Alteração setorial potencialmente aplicável, dependente de avaliação técnica.",
-      "baixa": "Sem impacto material identificável; registrar apenas se necessário."
+      "media": "Ato setorial com pertinência concreta demonstrada à geração termelétrica, comercialização ou processo em acompanhamento.",
+      "baixa": "Sem materialidade identificável: não publicar em Atos do Dia."
     },
     "controle_prazos": "Registrar publicação, prazo anterior, novo prazo, fonte oficial, data de verificação, dias restantes e situação; avisar antes do encerramento. Nunca afirmar nova data sem documento oficial.",
     "historico": "Atribuir cada ato à data efetiva de publicação; inclusões retroativas devem ser identificadas.",
