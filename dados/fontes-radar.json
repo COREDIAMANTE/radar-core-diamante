@@ -491,7 +491,7 @@
     "O cadastro fontes contém páginas fixas e bases recorrentes, nunca notícias de uma única edição. Links específicos devem ser guardados em historico_evidencias; referencias_edicoes preserva o cadastro inicial legado.",
     "Prioridade alta: reservar a classe core-critical e o span core-critical-icon (aria-label e title \"Prioridade alta\", conteúdo !) a notícias de risco regulatório, financeiro ou operacional material que demandem atenção prioritária do CORE. Não marcar toda notícia importante, agendas técnicas rotineiras ou impacto meramente indireto. Reavaliar a cada edição; não repetir o alerta no Monitor CORE quando o mesmo tema já estiver sinalizado na notícia.",
     "Relevante: usar a classe core-relevant e o span core-relevant-icon (aria-label e title \"Relevante\", conteúdo ◆) com losango dourado em quadrado arredondado de 21px, fundo âmbar translúcido e contorno suave, em notícias selecionadas de pertinência temática ao CORE, sem urgência crítica. Vermelho permanece exclusivo de prioridade alta. Nunca usar os dois ícones no mesmo card. Para consultas públicas destacadas, identificar órgão e número/ano explicitamente no título principal. Reavaliar prioridades a cada edição.",
-    "Revisão editorial: aplicar os ícones também a temas estratégicos e processos com obrigação ou prazo material, quando não duplicarem alerta de notícia. Sinalização explícita no HTML, não por palavras-chave. Não incluir legenda visual de prioridades; preservar os rótulos acessíveis e o título de cada ícone. Notícias e monitor não devem duplicar a mesma sinalização.",
+    "Revisão editorial: usar os ícones de prioridade alta e relevância exclusivamente na Capa e na seção Atos e decisões publicados, somente quando necessários. Não aplicar ícones ou classes de prioridade/relevância aos temas do Monitor CORE, aos processos em acompanhamento ou a outras seções. Sinalização explícita no HTML, não por palavras-chave. Não incluir legenda visual; preservar os rótulos acessíveis e o título de cada ícone.",
     "Atualização manual de 24/11/2026: processo ANEEL 48500.011033/2026-18 (reequilíbrio econômico-financeiro do CER CTJL) excluído da análise ativa. Não reinserir sem orientação expressa. Preservar registros históricos. Reajuste RF (48500.011030/2026-84): termo aditivo concluído; aguardar operacionalização CCEE na apuração de dezembro/2026, até confirmação de novo andamento.",
     "Padrão editorial executivo: presumir público especializado em energia e regulação. Evitar explicações elementares, comparações didáticas entre siglas, comentários de bastidores, autovalidação de códigos, frases defensivas e repetição de ressalvas já implícitas no contexto. Priorizar objeto, conteúdo do ato, andamento e prazo. Não incluir inferências sobre impactos no Grupo nem recomendações internas sem solicitação expressa. Preservar distinções de vigência, incertezas relevantes, limites metodológicos e procedência das informações. Não apresentar sugestões de acompanhamento como decisões internas aprovadas.",
     "Seções de síntese e acompanhamento devem ser informativas: apresentar dados e marcos documentados, sem atribuir impactos à Diamante, aos ativos ou à Comercializadora e sem propor revisão de contratos ou ações internas, salvo solicitação expressa. Manter os ícones como classificação editorial de relevância, não como diagnóstico de impacto.",
@@ -4056,15 +4056,13 @@
       "revisao_regulatoria_em": "2026-12-01",
       "prioridades_editoriais": {
         "criticas": [
-          "ADI 8050 / ERCAP-SAE",
-          "TCU 005.914/2026-4 (prazo interno)"
+          "ADI 8050 / ERCAP-SAE"
         ],
         "relevantes": [
           "CP MME 243/2026",
           "CP MME 239/2026",
           "CCEE 933/26",
           "SBCE: PB-MRV e PBCE",
-          "PL 3.716/2026",
           "CP ANEEL 39/2026"
         ]
       },
@@ -4089,7 +4087,8 @@
           "Revisão solicitada pelo CORE: CP ANP 25/2026 movida para Atos e decisões sem sinalização; CP MME 243/2026 deslocada para a capa, preservando classificação Relevante.",
           "CP ANEEL 39/2026 acrescentada ao segundo destaque da capa junto à CP MME 243/2026; resultado pautado para 01/12, sem confirmação de deliberação.",
           "Revisão solicitada pelo CORE: CP MME 243 e CP ANEEL 39 em cards separados na capa; decisão STF/ADI 8050 transferida para Atos e decisões, preservada prioridade alta.",
-          "Revisão solicitada pelo CORE: restaurados os quatro cards de acompanhamento de processos da edição anterior; todos os campos de status apresentados como 'Status: xxx' para preenchimento manual, preservando descrição e fontes."
+          "Revisão solicitada pelo CORE: restaurados os quatro cards de acompanhamento de processos da edição anterior; todos os campos de status apresentados como 'Status: xxx' para preenchimento manual, preservando descrição e fontes.",
+          "Revisão solicitada pelo CORE: ícones de prioridade alta e relevância restritos à Capa e aos Atos e decisões publicados; removido ícone dos processos em acompanhamento; regra permanente atualizada."
         ],
         "verificacoes": [
           "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
