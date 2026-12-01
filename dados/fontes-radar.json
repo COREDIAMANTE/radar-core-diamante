@@ -492,7 +492,7 @@
     "Prioridade alta: reservar a classe core-critical e o span core-critical-icon (aria-label e title \"Prioridade alta\", conteúdo !) a notícias de risco regulatório, financeiro ou operacional material que demandem atenção prioritária do CORE. Não marcar toda notícia importante, agendas técnicas rotineiras ou impacto meramente indireto. Reavaliar a cada edição; não repetir o alerta no Monitor CORE quando o mesmo tema já estiver sinalizado na notícia.",
     "Relevante: usar a classe core-relevant e o span core-relevant-icon (aria-label e title \"Relevante\", conteúdo ◆) com losango dourado em quadrado arredondado de 21px, fundo âmbar translúcido e contorno suave, em notícias selecionadas de pertinência temática ao CORE, sem urgência crítica. Vermelho permanece exclusivo de prioridade alta. Nunca usar os dois ícones no mesmo card. Para consultas públicas destacadas, identificar órgão e número/ano explicitamente no título principal. Reavaliar prioridades a cada edição.",
     "Revisão editorial: usar os ícones de prioridade alta e relevância exclusivamente na Capa e na seção Atos e decisões publicados, somente quando necessários. Não aplicar ícones ou classes de prioridade/relevância aos temas do Monitor CORE, aos processos em acompanhamento ou a outras seções. Sinalização explícita no HTML, não por palavras-chave. Não incluir legenda visual; preservar os rótulos acessíveis e o título de cada ícone.",
-    "Atualização manual de 24/11/2026: processo ANEEL 48500.011033/2026-18 (reequilíbrio econômico-financeiro do CER CTJL) excluído da análise ativa. Não reinserir sem orientação expressa. Preservar registros históricos. Reajuste RF (48500.011030/2026-84): termo aditivo concluído; aguardar operacionalização CCEE na apuração de dezembro/2026, até confirmação de novo andamento.",
+    "Atualização manual de 24/11/2026: processo ANEEL 48500.011033/2026-18 (reequilíbrio econômico-financeiro do CER CTJL) anteriormente excluído da análise ativa; reintegrado por orientação expressa do CORE em 01/12/2026. Status informado pelo CORE: ANEEL decidiu retificar o Despacho nº 4.008/2026 para manter os efeitos do reequilíbrio até 31/12/2026, com impacto na RF e no CVU; confirmação documental independente pendente. Preservar registros históricos. Reajuste RF (48500.011030/2026-84): termo aditivo concluído; aguardar operacionalização CCEE na apuração de dezembro/2026, até confirmação de novo andamento.",
     "Padrão editorial executivo: presumir público especializado em energia e regulação. Evitar explicações elementares, comparações didáticas entre siglas, comentários de bastidores, autovalidação de códigos, frases defensivas e repetição de ressalvas já implícitas no contexto. Priorizar objeto, conteúdo do ato, andamento e prazo. Não incluir inferências sobre impactos no Grupo nem recomendações internas sem solicitação expressa. Preservar distinções de vigência, incertezas relevantes, limites metodológicos e procedência das informações. Não apresentar sugestões de acompanhamento como decisões internas aprovadas.",
     "Seções de síntese e acompanhamento devem ser informativas: apresentar dados e marcos documentados, sem atribuir impactos à Diamante, aos ativos ou à Comercializadora e sem propor revisão de contratos ou ações internas, salvo solicitação expressa. Manter os ícones como classificação editorial de relevância, não como diagnóstico de impacto.",
     "Não incluir a seção Insight CORE, O que muda para o Grupo ou outras seções de análise de impacto não solicitadas. Manter notícias e indicadores informativos. Análises de impacto somente sob solicitação expressa, fora do informativo por padrão.",
@@ -4063,16 +4063,14 @@
     "aneel": "F019",
     "tcu": "F020",
     "regra": "Consultar canais fixos por número completo. Registrar evidência de andamento apenas quando efetivamente obtida; ausência de extração não significa ausência de movimentação.",
-    "excluidos_da_analise_ativa": [
-      "48500.011033/2026-18"
-    ]
+    "excluidos_da_analise_ativa": []
   },
   "validacao_operacional": {
     "data": "2026-12-01",
     "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
     "curva_forward": "F022/Denergia revalidado no endpoint público em 01/12: base 30/11, publicação 01/12, semana 49; quatro índices do SE/CO separados por tipo de energia e horizonte.",
     "regulacao": "STF/ADI 8050 (decisão atribuída), MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11. CP ANEEL 39/2026: resultado pautado no item 47 da 24ª RPO de 01/12. CP MME 239/2026: envio das contribuições confirmado pelo CORE.",
-    "processos": "Quatro processos permanentes preservados: contribuições CP MME 239/ANEEL 37, reajuste da RF do CER, TCU 005.914/2026-4 e TCU 008.289/2025-5. Processo de reequilíbrio 48500.011033/2026-18 permanece excluído da análise ativa.",
+    "processos": "Cinco processos permanentes: contribuições CP MME 239/ANEEL 37, reajuste da RF do CER, reequilíbrio do CER CTJL (48500.011033/2026-18), TCU 005.914/2026-4 e TCU 008.289/2025-5. Reequilíbrio reintegrado por orientação do CORE em 01/12/2026; efeitos até 31/12/2026, com impacto na RF e no CVU, conforme informado pelo CORE.",
     "ultima_edicao": {
       "edicao": "2026-12-01",
       "corte": "2026-12-01T13:04:00-03:00",
