@@ -355,6 +355,26 @@
       "acesso": "público",
       "metodo": "Conferir semana operativa, valores CVU por nome e código cadastrado, CMO e nível inicial EAR separado das projeções.",
       "validacao": "PMO de 28/11–04/12; tabelas pp.22,24–25."
+    },
+    {
+      "id": "F037",
+      "orgao": "Câmara dos Deputados",
+      "assunto": "Tramitação legislativa setorial",
+      "url": "https://www.camara.leg.br/proposicoesWeb/",
+      "tipo": "primaria",
+      "acesso": "público",
+      "metodo": "Consultar ficha de tramitação e distinguir proposta, urgência, votação e vigência.",
+      "validacao": "Fonte consultada em 01/12/2026."
+    },
+    {
+      "id": "F038",
+      "orgao": "Ministério da Fazenda",
+      "assunto": "Regulamentação do SBCE",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono",
+      "tipo": "primaria",
+      "acesso": "público",
+      "metodo": "Consultar minutas, atos, prazos e condições de enquadramento; não presumir efeitos individuais.",
+      "validacao": "Fonte consultada em 01/12/2026."
     }
   ],
   "indicadores": [
@@ -3741,6 +3761,74 @@
       "edicao": "2026-12-01",
       "substitui_id": "EVID-20261201-FORWARD",
       "fonte_url_na_coleta": "https://www.dcide.com.br/produtos/pool-denergia/"
+    },
+    {
+      "id": "EVID-20261201-PL3716",
+      "fonte_id": "F037",
+      "url_documento": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692",
+      "titulo": "PL 3716/2026 – ficha de tramitação",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-10-13",
+      "data_referencia_fim": "2026-12-01",
+      "coletado_em": "2026-12-01",
+      "unidade": null,
+      "valor_ou_resumo": "Urgência aprovada 13/10; relator designado 28/10; último andamento exibido 05/11.",
+      "status_validacao": "validado_fonte_primaria",
+      "metodo": "Ficha oficial; proposta não aprovada no mérito conforme andamentos exibidos.",
+      "edicao": "2026-12-01",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.camara.leg.br/proposicoesWeb/"
+    },
+    {
+      "id": "EVID-20261201-SBCE",
+      "fonte_id": "F038",
+      "url_documento": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono",
+      "titulo": "Consultas PB-MRV e PBCE",
+      "data_publicacao": "2026-11-27",
+      "data_referencia_inicio": "2026-11-30",
+      "data_referencia_fim": "2027-01-29",
+      "coletado_em": "2026-12-01",
+      "unidade": null,
+      "valor_ou_resumo": "Abertura anunciada para 30/11; contribuições até 29/01/2027.",
+      "status_validacao": "anuncio_oficial_validado",
+      "metodo": "Comunicado oficial; não confirmada abertura diretamente nos formulários.",
+      "edicao": "2026-12-01",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono"
+    },
+    {
+      "id": "EVID-20261201-ENA-PMO",
+      "fonte_id": "F036",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-28_11_26%20a%2004_12_26.pdf#page=6",
+      "titulo": "PMO dezembro: ENA mensal prevista",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-01",
+      "data_referencia_fim": "2026-12-31",
+      "coletado_em": "2026-12-01",
+      "unidade": "% MLT",
+      "valor_ou_resumo": "SE/CO 118; S 230; NE 60; N 50",
+      "status_validacao": "validado_fonte_primaria",
+      "metodo": "Tabela 2, p. 6; projeção mensal, não observado.",
+      "edicao": "2026-12-01",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ons.org.br/paginas/energia-no-futuro/programacao-da-operacao"
+    },
+    {
+      "id": "EVID-20261201-CCEE933-REVIEW",
+      "fonte_id": "F032",
+      "url_documento": "https://www.ccee.org.br/web/guest/-/co-publicacao-dos-cronogramas-das-liquidacoes-financeiras-competencia-2027",
+      "titulo": "Comunicado CCEE 933/26",
+      "data_publicacao": "2026-11-30",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": "2027-12-31",
+      "coletado_em": "2026-12-01",
+      "unidade": null,
+      "valor_ou_resumo": "Aprovado em 24/11; calendários de garantias, MCP, energia de reserva, reserva de capacidade, MVE e penalidades.",
+      "status_validacao": "validado_fonte_primaria",
+      "metodo": "Comunicado e lista oficial de cronogramas.",
+      "edicao": "2026-12-01",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ccee.org.br/web/guest/noticias"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -3929,7 +4017,7 @@
     "data": "2026-12-01",
     "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
     "curva_forward": "Boletim Dcide semana 48 (base 23/11 publicado 25/11) reconferido diretamente na página oficial em 01/12; semana 49 não localizada.",
-    "regulacao": "STF/ADI 8050 (decisão atribuída), ANP 25 prazo 02/12, MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release.",
+    "regulacao": "STF/ADI 8050 (decisão atribuída), ANP 25 prazo 02/12, MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11.",
     "processos": "Mantidos CER CTJL e TCU 005.914/2026-4 e 008.289/2025-5. Não reintroduzido reequilíbrio excluído.",
     "ultima_edicao": {
       "edicao": "2026-12-01",
@@ -3941,7 +4029,9 @@
         "TCU 005.914/2026-4 prazo de 11/12 informado pelo CORE, sem confirmação documental nova; execução CCEE do CER ainda não confirmada.",
         "Status interno da contribuição ao POTEE não revalidado nesta edição.",
         "Forward semana 49 não localizada; boletim oficial semana 48 reconferido em 01/12.",
-        "Newcastle: último negócio diretamente confirmado pela ICE; preço de ajuste não apurado."
+        "Newcastle: último negócio diretamente confirmado pela ICE; preço de ajuste não apurado.",
+        "Consulta direta ao DJe STF por digital.stf.jus.br/publico/publicacao/1060074 retornou 403. Atlas e imprensa corroboram decisão.",
+        "Formulários PB-MRV e PBCE não localizados diretamente; prazo e abertura anunciada confirmados pelo Ministério da Fazenda."
       ],
       "noticias_novas_materiais": true,
       "revisao_mercado_em": "2026-12-01",
@@ -3955,7 +4045,9 @@
         "relevantes": [
           "CP MME 243/2026",
           "CP MME 239/2026",
-          "CCEE 933/26"
+          "CCEE 933/26",
+          "SBCE: PB-MRV e PBCE",
+          "PL 3.716/2026"
         ]
       },
       "reconferencia_mercado": {
@@ -3966,6 +4058,30 @@
           "Dcide boletim oficial semana 48, última publicação localizada"
         ],
         "pendencia": "Semana 49 da Dcide ainda não localizada."
+      },
+      "auditoria_final": {
+        "data": "2026-12-01",
+        "alteracoes": [
+          "PL 3716 no monitor ERCAP",
+          "SBCE na seção 02",
+          "Panorama hidrológico em vez de repetir PLD",
+          "Data absoluta em chamada ANP",
+          "Detalhamento calendários CCEE",
+          "Revisão da redação técnica e prazos"
+        ],
+        "verificacoes": [
+          "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
+          "EAR reconferido no CSV, 1332 linhas; 29/11",
+          "Henry EIA 24/11, Brent EIA 27/11; Dcide semana 48 permanece vinculada",
+          "Histórico 24/11 existente preservado"
+        ],
+        "pendencias": [
+          "Forward semana 49 não localizada",
+          "Íntegra STF bloqueada",
+          "InfoPLD PDF excede limite de extração na reconferência; média anterior mantida",
+          "Cobertura DOU incompleta",
+          "Andamentos internos CER, TCU e envio POTEE"
+        ]
       }
     }
   },
