@@ -49,7 +49,7 @@ def normalize(value):
                    if not unicodedata.combining(c)).lower()
 
 def direct_match(value):
-    return bool(DIRECT.search(normalize(value)))
+    return bool(DIRECT.search(normalize(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(value))))))
 
 def http_get(url, opener=None, limit=4_000_000, timeout=12):
     req = urllib.request.Request(url, headers={
@@ -108,6 +108,7 @@ def scan_public_pages(report, seen):
 
 def scan_news_rss(report, seen):
     total = 0
+    failures = 0
     for term in SEARCH_TERMS:
         query = term + ' (ANEEL OR "Diario Oficial" OR "despacho" OR "portaria") when:14d'
         url = "https://news.google.com/rss/search?" + urllib.parse.urlencode({
@@ -127,8 +128,9 @@ def scan_news_rss(report, seen):
                     "situacao": "pendente_de_ato_e_publicacao_oficiais"})
                 total += 1
         except Exception as exc:
+            failures += 1
             report["avisos"].append("RSS indexado indisponivel para um termo: " + str(exc)[:120])
-    report["fontes"]["noticias_indexadas"] = {"status": "consultado", "candidatos": total}
+    report["fontes"]["noticias_indexadas"] = {"status": "falha" if failures == len(SEARCH_TERMS) else "parcial" if failures else "consultado", "candidatos": total, "falhas": failures}
 
 def inlabs_opener():
     email = os.getenv("INLABS_EMAIL", "").strip()
@@ -153,22 +155,24 @@ def iter_articles(payload):
         raise ValueError("INLABS nao retornou um ZIP valido")
     with zipfile.ZipFile(io.BytesIO(payload)) as archive:
         for entry in archive.infolist():
-            if not entry.filename.lower().endswith(".xml") or entry.file_size > 8_000_000:
+            if not entry.filename.lower().endswith(".xml"):
                 continue
+            if entry.file_size > 8_000_000:
+                raise ValueError("XML excede limite; cobertura parcial")
             with archive.open(entry) as f:
                 raw = f.read(8_000_001)
             if len(raw) > 8_000_000:
-                continue
+                raise ValueError("XML excede limite; cobertura parcial")
             try:
                 root = ET.fromstring(raw)
-            except ET.ParseError:
-                continue
+            except ET.ParseError as exc:
+                raise ValueError(f"XML inválido: {entry.filename}") from exc
             nodes = ([root] if root.tag.split("}")[-1].lower() in ("article", "materia")
                      else [node for node in root.iter() if node.tag.split("}")[-1].lower() in ("article", "materia")])
-            for node in nodes:
+            for index, node in enumerate(nodes):
                 body = html.unescape(" ".join(node.itertext()))
                 if body.strip():
-                    yield ({"arquivo": entry.filename, "atributos": dict(node.attrib)}, body)
+                    yield ({"arquivo": entry.filename, "indice": index, "atributos": dict(node.attrib)}, body)
 
 def scan_inlabs(report, seen, now):
     opener = inlabs_opener()
@@ -179,21 +183,32 @@ def scan_inlabs(report, seen, now):
     days = max(1, min(int(os.getenv("INLABS_LOOKBACK_DAYS", "7")), 21))
     files = 0
     errors = 0
+    unavailable = 0
     hits = 0
+    import time
+    deadline = time.monotonic() + 440
+    exhausted = False
     for offset in range(days):
         date = (now.date() - dt.timedelta(days=offset)).isoformat()
         for section in ("DO1", "DO1E", "DO3", "DO3E"):
+            if time.monotonic() >= deadline:
+                exhausted = True
+                break
             filename = f"{date}-{section}.zip"
             url = f"{BASE}index.php?p={date}&dl={filename}"
             try:
                 raw = http_get(url, opener, limit=40_000_000, timeout=25)
                 if not raw.startswith(b"PK"):
+                    unavailable += 1
                     continue
+                articles = list(iter_articles(raw))
+                if not articles:
+                    raise ValueError("ZIP sem artigos XML reconhecidos")
                 files += 1
-                for meta, text in iter_articles(raw):
+                for meta, text in articles:
                     if not direct_match(text):
                         continue
-                    identity = f"{date}:{section}:{meta['arquivo']}"
+                    identity = f"{date}:{section}:{meta['arquivo']}:{meta['indice']}"
                     if identity in seen:
                         continue
                     seen.add(identity)
@@ -208,14 +223,21 @@ def scan_inlabs(report, seen, now):
                         "situacao": "conferir_identidade_objeto_e_link_oficial_antes_de_publicar"})
                     hits += 1
             except urllib.error.HTTPError as exc:
-                if exc.code not in (404, 400):
+                if exc.code in (404, 400):
+                    unavailable += 1
+                else:
                     errors += 1
                     report["avisos"].append(f"INLABS {date} {section}: HTTP {exc.code}")
             except Exception as exc:
                 errors += 1
                 report["avisos"].append(f"INLABS {date} {section}: {str(exc)[:100]}")
+        if exhausted:
+            break
+    if exhausted:
+        report["avisos"].append("Limite de tempo da busca INLABS atingido; cobertura parcial.")
     report["fontes"]["inlabs"] = {"status": "xml_lido" if files else "sem_arquivos_validos",
-                                   "arquivos_xml_zip_lidos": files, "candidatos": hits, "falhas": errors}
+                                   "arquivos_xml_zip_lidos": files, "candidatos": hits, "falhas": errors,
+                                   "arquivos_indisponiveis": unavailable, "limite_tempo_atingido": exhausted}
 
 def main():
     now = dt.datetime.now(TZ)
@@ -229,11 +251,15 @@ def main():
     scan_public_pages(report, seen)
     scan_news_rss(report, seen)
     inlabs = report["fontes"].get("inlabs", {})
-    report["cobertura_dou_xml"] = inlabs.get("status") == "xml_lido"
-    report["status"] = "triagem_xml_e_imprensa" if report["cobertura_dou_xml"] else "triagem_parcial_sem_dou_xml"
+    # A leitura de alguns ZIPs não comprova que todas as edições do DOU foram cobertas.
+    report["xml_oficial_disponivel"] = inlabs.get("status") == "xml_lido"
+    report["cobertura_dou_xml"] = False
+    report["status"] = "triagem_parcial_com_dou_xml" if report["xml_oficial_disponivel"] else "triagem_parcial_sem_dou_xml"
+    total_candidates = len(report["candidatos"])
     report["candidatos"] = report["candidatos"][:250]
     report["resumo"] = {
-        "candidatos_total": len(report["candidatos"]),
+        "candidatos_total": total_candidates,
+        "candidatos_listados": len(report["candidatos"]),
         "candidatos_xml_oficial": sum(c["origem"] == "inlabs_xml_oficial" for c in report["candidatos"]),
         "publicados_na_aba": 0,
     }

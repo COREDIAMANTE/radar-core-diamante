@@ -19,6 +19,7 @@ BASES = {
     "PLD semanal oficial CCEE": ("https://dadosabertos.ccee.org.br", "pld_media_semanal", "2026"),
     "CVU ONS": ("https://dados.ons.org.br", "cvu-usitermica", "2026"),
     "EAR ONS": ("https://dados.ons.org.br", "ear-diario-por-subsistema", "2026"),
+    "CMO ONS": ("https://dados.ons.org.br", "cmo-semanal", "2026"),
 }
 HEADERS = {"User-Agent": "Radar-CORE-auditoria/1.0 (dados publicos)", "Accept": "application/json"}
 def get_json(url):
@@ -29,8 +30,8 @@ def inspect_csv(url, name):
     """Extrai cabeçalho e amostra final sem inferir valores com esquema desconhecido."""
     req = urllib.request.Request(url, headers={"User-Agent": HEADERS["User-Agent"]})
     with urllib.request.urlopen(req, timeout=90) as response:
-        raw = response.read(50_000_000)
-    if len(raw) >= 50_000_000:
+        raw = response.read(50_000_001)
+    if len(raw) > 50_000_000:
         raise ValueError("CSV excede limite de 50 MB; revisão manual necessária")
     decoded = raw.decode("utf-8-sig", errors="replace")
     delimiter = ";" if decoded[:10000].count(";") > decoded[:10000].count(",") else ","
@@ -108,7 +109,7 @@ def run():
             for res in package.get("resources", []):
                 title = res.get("name", "")
                 fmt = (res.get("format") or "").upper()
-                if year in title and fmt in {"CSV", "XLSX", "PARQUET"}:
+                if year in (title + " " + (res.get("url") or "")) and fmt in {"CSV", "XLSX", "PARQUET"}:
                     item["recursos"].append({
                         "nome": title, "formato": fmt, "url": res.get("url"),
                         "atualizado_em": res.get("last_modified") or res.get("created"),
@@ -120,7 +121,7 @@ def run():
                 csv_resources = [r for r in item["recursos"] if r["formato"] == "CSV" and r.get("url")]
                 if csv_resources:
                     try:
-                        item["diagnostico_csv"] = inspect_csv(csv_resources[-1]["url"], name)
+                        item["diagnostico_csv"] = inspect_csv(max(csv_resources, key=lambda r: (r.get("atualizado_em") or "", r["url"]))["url"], name)
                         item["status"] = "csv_inspecionado_sem_validacao_numerica"
                     except Exception as exc:
                         item["erro_csv"] = str(exc)

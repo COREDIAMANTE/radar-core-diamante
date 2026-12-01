@@ -41,6 +41,21 @@ class MonitorTest(unittest.TestCase):
         self.assertEqual(len(records), 1)
         self.assertTrue(m.direct_match(records[0][1]))
 
+    def test_identifica_espacos_e_html(self):
+        self.assertTrue(m.direct_match("Diamante <b>Geração</b>\n de Energia"))
+
+    def test_xml_multiplos_artigos_e_invalido(self):
+        memory = io.BytesIO()
+        with zipfile.ZipFile(memory, "w") as z:
+            z.writestr("dois.xml", "<root><article>Jorge Lacerda</article><article>UTE Porto do Pecém II</article></root>")
+        records = list(m.iter_articles(memory.getvalue()))
+        self.assertEqual([r[0]["indice"] for r in records], [0, 1])
+        invalid = io.BytesIO()
+        with zipfile.ZipFile(invalid, "w") as z:
+            z.writestr("invalido.xml", "<article>")
+        with self.assertRaises(ValueError):
+            list(m.iter_articles(invalid.getvalue()))
+
 
 if __name__ == "__main__":
     unittest.main()

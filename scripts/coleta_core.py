@@ -9,6 +9,7 @@ BASES = [
  ("CCEE", "pld_media_semanal", "2026"),
  ("ONS", "cvu-usitermica", "2026"),
  ("ONS", "ear-diario-por-subsistema", "2026"),
+ ("ONS", "cmo-semanal", "2026"),
 ]
 HOSTS = {"CCEE":"https://dadosabertos.ccee.org.br", "ONS":"https://dados.ons.org.br"}
 CODES = {"Jorge Lacerda A1":"26","Jorge Lacerda A2":"27","Jorge Lacerda B":"25","Jorge Lacerda C":"24","Pecem I":"167","Pecem II":"163","Porto do Itaqui":"176"}
@@ -16,7 +17,10 @@ CODES = {"Jorge Lacerda A1":"26","Jorge Lacerda A2":"27","Jorge Lacerda B":"25",
 def request(url):
     req=urllib.request.Request(url,headers={"User-Agent":"RadarCORE-Auditoria/1.0","Accept":"application/json,text/csv,*/*"})
     with urllib.request.urlopen(req,timeout=90) as res:
-        return res.read(),res.headers.get("Content-Type","")
+        content = res.read(50_000_001)
+        if len(content) > 50_000_000:
+            raise ValueError("Resposta excede limite de 50 MB; não analisar arquivo truncado")
+        return content,res.headers.get("Content-Type","")
 
 def main():
     os.makedirs("dados/auditoria",exist_ok=True)
@@ -30,7 +34,7 @@ def main():
             if not meta.get("success"): raise ValueError("API CKAN sem sucesso")
             resources=[x for x in meta["result"]["resources"] if year in (x.get("name","")+" "+x.get("url","")) and x.get("format","").upper()=="CSV"]
             if not resources: raise ValueError("Recurso CSV 2026 nao encontrado")
-            resource=resources[0]
+            resource=max(resources, key=lambda r: (r.get("last_modified") or r.get("created") or "", r.get("url") or ""))
             content,_=request(resource["url"])
             if len(content)<20: raise ValueError("Arquivo vazio")
             sample=content[:10000].decode("utf-8-sig",errors="replace")
@@ -41,11 +45,9 @@ def main():
             if not rows: raise ValueError("CSV sem registros")
             record.update(status="baixado_nao_validado",url=resource["url"],ultima_modificacao=resource.get("last_modified"),colunas=headers,total_linhas=len(rows))
             if slug=="cvu-usitermica":
-                matches=[]
-                for row in rows:
-                    combined=" ".join(str(v) for v in row.values())
-                    if any(re.search(r"(?<!\d)"+code+r"(?!\d)",combined) for code in CODES.values()):
-                        matches.append(row)
+                if "cod_usinaplanejamento" not in headers:
+                    raise ValueError("Coluna de código ONS ausente")
+                matches=[row for row in rows if str(row.get("cod_usinaplanejamento","")).strip() in CODES.values()]
                 record["linhas_candidatas_cvu"]=matches[-250:]
                 record["alerta"]="Linhas candidatas; confirmar coluna de codigo ONS, vigencia e revisao antes de publicar"
             elif slug=="pld_media_diaria":
