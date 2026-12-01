@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Coleta somente leituras observadas de bases oficiais para a edição CORE.
-Não publica HTML e nunca preenche dados ausentes por estimativa.
-"""
+"""Coleta para conferência editorial; nunca altera o HTML publicado."""
 import csv
+import datetime as dt
 import io
 import json
-import os
+import math
+import unicodedata
 from pathlib import Path
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 FONTES = {
  "cvu":"https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/cvu_usitermica_se/CVU_USINA_TERMICA_2026.csv",
@@ -16,46 +17,143 @@ FONTES = {
  "pld":"https://pda-download.ccee.org.br/T09SGpnfRN-2ZaeWfHgrMw/content",
 }
 CODIGOS={"Jorge Lacerda A1":26,"Jorge Lacerda A2":27,"Jorge Lacerda B":25,"Jorge Lacerda C":24,"Pecém I":167,"Pecém II":163,"Itaqui":176}
+
+NOMES = {26: "J.LAC. A1", 27: "J.LAC. A2", 25: "J.LACER. B",
+         24: "J.LACER. C", 167: "P.PECEM1", 163: "P.PECEM2", 176: "P. ITAQUI"}
+SUBS = {"N", "NE", "S", "SE"}
+PLD_SUBS = {"NORDESTE", "NORTE", "SUDESTE", "SUL"}
+LIMIT = 25_000_000
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def data(valor):
+    s = str(valor).strip()[:10]
+    try:
+        return dt.date.fromisoformat(s)
+    except ValueError:
+        return dt.datetime.strptime(s, "%d/%m/%Y").date()
+
+
+def numero(valor, minimo=None, maximo=None):
+    x = float(str(valor).strip().replace(",", "."))
+    if not math.isfinite(x) or (minimo is not None and x < minimo) or (maximo is not None and x > maximo):
+        raise ValueError(f"Valor fora do domínio: {valor}")
+    return x
+
+
+def normalizar(valor):
+    return "".join(c for c in unicodedata.normalize("NFKD", str(valor).upper())
+                   if c.isalnum() and not unicodedata.combining(c))
+
+
 def ler(nome, url):
- req=Request(url,headers={"User-Agent":"Mozilla/5.0 (CORE/1.0; open energy data)", "Accept":"text/csv,*/*"})
- with urlopen(req,timeout=32) as r: raw=r.read(6_000_000)
- txt=raw.decode("utf-8-sig",errors="replace")
- x=list(csv.DictReader(io.StringIO(txt),delimiter=";"))
- if not x or len(x[0])<3:raise ValueError("Cabeçalho CSV inválido")
- return x
-def resumo(nome,rows):
- if nome=="ear":
-  dt=max(x["ear_data"] for x in rows)
-  return {"data":dt,"dados":[{"subsistema":x["id_subsistema"].strip(),"valor":x["ear_verif_subsistema_percentual"]} for x in rows if x["ear_data"]==dt]}
- if nome=="cmo":
-  dt=max(x["din_instante"] for x in rows)
-  return {"data":dt,"dados":[{"subsistema":x["id_subsistema"].strip(),"valor":x["val_cmomediasemanal"]} for x in rows if x["din_instante"]==dt]}
- if nome=="cvu":
-  today=max((x["dat_iniciosemana"],int(x["num_revisao"])) for x in rows)
-  matches=[x for x in rows if (x["dat_iniciosemana"],int(x["num_revisao"]))==today and x["cod_usinaplanejamento"] in {str(v) for v in CODIGOS.values()}]
-  return {"inicio":today[0],"revisao":today[1],"fim":matches[0]["dat_fimsemana"] if matches else None,"dados":[{"ativo":name,"codigo":code,"nome":next((x["nom_usina"] for x in matches if x["cod_usinaplanejamento"]==str(code)),None),"valor":next((x["val_cvu"] for x in matches if x["cod_usinaplanejamento"]==str(code)),None)} for name,code in CODIGOS.items()]}
- if nome=="pld":
-  import datetime
-  from zoneinfo import ZoneInfo
-  corte=datetime.datetime.now(ZoneInfo("America/Sao_Paulo")).date()
-  valid=[x for x in rows if len(x.get("DIA",""))==10 and datetime.datetime.strptime(x["DIA"],"%d/%m/%Y").date()<=corte]
-  dt=max(datetime.datetime.strptime(x["DIA"],"%d/%m/%Y").date() for x in valid)
-  day=[x for x in valid if datetime.datetime.strptime(x["DIA"],"%d/%m/%Y").date()==dt]
-  seven=[x for x in valid if datetime.timedelta(1)<=dt-datetime.datetime.strptime(x["DIA"],"%d/%m/%Y").date()<=datetime.timedelta(7)]
-  subs={"NORDESTE","NORTE","SUDESTE","SUL"}
-  if len(day)!=4 or {x["SUBMERCADO"] for x in day}!=subs:
-   raise ValueError("PLD diário incompleto ou duplicado")
-  expected={(dt-datetime.timedelta(days=i),s) for i in range(1,8) for s in subs}
-  actual={(datetime.datetime.strptime(x["DIA"],"%d/%m/%Y").date(),x["SUBMERCADO"]) for x in seven}
-  avg=sum(float(x["PLD_MEDIA_DIA"]) for x in seven)/28 if len(seven)==28 and actual==expected else None
-  return {"data":dt.isoformat(),"media_7_dias_status":"completa" if avg is not None else "incompleta_ou_duplicada","dados":[{"submercado":x["SUBMERCADO"],"valor":x["PLD_MEDIA_DIA"]} for x in day],"media_7_dias_anteriores":round(avg,4) if avg is not None else None,"amostras_media":len(seven)}
-out={"coleta":"GitHub Actions; arquivos CSV oficiais; valores não verificados independentemente"}
-for name,url in FONTES.items():
- try:
-  rows=ler(name,url)
-  out[name]={"fonte":url,"linhas":len(rows),**resumo(name,rows)}
- except Exception as exc:
-  out[name]={"fonte":url,"erro":str(exc)[:250]}
-print(json.dumps(out,ensure_ascii=False))
-f=Path("dados/auditoria/indicadores_2026_execucao.json");f.parent.mkdir(parents=True,exist_ok=True)
-f.write_text(json.dumps(out,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    req = Request(url, headers={"User-Agent": "RadarCORE/2.0", "Accept": "text/csv,*/*"})
+    with urlopen(req, timeout=32) as response:
+        raw = response.read(LIMIT + 1)
+    if len(raw) > LIMIT:
+        raise ValueError("CSV excede limite; arquivo não foi analisado parcialmente")
+    txt = raw.decode("utf-8-sig")
+    dialect = csv.Sniffer().sniff(txt[:8192], delimiters=";,\t")
+    reader = csv.DictReader(io.StringIO(txt), dialect=dialect)
+    if not reader.fieldnames or len(reader.fieldnames) < 3 or len(set(reader.fieldnames)) != len(reader.fieldnames):
+        raise ValueError("Cabeçalho CSV inválido")
+    rows = list(reader)
+    if not rows or any(None in row or any(v is None for v in row.values()) for row in rows):
+        raise ValueError("CSV vazio ou com linhas truncadas")
+    return rows
+
+
+def grupo_unico(rows, campo, esperados):
+    grupo = {}
+    for row in rows:
+        key = str(row[campo]).strip().upper()
+        if key in grupo:
+            raise ValueError(f"Registro duplicado: {key}")
+        grupo[key] = row
+    if set(grupo) != esperados:
+        raise ValueError(f"Grupo incompleto ou inesperado: {sorted(grupo)}")
+    return grupo
+
+
+def resumo(nome, rows, corte=None):
+    corte = corte or dt.datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+    if not rows:
+        raise ValueError("Sem registros")
+    if nome in ("ear", "cmo"):
+        campo, medida = (("ear_data", "ear_verif_subsistema_percentual") if nome == "ear"
+                         else ("din_instante", "val_cmomediasemanal"))
+        # CMO é uma referência semanal (sexta-feira), não observação diária.
+        limite = corte if nome == "ear" else corte + dt.timedelta(days=(4 - corte.weekday()) % 7)
+        valid = [(data(x[campo]), x) for x in rows if data(x[campo]) <= limite]
+        ultima = max(d for d, _ in valid)
+        grupo = grupo_unico((x for d, x in valid if d == ultima), "id_subsistema", SUBS)
+        return {"data": ultima.isoformat(), "dados": [
+            {"subsistema": s, "valor": str(numero(grupo[s][medida], 0, 100 if nome == "ear" else None))}
+            for s in ("SE", "S", "NE", "N")]}
+    if nome == "cvu":
+        valid = [(data(x["dat_iniciosemana"]), int(x["num_revisao"]), x)
+                 for x in rows if data(x["dat_iniciosemana"]) <= corte]
+        inicio, revisao = max((d, r) for d, r, _ in valid)
+        if revisao < 0:
+            raise ValueError("Revisão negativa")
+        codes = {str(v) for v in CODIGOS.values()}
+        matches = [x for d, r, x in valid if (d, r) == (inicio, revisao)
+                   and str(x["cod_usinaplanejamento"]).strip() in codes]
+        grupo = grupo_unico(matches, "cod_usinaplanejamento", codes)
+        fins = {data(x["dat_fimsemana"]) for x in grupo.values()}
+        if len(fins) != 1 or next(iter(fins)) != inicio + dt.timedelta(days=6):
+            raise ValueError("CVUs com semanas operativas incompatíveis")
+        fim = next(iter(fins))
+        result = []
+        for nome_ativo, codigo in CODIGOS.items():
+            row = grupo[str(codigo)]
+            if normalizar(row["nom_usina"]) != normalizar(NOMES[codigo]):
+                raise ValueError(f"Nome incompatível com código ONS {codigo}: {row['nom_usina']}")
+            result.append({"ativo": nome_ativo, "codigo": codigo, "nome": row["nom_usina"],
+                           "valor": str(numero(row["val_cvu"], 0))})
+        return {"inicio": inicio.isoformat(), "revisao": revisao, "fim": fim.isoformat(),
+                "semana_vigente_no_corte": inicio <= corte <= fim, "dados": result}
+    if nome == "pld":
+        valid = [(data(x["DIA"]), x) for x in rows if data(x["DIA"]) <= corte]
+        ultima = max(d for d, _ in valid)
+        dia = grupo_unico((x for d, x in valid if d == ultima), "SUBMERCADO", PLD_SUBS)
+        week = [(d, x) for d, x in valid if 1 <= (ultima - d).days <= 7]
+        expected = {(ultima - dt.timedelta(days=i), s) for i in range(1, 8) for s in PLD_SUBS}
+        actual = {(d, x["SUBMERCADO"].strip().upper()) for d, x in week}
+        complete = len(week) == 28 and actual == expected
+        avg = sum(numero(x["PLD_MEDIA_DIA"], 0) for _, x in week) / 28 if complete else None
+        return {"data": ultima.isoformat(), "media_7_dias_status": "completa" if complete else "incompleta_ou_duplicada",
+                "periodo_media": [(ultima - dt.timedelta(days=7)).isoformat(),
+                                  (ultima - dt.timedelta(days=1)).isoformat()],
+                "dados": [{"submercado": s, "valor": str(numero(dia[s]["PLD_MEDIA_DIA"], 0))}
+                          for s in sorted(PLD_SUBS)],
+                "media_7_dias_anteriores": round(avg, 4) if avg is not None else None,
+                "amostras_media": len(week)}
+    raise ValueError(f"Indicador desconhecido: {nome}")
+
+
+def main():
+    out = {"coleta": "GitHub Actions; CSV oficiais; conferência editorial obrigatória",
+           "executado_em": dt.datetime.now(ZoneInfo("America/Sao_Paulo")).isoformat()}
+    failed = False
+    for name, url in FONTES.items():
+        try:
+            rows = ler(name, url)
+            result = resumo(name, rows)
+            out[name] = {"fonte": url, "linhas": len(rows), **result}
+            if result.get("media_7_dias_status") == "incompleta_ou_duplicada" or result.get("semana_vigente_no_corte") is False:
+                out[name]["alerta"] = "Cobertura insuficiente para atualização; preservar referência anterior"
+                failed = True
+        except Exception as exc:
+            out[name] = {"fonte": url, "erro": str(exc)[:250]}
+            failed = True
+    out["status"] = "parcial" if failed else "coleta_conferida_estruturalmente"
+    print(json.dumps(out, ensure_ascii=False))
+    f = ROOT / "dados/auditoria/indicadores_2026_execucao.json"
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
