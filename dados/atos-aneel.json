@@ -183,6 +183,31 @@
           "resumo": "Abre a CP MME nº 243/2026 sobre metodologia e métricas de avaliação da flexibilidade operativa do SIN. Notas Técnicas nº 271/2026/DPOG/SNTEP e EPE/DEE/SGR/095/2026. Contribuições até 11/01/2027. A consulta aborda aspectos conceituais da flexibilidade, sem definir limites de risco ou novos critérios de garantia de suprimento nesta etapa. Processo nº 48340.004797/2026-37. DOU de 27/11, edição 223, Seção 1 extra, p. 13; inteiro teor em espelho, corroborado pelo MME e Brasil Participativo."
         }
       ]
+    },
+    "2026-12-02": {
+      "data": "2026-12-02",
+      "executado_em": null,
+      "status": "registro_editorial_fonte_secundaria",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial em 02/12/2026 com base em notícia da agência eixos publicada na mesma data; íntegra do DOU não acessível nesta consulta. Não representa varredura integral da edição do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Resolução Normativa ANEEL nº 1.182/2026 · Reforma tributária nos contratos e CVUs",
+          "url": "https://eixos.com.br/energia/aneel-regulamenta-transicao-da-reforma-tributaria-para-contratos-e-tarifas-de-energia/",
+          "data_dou": "2026-12-02",
+          "ativos": [
+            "Geração termelétrica",
+            "Comercialização",
+            "CVU",
+            "Contratos regulados"
+          ],
+          "status": "publicacao_dou_reportada_fonte_secundaria_integra_pendente",
+          "resumo": "Segundo a agência eixos (02/12), estabelece ajustes nos preços e receitas dos contratos regulados abrangidos, com retirada de PIS/Cofins (3,65% ou 9,25%, conforme regime) para fatos geradores a partir de janeiro de 2027, e exclusão desses tributos dos CVUs termelétricos. A notícia informa prazo de dez dias da publicação para declaração do regime tributário aplicável aos contratos, com aplicação de 9,25% na ausência de declaração. Atenção: verificar enquadramento dos contratos, destinatários e prazo efetivo, além dos procedimentos de atualização dos CVUs, após conferência da íntegra oficial. Fonte secundária; íntegra do DOU pendente.",
+          "publicado_leis_org": null
+        }
+      ]
     }
   },
   "ultimo_status": "inconclusivo",
