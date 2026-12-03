@@ -206,6 +206,20 @@
           "status": "publicacao_dou_reportada_fonte_secundaria_integra_pendente",
           "resumo": "Segundo a agência eixos (02/12), estabelece ajustes nos preços e receitas dos contratos regulados abrangidos, com retirada de PIS/Cofins (3,65% ou 9,25%, conforme regime) para fatos geradores a partir de janeiro de 2027, e exclusão desses tributos dos CVUs termelétricos. A notícia informa prazo de dez dias da publicação para declaração do regime tributário aplicável aos contratos, com aplicação de 9,25% na ausência de declaração. Atenção: verificar enquadramento dos contratos, destinatários e prazo efetivo, além dos procedimentos de atualização dos CVUs, após conferência da íntegra oficial. Fonte secundária; íntegra do DOU pendente.",
           "publicado_leis_org": null
+        },
+        {
+          "titulo": "Despacho ANEEL nº 4.583, de 1º de dezembro de 2026 · CTJL",
+          "url": "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional-de-energia",
+          "fonte_complementar": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario02122026.pdf/71fcb014-06e3-6de3-2921-3eba6a783cdb#page=24",
+          "data_dou": "2026-12-02",
+          "data_ato": "2026-12-01",
+          "ativos": [
+            "Diamante",
+            "CTJL"
+          ],
+          "status": "publicacao_dou_espelho_confirmada_ccee_anexos_pendentes",
+          "resumo": "Altera o Despacho ANEEL nº 4.008/2026 e substitui seus Anexos I e II, com valores referenciados a janeiro de 2025. Os efeitos econômicos do reequilíbrio do CER CTJL nº 478/2025 abrangem 01/04/2026 a 31/12/2026, com restabelecimento dos valores originais de CVU e Receita Fixa a partir de 01/01/2027. Determina à CCEE a aplicação dos valores homologados e a contabilização das diferenças. Processos nº 48500.011033/2026-18 e 48500.028922/2026-14. DOU de 02/12/2026, Seção 1, edição 226, p. 150; texto publicado em espelho e corroborado pela CCEE. Anexos pendentes de conferência.",
+          "publicado_leis_org": null
         }
       ]
     }
