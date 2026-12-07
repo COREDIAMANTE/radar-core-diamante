@@ -4186,4 +4186,59 @@
     "validacao": "Validar documento primário ANEEL/DOU. Falha de acesso ou ausência em coleta parcial não significa ausência de publicação.",
     "estado_operacional": "Regras editoriais cadastradas; coleta automática de atos e alertas de prazo ainda dependem de implementação e validação."
   }
+,
+  "previa_2026_12_08": {
+    "edicao": "2026-12-08",
+    "corte_preliminar": "2026-12-07",
+    "status": "rascunho; não publicar sem fechamento",
+    "evidencias": [
+      {
+        "tema": "LRCAP 2026 armazenamento",
+        "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos",
+        "data": "2026-12-04",
+        "resultado": "2.997 MW; 93 projetos; R$ 20,43 bilhões estimados; deságio médio 53,51%; produto B 824,24 MW; 24 projetos; R$ 738,17 mil/MW.ano"
+      },
+      {
+        "tema": "PL 3716/2026",
+        "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692",
+        "data": "2026-12-04",
+        "resultado": "Pareceres preliminares 1 e 2 apresentados em 02/12; matéria não apreciada em 02, 03 e 04/12; aguarda plenário, urgência. Objeto: rateio do custo do armazenamento, não mercado de carbono."
+      },
+      {
+        "tema": "CP 047/2026",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-tratar-das-regras-de-experimentacao-regulatoria-no-setor-eletrico",
+        "prazo": "2027-03-03",
+        "resultado": "Experimentação regulatória; potencial setorial, impacto direto não demonstrado."
+      },
+      {
+        "tema": "CP 045/2026",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-propoe-aprimorar-o-banco-de-precos-de-referencia-da-aneel",
+        "prazo": "2027-02-28",
+        "resultado": "Banco de Preços de Referência; não selecionada como destaque por falta de nexo direto demonstrado."
+      },
+      {
+        "tema": "CP 046/2026",
+        "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/luz-do-povo-familias-tem-ate-30-de-abril-de-2027-para-regularizar-o-cadastro",
+        "prazo": "2027-01-29",
+        "resultado": "Tratamento das famílias sem regularização cadastral; sem nexo direto identificado."
+      },
+      {
+        "tema": "PMO dezembro RV1",
+        "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-05_12_26%20a%2011_12_26.pdf",
+        "competencia": "05–11/12/2026",
+        "paginas": [
+          1,
+          4,
+          21,
+          22
+        ],
+        "resultado": "CMO SE/CO, S, NE 3,37; N 289,25 R$/MWh. ENA mensal 132%, 240%, 47%, 44% MLT respectivamente. CVU dos sete ativos iguais à RV0; nomes e valores conferidos visualmente, códigos preservados do cadastro anterior."
+      }
+    ],
+    "pendencias": [
+      "Revalidar PLD diário e média 01–07/12, EAR observado, forward, combustíveis e eventual novo PMO/ato aplicável.",
+      "Revalidar processos ANEEL/TCU, CPs/TS, status de contribuição CP 243 e atos publicados até fechamento.",
+      "Revisar notícias legadas de 01/12, menu e arquivamento da edição anterior; sincronizar Atos do Dia sem sobrescrever main; atualizar metadados e validar publicação."
+    ]
+  }
 }
