@@ -508,7 +508,7 @@
     "linguagem_editorial": "Na edição visível, usar linguagem institucional, objetiva e impessoal. Excluir comentários sobre bastidores, coleta, confirmações internas, conferência de documentos e origem interna dos prazos (ex.: 'prazo informado pelo CORE', 'não confirmado nesta coleta', 'último status informado'). Registrar limitações de pesquisa e origem dos dados no cadastro de evidências, sem converter ausência de informação em fato. Preservar datas de referência, fontes, natureza das cotações e incertezas materiais.",
     "exclusoes_monitor_08_12": "Por orientação do CORE, retirar do acompanhamento ativo o processo ANEEL 48500.011030/2026-84 (reajuste RF CER) e CP MME 239/2026; não reinserir sem orientação expressa. Manter CP ANEEL 037/2026. TCU 005.914/2026-4: prazo final 11/12/2026.",
     "sinalizacao_visual": "Exibir somente o sinalizador de alerta (!) para prioridade alta. Não utilizar sinalizador de relevância (◆), nem reservar espaço para ele. Notícias relevantes comuns permanecem sem ícone; manter acessibilidade dos alertas.",
-    "especial_edicao": "Preservar página especial de leilões vinculada à edição 08/12/2026 e seu link ao arquivar essa edição. Não replicar o botão Especial · Leilões nas edições posteriores; preservar arquivo separado e excluir do seletor de edições regulares.",
+    "especial_edicao": "Preservar a página de leilões vinculada exclusivamente à edição 08/12/2026, com cartão branco translúcido na capa e retorno azul/laranja. Ao arquivar a edição, preservar link; não copiar cartão nas próximas edições nem incluir a página no seletor de edições regulares.",
     "especial_leiloes_neutralidade": "O especial LRCAP 08/12/2026 deve ser estritamente factual e impessoal, sem referências ao CORE ou à Diamante no conteúdo visível, análises prospectivas, opiniões, sugestões ou impactos empresariais. Manter resultados, regras, explicações técnicas, cronograma, fontes e situação jurídica documentada.",
     "especial_publico_tecnico": "Público profissional do setor elétrico: escrever para especialistas. Priorizar dados inéditos, números, requisitos específicos, regras contratuais, atos e prazos. Eliminar definições elementares (MW/MWh, atribuições ordinárias de órgãos), perguntas introdutórias, exemplos didáticos, comentários óbvios, ressalvas redundantes e repetição de tabelas. Preservar qualificações materiais dos dados, como resultado provisório, data-base e natureza de estimativas."
   },
@@ -4351,6 +4351,15 @@
           },
           "status": "Resultados provisórios; relatórios completos conferidos visualmente nas cinco páginas em 08/12/2026."
         }
+      },
+      "auditoria_final": {
+        "edicao": "2026-12-08",
+        "revisao": "19",
+        "escopo": "index.html, página LRCAP, atos-aneel.json e fontes; reprocessamento dos CSVs CCEE/ONS; conferência de fontes primárias",
+        "indicadores": "PLD 28 registros únicos, média 59,871428571; 08/12 quatro médias de 57,31. EAR 06/12, CMO 05–11/12 e sete CVUs RV1 conferidos; PMO tabelas 2 e 7 e seção 9 visualmente conferidos. EIA Daily Prices 07/12, ICE Last Dec26 156,100 em 07/12; Dcide boletim 49 acessado pelo portal e conferido visualmente.",
+        "regulacao": "CO 958/26 prazo 14/12; CP 243 fonte Brasil Participativo e MME, CP47, CP40, SBCE, Novo Modelo, PDE e PL 3716 reconferidos. TS 22/2024 aviso DOU 21/10: 22/10–20/12/2026; 20/12 domingo, eventual prorrogação não confirmada diretamente; não afirmar prazo 21/12 sem fonte específica. TCU prazo 11/12 por orientação expressa do usuário. Despacho 4583 espelho DOU, sem nova conferência dos anexos.",
+        "leiloes": "InfoLeilão 031, totais nominais A/B, informes EPE A/B e Portaria 136 conferidos. Resultado provisório; Pdisp com beta, ratificação e RF proporcional, referência da RF e início do suprimento. Relatórios nominais originais mantidos.",
+        "limites": "Não foi possível acessar a URL publicada via consulta web. Links externos conferidos por amostragem das fontes principais, não se certifica disponibilidade contínua. STF link direto instável; referências alternativas existentes. Registro de Atos do Dia não equivale a varredura integral do DOU. Autorização de redistribuição Dcide não confirmada; repositório público."
       }
     }
   },
@@ -4708,6 +4717,15 @@
         },
         "status": "Resultados provisórios; relatórios completos conferidos visualmente nas cinco páginas em 08/12/2026."
       }
+    },
+    "auditoria_final": {
+      "edicao": "2026-12-08",
+      "revisao": "19",
+      "escopo": "index.html, página LRCAP, atos-aneel.json e fontes; reprocessamento dos CSVs CCEE/ONS; conferência de fontes primárias",
+      "indicadores": "PLD 28 registros únicos, média 59,871428571; 08/12 quatro médias de 57,31. EAR 06/12, CMO 05–11/12 e sete CVUs RV1 conferidos; PMO tabelas 2 e 7 e seção 9 visualmente conferidos. EIA Daily Prices 07/12, ICE Last Dec26 156,100 em 07/12; Dcide boletim 49 acessado pelo portal e conferido visualmente.",
+      "regulacao": "CO 958/26 prazo 14/12; CP 243 fonte Brasil Participativo e MME, CP47, CP40, SBCE, Novo Modelo, PDE e PL 3716 reconferidos. TS 22/2024 aviso DOU 21/10: 22/10–20/12/2026; 20/12 domingo, eventual prorrogação não confirmada diretamente; não afirmar prazo 21/12 sem fonte específica. TCU prazo 11/12 por orientação expressa do usuário. Despacho 4583 espelho DOU, sem nova conferência dos anexos.",
+      "leiloes": "InfoLeilão 031, totais nominais A/B, informes EPE A/B e Portaria 136 conferidos. Resultado provisório; Pdisp com beta, ratificação e RF proporcional, referência da RF e início do suprimento. Relatórios nominais originais mantidos.",
+      "limites": "Não foi possível acessar a URL publicada via consulta web. Links externos conferidos por amostragem das fontes principais, não se certifica disponibilidade contínua. STF link direto instável; referências alternativas existentes. Registro de Atos do Dia não equivale a varredura integral do DOU. Autorização de redistribuição Dcide não confirmada; repositório público."
     }
   }
 }
