@@ -4070,8 +4070,8 @@
   },
   "validacao_operacional": {
     "data": "2026-12-08",
-    "mercado": "PLD 08/12 e média 01–07/12; EAR InfoPLD 06/12; PMO RV1 05–11/12; EIA 01/12; ICE e forward anteriores explicitamente datados.",
-    "curva_forward": "Semana 49 mantida como referência anterior; semana 50 não validada.",
+    "mercado": "CSV CCEE PLD 08/12 e média 01–07/12; CSV ONS EAR 06/12 e PMO RV1 05–11/12; EIA 01/12; Newcastle fechamento 07/12 via Investing.",
+    "curva_forward": "Boletim oficial semana 49 de 02/12 confirmado; semana 50 ainda não localizada.",
     "regulacao": "REN 1182/2026; CO CCEE 958/26; LRCAP armazenamento; PL 3716; CP47; Novo Modelo.",
     "processos": "Cinco processos permanentes preservados; status interno não atualizado sem evidência.",
     "ultima_edicao": {
@@ -4084,7 +4084,8 @@
           "valor": 57.31,
           "unidade": "R$/MWh",
           "fonte": "https://www.ccee.org.br/login/pages/pld/",
-          "metodo": "24 horas em cada um dos quatro submercados"
+          "metodo": "24 horas em cada um dos quatro submercados",
+          "validacao_csv": "pld_media_diaria_2026 (3).csv: 4 submercados em 08/12, todos 57,31"
         },
         "pld_semanal": {
           "periodo": "01–07/12/2026",
@@ -4099,15 +4100,18 @@
           ],
           "valor": 59.87,
           "metodo": "média simples de 28 observações iguais entre submercados",
-          "fonte": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario07122026.pdf/00f56b6d-a466-bc18-b181-e0e288467a4c"
+          "fonte": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario07122026.pdf/00f56b6d-a466-bc18-b181-e0e288467a4c",
+          "validacao_csv": "28 registros únicos, média 59,87142857142857; arredondada 59,87"
         },
         "ear": {
           "data": "2026-12-06",
-          "SECO": 58.8,
-          "S": 85.5,
-          "NE": 58.2,
-          "N": 49.3,
-          "fonte": "InfoPLD CCEE 07/12; CSV ONS atual não obtido"
+          "SECO": 58.7699,
+          "S": 85.4893,
+          "NE": 59.1094,
+          "N": 49.2729,
+          "fonte": "CSV ONS EAR_DIARIO_SUBSISTEMA_2026 (2).csv",
+          "url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+          "observacao": "Nordeste corrigido de 58,2% (referência anterior) para 59,1094% na base oficial; gráfico a uma casa decimal."
         },
         "cmo": {
           "periodo": "05–11/12/2026",
@@ -4115,7 +4119,8 @@
           "S": 3.37,
           "NE": 3.37,
           "N": 289.25,
-          "fonte": "PMO dezembro RV1, tabela 7, p.15"
+          "fonte": "PMO dezembro RV1, tabela 7, p.15",
+          "validacao_csv": "CMO_SEMANAL_2026 (1).csv: 4 subsistemas na data de fim da semana 11/12"
         },
         "cvu": {
           "periodo": "05–11/12/2026",
@@ -4128,7 +4133,8 @@
             "163": 437.32,
             "167": 431.92,
             "176": 428.3
-          }
+          },
+          "validacao_csv": "CVU_USINA_TERMICA_2026 (5).csv: PMO dezembro RV1, códigos 24,25,26,27,163,167,176, todos coincidentes"
         },
         "henry": {
           "data": "2026-12-01",
@@ -4143,10 +4149,26 @@
           "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
         },
         "newcastle": {
-          "status": "referência histórica de 30/11 preservada; nova cotação não confirmada"
+          "data": "2026-12-07",
+          "contrato": "dez/26",
+          "valor": 156.2,
+          "unidade": "US$/t",
+          "tipo": "fechamento diário publicado por Investing, ICE; ajuste oficial não confirmado",
+          "fonte": "https://au.investing.com/commodities/newcastle-coal-futures-historical-data"
         },
         "forward": {
-          "status": "semana 49 preservada; endpoint indisponível e semana 50 não confirmada"
+          "semana": 49,
+          "base": "2026-11-30",
+          "publicacao_boletim": "2026-12-02",
+          "convencional_trimestre": 126.85,
+          "convencional_longo": 223.74,
+          "incentivada50_trimestre": 154.21,
+          "incentivada50_longo": 250.99,
+          "unidade": "R$/MWh",
+          "trimestre": "dez/2026 a fev/2027",
+          "longo": "2028 a 2031",
+          "fonte": "https://www.dcide.com.br/wp-content/uploads/2026/12/Boletim-Semanal-Semana-49.pdf",
+          "status": "Boletim oficial localizado e conferido visualmente; semana 50 não localizada em 08/12. Valores já constantes da edição mantidos."
         }
       },
       "regulacao": [
@@ -4173,7 +4195,7 @@
         "Pauta 25ª RPO identificada no portal ANEEL, itens e resultado não confirmados.",
         "Consulta direta de DOU/Leis.org não exaustiva; Atos do Dia independente.",
         "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
-        "Forward semana 50 e Newcastle sem nova referência validada; não apresentar como cotação atual."
+        "Semana 50 da Dcide não localizada; ajuste oficial ICE não confirmado; fechamento de 07/12 disponível via Investing."
       ],
       "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
       "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas.",
@@ -4181,9 +4203,10 @@
       "auditoria_08_12": {
         "pld_media_recalculada": 59.87,
         "henry_brent": "EIA séries reconferidas: última observação 01/12, divulgação 02/12, próxima divulgação 09/12.",
-        "forward": "Endpoint indisponível; semana 50 não localizada.",
-        "newcastle": "Página oficial ICE localizada; tabela de cotações Dec26 não extraída.",
-        "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente."
+        "forward": "Boletim Dcide semana 49 de 02/12 verificado visualmente; semana 50 não localizada.",
+        "newcastle": "Fechamento 07/12 156,20 via Investing; ajuste oficial ICE não confirmado.",
+        "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente.",
+        "csv": "PLD, CMO e CVU coincidentes; EAR corrigido conforme base ONS."
       },
       "atualizacao_core": {
         "data": "2026-12-08",
@@ -4193,6 +4216,11 @@
         "tcu_005914": "Sem informação nova sobre protocolo da manifestação; prazo informado permanece 11/12/2026.",
         "ren_1182": "Sem informação sobre envio da declaração; prazo oficial 14/12/2026.",
         "regra": "Sem informação não equivale a não realização; não inferir alteração de mérito ou cumprimento de obrigação."
+      },
+      "revisao_07": {
+        "validacao": "Quatro CSVs encaminhados pelo CORE conferidos por data, códigos ONS e subsistemas. PLD, CMO, CVU coincidentes; EAR Nordeste corrigido.",
+        "newcastle": "Atualizado para fechamento 07/12, fonte secundária explicitada.",
+        "forward": "Boletim 49 confirmado; horizontes e data de publicação corrigidos."
       }
     }
   },
@@ -4289,7 +4317,8 @@
         "valor": 57.31,
         "unidade": "R$/MWh",
         "fonte": "https://www.ccee.org.br/login/pages/pld/",
-        "metodo": "24 horas em cada um dos quatro submercados"
+        "metodo": "24 horas em cada um dos quatro submercados",
+        "validacao_csv": "pld_media_diaria_2026 (3).csv: 4 submercados em 08/12, todos 57,31"
       },
       "pld_semanal": {
         "periodo": "01–07/12/2026",
@@ -4304,15 +4333,18 @@
         ],
         "valor": 59.87,
         "metodo": "média simples de 28 observações iguais entre submercados",
-        "fonte": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario07122026.pdf/00f56b6d-a466-bc18-b181-e0e288467a4c"
+        "fonte": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario07122026.pdf/00f56b6d-a466-bc18-b181-e0e288467a4c",
+        "validacao_csv": "28 registros únicos, média 59,87142857142857; arredondada 59,87"
       },
       "ear": {
         "data": "2026-12-06",
-        "SECO": 58.8,
-        "S": 85.5,
-        "NE": 58.2,
-        "N": 49.3,
-        "fonte": "InfoPLD CCEE 07/12; CSV ONS atual não obtido"
+        "SECO": 58.7699,
+        "S": 85.4893,
+        "NE": 59.1094,
+        "N": 49.2729,
+        "fonte": "CSV ONS EAR_DIARIO_SUBSISTEMA_2026 (2).csv",
+        "url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+        "observacao": "Nordeste corrigido de 58,2% (referência anterior) para 59,1094% na base oficial; gráfico a uma casa decimal."
       },
       "cmo": {
         "periodo": "05–11/12/2026",
@@ -4320,7 +4352,8 @@
         "S": 3.37,
         "NE": 3.37,
         "N": 289.25,
-        "fonte": "PMO dezembro RV1, tabela 7, p.15"
+        "fonte": "PMO dezembro RV1, tabela 7, p.15",
+        "validacao_csv": "CMO_SEMANAL_2026 (1).csv: 4 subsistemas na data de fim da semana 11/12"
       },
       "cvu": {
         "periodo": "05–11/12/2026",
@@ -4333,7 +4366,8 @@
           "163": 437.32,
           "167": 431.92,
           "176": 428.3
-        }
+        },
+        "validacao_csv": "CVU_USINA_TERMICA_2026 (5).csv: PMO dezembro RV1, códigos 24,25,26,27,163,167,176, todos coincidentes"
       },
       "henry": {
         "data": "2026-12-01",
@@ -4348,10 +4382,26 @@
         "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
       },
       "newcastle": {
-        "status": "referência histórica de 30/11 preservada; nova cotação não confirmada"
+        "data": "2026-12-07",
+        "contrato": "dez/26",
+        "valor": 156.2,
+        "unidade": "US$/t",
+        "tipo": "fechamento diário publicado por Investing, ICE; ajuste oficial não confirmado",
+        "fonte": "https://au.investing.com/commodities/newcastle-coal-futures-historical-data"
       },
       "forward": {
-        "status": "semana 49 preservada; endpoint indisponível e semana 50 não confirmada"
+        "semana": 49,
+        "base": "2026-11-30",
+        "publicacao_boletim": "2026-12-02",
+        "convencional_trimestre": 126.85,
+        "convencional_longo": 223.74,
+        "incentivada50_trimestre": 154.21,
+        "incentivada50_longo": 250.99,
+        "unidade": "R$/MWh",
+        "trimestre": "dez/2026 a fev/2027",
+        "longo": "2028 a 2031",
+        "fonte": "https://www.dcide.com.br/wp-content/uploads/2026/12/Boletim-Semanal-Semana-49.pdf",
+        "status": "Boletim oficial localizado e conferido visualmente; semana 50 não localizada em 08/12. Valores já constantes da edição mantidos."
       }
     },
     "regulacao": [
@@ -4378,7 +4428,7 @@
       "Pauta 25ª RPO identificada no portal ANEEL, itens e resultado não confirmados.",
       "Consulta direta de DOU/Leis.org não exaustiva; Atos do Dia independente.",
       "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
-      "Forward semana 50 e Newcastle sem nova referência validada; não apresentar como cotação atual."
+      "Semana 50 da Dcide não localizada; ajuste oficial ICE não confirmado; fechamento de 07/12 disponível via Investing."
     ],
     "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
     "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas.",
@@ -4386,9 +4436,10 @@
     "auditoria_08_12": {
       "pld_media_recalculada": 59.87,
       "henry_brent": "EIA séries reconferidas: última observação 01/12, divulgação 02/12, próxima divulgação 09/12.",
-      "forward": "Endpoint indisponível; semana 50 não localizada.",
-      "newcastle": "Página oficial ICE localizada; tabela de cotações Dec26 não extraída.",
-      "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente."
+      "forward": "Boletim Dcide semana 49 de 02/12 verificado visualmente; semana 50 não localizada.",
+      "newcastle": "Fechamento 07/12 156,20 via Investing; ajuste oficial ICE não confirmado.",
+      "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente.",
+      "csv": "PLD, CMO e CVU coincidentes; EAR corrigido conforme base ONS."
     },
     "atualizacao_core": {
       "data": "2026-12-08",
@@ -4398,6 +4449,11 @@
       "tcu_005914": "Sem informação nova sobre protocolo da manifestação; prazo informado permanece 11/12/2026.",
       "ren_1182": "Sem informação sobre envio da declaração; prazo oficial 14/12/2026.",
       "regra": "Sem informação não equivale a não realização; não inferir alteração de mérito ou cumprimento de obrigação."
+    },
+    "revisao_07": {
+      "validacao": "Quatro CSVs encaminhados pelo CORE conferidos por data, códigos ONS e subsistemas. PLD, CMO, CVU coincidentes; EAR Nordeste corrigido.",
+      "newcastle": "Atualizado para fechamento 07/12, fonte secundária explicitada.",
+      "forward": "Boletim 49 confirmado; horizontes e data de publicação corrigidos."
     }
   }
 }
