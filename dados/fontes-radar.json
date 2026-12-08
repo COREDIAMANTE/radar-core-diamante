@@ -504,7 +504,9 @@
     "22": "Navegação histórica: o link da edição atual nas páginas arquivadas deve apontar para a raiz com o rótulo Edição atual; a edição visualizada deve apontar ao seu próprio arquivo e ter aria-current=page. Preservar o conteúdo analítico histórico; corrigir somente a navegação e atributos técnicos.",
     "ineditismo_noticias": "Em cada edição, comparar capa e Atos, decisões e notícias com as edições anteriores e entre si. Publicar cada fato novo material uma única vez. Não republicar notícia antiga sem desdobramento verificável; assuntos pendentes continuam apenas no Monitor CORE, Agenda ou Processos. Preservar histórico e Atos do Dia. Se houver poucos fatos novos, publicar menos notícias, sem preenchimento artificial.",
     "preferencia_monitor_core": "Por orientação do CORE em 08/12/2026, não incluir bloco Agenda e ações CORE. Retirar CP ANEEL 47/2026, CP ANEEL 42/2026 e leilão de baterias dos temas em acompanhamento; não reinserir sem orientação expressa ou fato novo material. Preservar notícias inéditas e demais processos monitorados.",
-    "apresentacao_ear": "Apresentar EAR observado no próprio cartão do Painel Mercado como gráfico de barras horizontais por subsistema, escala fixa 0–100%, rótulo percentual explícito, fonte e data de referência; preservar acessibilidade e impressão. Enxugar notas e evitar duplicar notícias e processos entre seções, preservando dados e metodologia."
+    "apresentacao_ear": "Apresentar EAR observado no próprio cartão do Painel Mercado como gráfico de barras horizontais por subsistema, escala fixa 0–100%, rótulo percentual explícito, fonte e data de referência; preservar acessibilidade e impressão. Enxugar notas e evitar duplicar notícias e processos entre seções, preservando dados e metodologia.",
+    "linguagem_editorial": "Na edição visível, usar linguagem institucional, objetiva e impessoal. Excluir comentários sobre bastidores, coleta, confirmações internas, conferência de documentos e origem interna dos prazos (ex.: 'prazo informado pelo CORE', 'não confirmado nesta coleta', 'último status informado'). Registrar limitações de pesquisa e origem dos dados no cadastro de evidências, sem converter ausência de informação em fato. Preservar datas de referência, fontes, natureza das cotações e incertezas materiais.",
+    "exclusoes_monitor_08_12": "Por orientação do CORE, retirar do acompanhamento ativo o processo ANEEL 48500.011030/2026-84 (reajuste RF CER) e CP MME 239/2026; não reinserir sem orientação expressa. Manter CP ANEEL 037/2026. TCU 005.914/2026-4: prazo final 11/12/2026."
   },
   "historico_evidencias": [
     {
@@ -4073,7 +4075,7 @@
     "mercado": "CSV CCEE/ONS verificados; ICE último negócio de 07/12; EIA Daily Prices de 07/12, Henry Hub entrega no dia e Brent fechamento 04/12.",
     "curva_forward": "Dcide semana 49 diretamente confirmada, semana 50 não localizada.",
     "regulacao": "REN 1182/CO 958, LRCAP, PL 3716, CP 47, Novo Modelo e PDE 2036; Despacho 4583 CER CTJL.",
-    "processos": "Cinco processos permanentes preservados; status interno não atualizado sem evidência.",
+    "processos": "Quatro cards de acompanhamento ativo; exclusões conforme revisão 09; prazo TCU 11/12/2026.",
     "ultima_edicao": {
       "edicao": "2026-12-08",
       "corte": "2026-12-08 (manhã, horário de Brasília)",
@@ -4278,6 +4280,15 @@
         "regulacao": "Despacho 4.583/2026 atualizado no processo; PDE 2036 incluído como notícia inédita de 04/12. CCEE 958 reconferido.",
         "publicacao_anterior": "Revisão 07 workflow 48051709086 concluído com sucesso.",
         "limites": "Consulta direta pauta ANEEL e DOU não acessível; sem novas confirmações internas. Não assumir que não há outros atos. Semana 50 não localizada; ajuste oficial ICE não disponível."
+      },
+      "revisao_09": {
+        "exclusoes": [
+          "Reajuste da RF do CER (48500.011030/2026-84)",
+          "CP MME 239/2026"
+        ],
+        "prazo_tcu": "2026-12-11",
+        "fonte_prazo": "Orientação expressa do usuário em 08/12; documento processual não reconferido.",
+        "editorial": "Eliminadas observações de bastidores na edição corrente; ressalvas mantidas em evidências; quatro cards de processos restantes. Histórico e Atos do Dia preservados."
       }
     }
   },
@@ -4568,6 +4579,15 @@
       "regulacao": "Despacho 4.583/2026 atualizado no processo; PDE 2036 incluído como notícia inédita de 04/12. CCEE 958 reconferido.",
       "publicacao_anterior": "Revisão 07 workflow 48051709086 concluído com sucesso.",
       "limites": "Consulta direta pauta ANEEL e DOU não acessível; sem novas confirmações internas. Não assumir que não há outros atos. Semana 50 não localizada; ajuste oficial ICE não disponível."
+    },
+    "revisao_09": {
+      "exclusoes": [
+        "Reajuste da RF do CER (48500.011030/2026-84)",
+        "CP MME 239/2026"
+      ],
+      "prazo_tcu": "2026-12-11",
+      "fonte_prazo": "Orientação expressa do usuário em 08/12; documento processual não reconferido.",
+      "editorial": "Eliminadas observações de bastidores na edição corrente; ressalvas mantidas em evidências; quatro cards de processos restantes. Histórico e Atos do Dia preservados."
     }
   }
 }
