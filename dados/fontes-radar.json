@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "atualizado_em": "2026-12-01T13:04:00-03:00",
+  "atualizado_em": "2026-12-08",
   "repositorio": "COREDIAMANTE/radar-core-diamante",
   "descricao": "Cadastro canônico de fontes, metodologia e histórico de evidências do Radar CORE. Cadastro não equivale a validação dos valores publicados.",
   "fontes": [
@@ -3920,7 +3920,7 @@
     "intervalo_dias": 7,
     "inicio": "2026-10-16",
     "nova_edicao_por_execucao": true,
-    "ultima_edicao": "2026-12-01"
+    "ultima_edicao": "2026-12-08"
   },
   "referencias_edicoes": [
     {
@@ -4066,95 +4066,111 @@
     "excluidos_da_analise_ativa": []
   },
   "validacao_operacional": {
-    "data": "2026-12-01",
-    "mercado": "PLD 01/12 e média 24–30/11 via CCEE; CMO e sete CVUs PMO 28/11–04/12; EAR observado 29/11 via CSV ONS fornecido pelo CORE; Henry 24/11, Brent 27/11, Newcastle Dec26 último negócio ICE 30/11 14h47 GMT.",
-    "curva_forward": "F022/Denergia revalidado no endpoint público em 01/12: base 30/11, publicação 01/12, semana 49; quatro índices do SE/CO separados por tipo de energia e horizonte.",
-    "regulacao": "STF/ADI 8050 (decisão atribuída), MME CP 243 e 239, CCEE CO 933/26. Monitor CP37, CP40, CP42 e Gas Release. Complemento de auditoria: PL 3.716/2026 em urgência e consultas SBCE PB-MRV/PBCE anunciadas para 30/11. CP ANEEL 39/2026: resultado pautado no item 47 da 24ª RPO de 01/12. CP MME 239/2026: envio das contribuições confirmado pelo CORE.",
-    "processos": "Cinco processos permanentes: contribuições CP MME 239/ANEEL 37, reajuste da RF do CER, reequilíbrio do CER CTJL (48500.011033/2026-18), TCU 005.914/2026-4 e TCU 008.289/2025-5. Reequilíbrio reintegrado por orientação do CORE em 01/12/2026; efeitos até 31/12/2026, com impacto na RF e no CVU, conforme informado pelo CORE.",
+    "data": "2026-12-08",
+    "mercado": "PLD 08/12 e média 01–07/12; EAR InfoPLD 06/12; PMO RV1 05–11/12; EIA 01/12; ICE e forward anteriores explicitamente datados.",
+    "curva_forward": "Semana 49 mantida como referência anterior; semana 50 não validada.",
+    "regulacao": "REN 1182/2026; CO CCEE 958/26; LRCAP armazenamento; PL 3716; CP47; Novo Modelo.",
+    "processos": "Cinco processos permanentes preservados; status interno não atualizado sem evidência.",
     "ultima_edicao": {
-      "edicao": "2026-12-01",
-      "corte": "2026-12-01T13:04:00-03:00",
-      "cobertura": "Edição principal semanal com notícias materiais publicadas após o corte de 24/11; Insight CORE, Mercado, Monitor, Agenda, Ações e Processos permanentes revisados. PLD CCEE 01/12; média 24–30/11; CMO/CVU ONS 28/11–04/12; EAR observado 29/11; F022 base 30/11/publicação 01/12; combustíveis com data e produto identificados.",
-      "lacunas": [
-        "CP ANEEL 39/2026: item 47 pautado em 01/12; resultado não publicado na fonte consultada no corte. Não tratar como norma vigente.",
-        "Inteiro teor da decisão cautelar da ADI 8.050 não foi extraído no portal STF; processo e relator confirmados, resultado atribuído à cobertura especializada.",
-        "TCU 005.914/2026-4: prazo de 11/12 informado pelo CORE, sem confirmação documental nova.",
-        "Operacionalização CCEE do aditivo de receita fixa do CTJL ainda não confirmada.",
-        "Newcastle Dec26: último negócio ICE de 30/11 confirmado; preço de ajuste não apurado.",
-        "Henry Hub spot: última observação disponível 24/11; Brent spot: fechamento de 27/11 divulgado em 30/11.",
-        "Atos do Dia permanece independente; cadência, arquivo e conteúdo não foram alterados."
+      "edicao": "2026-12-08",
+      "corte": "2026-12-08 (manhã, horário de Brasília)",
+      "status": "fechamento manual",
+      "mercado": {
+        "pld": {
+          "data": "2026-12-08",
+          "valor": 57.31,
+          "unidade": "R$/MWh",
+          "fonte": "https://www.ccee.org.br/login/pages/pld/",
+          "metodo": "24 horas em cada um dos quatro submercados"
+        },
+        "pld_semanal": {
+          "periodo": "01–07/12/2026",
+          "valores_diarios": [
+            57.31,
+            59.94,
+            62.81,
+            67.11,
+            57.31,
+            57.31,
+            57.31
+          ],
+          "valor": 59.87,
+          "metodo": "média simples de 28 observações iguais entre submercados",
+          "fonte": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario07122026.pdf/00f56b6d-a466-bc18-b181-e0e288467a4c"
+        },
+        "ear": {
+          "data": "2026-12-06",
+          "SECO": 58.8,
+          "S": 85.5,
+          "NE": 58.2,
+          "N": 49.3,
+          "fonte": "InfoPLD CCEE 07/12; CSV ONS atual não obtido"
+        },
+        "cmo": {
+          "periodo": "05–11/12/2026",
+          "SECO": 3.37,
+          "S": 3.37,
+          "NE": 3.37,
+          "N": 289.25,
+          "fonte": "PMO dezembro RV1, tabela 7, p.15"
+        },
+        "cvu": {
+          "periodo": "05–11/12/2026",
+          "fonte": "PMO dezembro RV1, pp.21–22",
+          "valores": {
+            "24": 350.34,
+            "25": 410.4,
+            "26": 522.87,
+            "27": 419.92,
+            "163": 437.32,
+            "167": 431.92,
+            "176": 428.3
+          }
+        },
+        "henry": {
+          "data": "2026-12-01",
+          "valor": 3.14,
+          "unidade": "US$/MMBtu",
+          "fonte": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
+        },
+        "brent": {
+          "data": "2026-12-01",
+          "valor": 98.28,
+          "unidade": "US$/bbl",
+          "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+        },
+        "newcastle": {
+          "status": "referência histórica de 30/11 preservada; nova cotação não confirmada"
+        },
+        "forward": {
+          "status": "semana 49 preservada; endpoint indisponível e semana 50 não confirmada"
+        }
+      },
+      "regulacao": [
+        {
+          "tema": "REN 1182/2026; CP 39; CO CCEE 958/26",
+          "fontes": [
+            "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria",
+            "https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados",
+            "https://juridicoempauta.com.br/materia/1396163-resolucao-normativa-n-1-182-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional"
+          ],
+          "observacao": "ANEEL confirma regime, prazo normativo e penalidade; espelho DOU consultado, original CEDOC não acessível; CCEE comunicado indexado, íntegra não extraída. Prazo operacional exato não confirmado; meta prudencial 11/12, não afirmar como prazo oficial."
+        },
+        {
+          "tema": "Novo Modelo computacional",
+          "data": "2026-12-07",
+          "fonte": "https://www.ccee.org.br/-/ons-ccee-e-epe-atualizam-cronograma-de-validacao-com-agentes-do-novo-modelo-computacional-do-setor-eletrico",
+          "resultado": "Reuniões 08,15,22/12; cronograma indicativo"
+        }
       ],
-      "noticias_novas_materiais": true,
-      "revisao_mercado_em": "2026-12-01T13:04:00-03:00",
-      "revisao_regulatoria_em": "2026-12-01T13:04:00-03:00",
-      "prioridades_editoriais": {
-        "criticas": [
-          "ADI 8050 / ERCAP-SAE"
-        ],
-        "relevantes": [
-          "CP MME 243/2026",
-          "CP MME 239/2026",
-          "CCEE 933/26",
-          "SBCE: PB-MRV e PBCE",
-          "CP ANEEL 39/2026"
-        ]
-      },
-      "reconferencia_mercado": {
-        "data": "2026-12-01",
-        "confirmados": [
-          "EAR observado CSV ONS 29/11 (arquivo fornecido)",
-          "Newcastle Dec26 ICE último negócio 30/11",
-          "Dcide boletim oficial semana 48, última publicação localizada"
-        ],
-        "pendencia": "Semana 49 da Dcide ainda não localizada."
-      },
-      "auditoria_final": {
-        "data": "2026-12-01",
-        "alteracoes": [
-          "PL 3716 no monitor ERCAP",
-          "SBCE na seção 02",
-          "Panorama hidrológico em vez de repetir PLD",
-          "Data absoluta em chamada ANP",
-          "Detalhamento calendários CCEE",
-          "Revisão da redação técnica e prazos",
-          "Revisão solicitada pelo CORE: CP ANP 25/2026 movida para Atos e decisões sem sinalização; CP MME 243/2026 deslocada para a capa, preservando classificação Relevante.",
-          "CP ANEEL 39/2026 acrescentada ao segundo destaque da capa junto à CP MME 243/2026; resultado pautado para 01/12, sem confirmação de deliberação.",
-          "Revisão solicitada pelo CORE: CP MME 243 e CP ANEEL 39 em cards separados na capa; decisão STF/ADI 8050 transferida para Atos e decisões, preservada prioridade alta.",
-          "Revisão solicitada pelo CORE: restaurados os quatro cards de acompanhamento de processos da edição anterior; todos os campos de status apresentados como 'Status: xxx' para preenchimento manual, preservando descrição e fontes.",
-          "Revisão solicitada pelo CORE: ícones de prioridade alta e relevância restritos à Capa e aos Atos e decisões publicados; removido ícone dos processos em acompanhamento; regra permanente atualizada.",
-          "Revisão solicitada pelo CORE: CP ANP 25/2026 retirada da edição por ausência de intenção de contribuição; não reinserir no acompanhamento ativo sem nova orientação ou fato material.",
-          "Texto de apresentação da capa simplificado conforme orientação do CORE.",
-          "CP MME 239/2026: contribuições enviadas, conforme confirmação do usuário em 01/12/2026.",
-          "Auditoria técnica: metadados de mercado corrigidos; menu das oito edições históricas reparado sem mudar conteúdo; tratamento de falhas no carregamento de Atos do Dia; verificações de links internos, JSON, ícones e testes de regressão; coletores rejeitam dados incompletos, duplicados, nomes/códigos incompatíveis e revisões distintas de CVU.",
-          "Fechamento 13h04: F022 semana 49 atualizado; Insight CORE, Agenda e Ações incluídos; processo permanente ABCS restaurado; CP 39 mantida como pauta com resultado pendente."
-        ],
-        "verificacoes": [
-          "Sete CVUs e quatro CMOs reconferidos visualmente em PMO pp. 1,24,25",
-          "EAR reconferido no CSV, 1332 linhas; 29/11",
-          "Henry EIA 24/11, Brent EIA 27/11; Dcide semana 48 permanece vinculada",
-          "Histórico 24/11 existente preservado"
-        ],
-        "pendencias": [
-          "CP ANEEL 39/2026: item 47 pautado em 01/12; resultado não publicado na fonte consultada no corte. Não tratar como norma vigente.",
-          "Inteiro teor da decisão cautelar da ADI 8.050 não foi extraído no portal STF; processo e relator confirmados, resultado atribuído à cobertura especializada.",
-          "TCU 005.914/2026-4: prazo de 11/12 informado pelo CORE, sem confirmação documental nova.",
-          "Operacionalização CCEE do aditivo de receita fixa do CTJL ainda não confirmada.",
-          "Newcastle Dec26: último negócio ICE de 30/11 confirmado; preço de ajuste não apurado.",
-          "Henry Hub spot: última observação disponível 24/11; Brent spot: fechamento de 27/11 divulgado em 30/11.",
-          "Atos do Dia permanece independente; cadência, arquivo e conteúdo não foram alterados."
-        ]
-      },
-      "auditoria_tecnica": {
-        "data": "2026-12-01",
-        "revisao": "13",
-        "validacoes": "ONS CVU, CMO e EAR reconferidos; PLD CCEE preservado com evidência; F022 revalidado diretamente no endpoint público em 01/12.",
-        "publicacao": "Aguardando workflow Pages e verificação do HTML público.",
-        "pendencias": [
-          "Acesso CCEE/DOU/Leis.org sujeito a bloqueios externos.",
-          "Revisar recursos anuais dos coletores na transição para 2027.",
-          "Conferência visual em navegador e controle de acesso não cobertos integralmente pela validação estática."
-        ]
-      }
+      "lacunas": [
+        "Processos individuais ANEEL e TCU sem nova evidência de andamento; preservar último status CORE; prazo TCU 11/12 informado internamente.",
+        "Confirmar envio formal CP MME 243, operacionalização CCEE do aditivo CER e declaração tributária por contrato.",
+        "Pauta 25ª RPO identificada no portal ANEEL, itens e resultado não confirmados.",
+        "Consulta direta de DOU/Leis.org não exaustiva; Atos do Dia independente.",
+        "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
+        "Forward semana 50 e Newcastle sem nova referência validada; não apresentar como cotação atual."
+      ]
     }
   },
   "monitoramento_atos_aneel": {
@@ -4185,12 +4201,11 @@
     "historico": "Atribuir cada ato à data efetiva de publicação; inclusões retroativas devem ser identificadas.",
     "validacao": "Validar documento primário ANEEL/DOU. Falha de acesso ou ausência em coleta parcial não significa ausência de publicação.",
     "estado_operacional": "Regras editoriais cadastradas; coleta automática de atos e alertas de prazo ainda dependem de implementação e validação."
-  }
-,
+  },
   "previa_2026_12_08": {
     "edicao": "2026-12-08",
     "corte_preliminar": "2026-12-07",
-    "status": "rascunho; não publicar sem fechamento",
+    "status": "incorporada ao fechamento de 08/12",
     "evidencias": [
       {
         "tema": "LRCAP 2026 armazenamento",
@@ -4239,6 +4254,107 @@
       "Revalidar PLD diário e média 01–07/12, EAR observado, forward, combustíveis e eventual novo PMO/ato aplicável.",
       "Revalidar processos ANEEL/TCU, CPs/TS, status de contribuição CP 243 e atos publicados até fechamento.",
       "Revisar notícias legadas de 01/12, menu e arquivamento da edição anterior; sincronizar Atos do Dia sem sobrescrever main; atualizar metadados e validar publicação."
+    ]
+  },
+  "fechamento_2026_12_08": {
+    "edicao": "2026-12-08",
+    "corte": "2026-12-08 (manhã, horário de Brasília)",
+    "status": "fechamento manual",
+    "mercado": {
+      "pld": {
+        "data": "2026-12-08",
+        "valor": 57.31,
+        "unidade": "R$/MWh",
+        "fonte": "https://www.ccee.org.br/login/pages/pld/",
+        "metodo": "24 horas em cada um dos quatro submercados"
+      },
+      "pld_semanal": {
+        "periodo": "01–07/12/2026",
+        "valores_diarios": [
+          57.31,
+          59.94,
+          62.81,
+          67.11,
+          57.31,
+          57.31,
+          57.31
+        ],
+        "valor": 59.87,
+        "metodo": "média simples de 28 observações iguais entre submercados",
+        "fonte": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario07122026.pdf/00f56b6d-a466-bc18-b181-e0e288467a4c"
+      },
+      "ear": {
+        "data": "2026-12-06",
+        "SECO": 58.8,
+        "S": 85.5,
+        "NE": 58.2,
+        "N": 49.3,
+        "fonte": "InfoPLD CCEE 07/12; CSV ONS atual não obtido"
+      },
+      "cmo": {
+        "periodo": "05–11/12/2026",
+        "SECO": 3.37,
+        "S": 3.37,
+        "NE": 3.37,
+        "N": 289.25,
+        "fonte": "PMO dezembro RV1, tabela 7, p.15"
+      },
+      "cvu": {
+        "periodo": "05–11/12/2026",
+        "fonte": "PMO dezembro RV1, pp.21–22",
+        "valores": {
+          "24": 350.34,
+          "25": 410.4,
+          "26": 522.87,
+          "27": 419.92,
+          "163": 437.32,
+          "167": 431.92,
+          "176": 428.3
+        }
+      },
+      "henry": {
+        "data": "2026-12-01",
+        "valor": 3.14,
+        "unidade": "US$/MMBtu",
+        "fonte": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
+      },
+      "brent": {
+        "data": "2026-12-01",
+        "valor": 98.28,
+        "unidade": "US$/bbl",
+        "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+      },
+      "newcastle": {
+        "status": "referência histórica de 30/11 preservada; nova cotação não confirmada"
+      },
+      "forward": {
+        "status": "semana 49 preservada; endpoint indisponível e semana 50 não confirmada"
+      }
+    },
+    "regulacao": [
+      {
+        "tema": "REN 1182/2026; CP 39; CO CCEE 958/26",
+        "fontes": [
+          "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria",
+          "https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados",
+          "https://juridicoempauta.com.br/materia/1396163-resolucao-normativa-n-1-182-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional"
+        ],
+        "observacao": "ANEEL confirma regime, prazo normativo e penalidade; espelho DOU consultado, original CEDOC não acessível; CCEE comunicado indexado, íntegra não extraída. Prazo operacional exato não confirmado; meta prudencial 11/12, não afirmar como prazo oficial."
+      },
+      {
+        "tema": "Novo Modelo computacional",
+        "data": "2026-12-07",
+        "fonte": "https://www.ccee.org.br/-/ons-ccee-e-epe-atualizam-cronograma-de-validacao-com-agentes-do-novo-modelo-computacional-do-setor-eletrico",
+        "resultado": "Reuniões 08,15,22/12; cronograma indicativo"
+      }
+    ],
+    "lacunas": [
+      "Processos individuais ANEEL e TCU sem nova evidência de andamento; preservar último status CORE; prazo TCU 11/12 informado internamente.",
+      "Confirmar envio formal CP MME 243, operacionalização CCEE do aditivo CER e declaração tributária por contrato.",
+      "Pauta 25ª RPO identificada no portal ANEEL, itens e resultado não confirmados.",
+      "Consulta direta de DOU/Leis.org não exaustiva; Atos do Dia independente.",
+      "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
+      "Forward semana 50 e Newcastle sem nova referência validada; não apresentar como cotação atual."
     ]
   }
 }
