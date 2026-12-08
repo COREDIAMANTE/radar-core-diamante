@@ -125,3 +125,6 @@ details.tech summary{color:#fff}.tech-inner{gap:14px}
 
 /* Sinalização editorial: somente alertas de prioridade alta. */
 .core-relevant-icon{display:none!important}
+
+/* Seletor histórico: lista completa com rolagem em telas de altura reduzida. */
+.edition-menu{max-height:min(65vh,540px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
