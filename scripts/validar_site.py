@@ -14,6 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 PAGES = [ROOT / "index.html", ROOT / "atos.html", *sorted((ROOT / "edicoes").glob("*.html"))]
 ERRORS = []
 WARNINGS = []
+REGULAR_EDITIONS = sorted((p for p in (ROOT / "edicoes").glob("*.html") if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.html", p.name)), reverse=True)
+EXPECTED_MENU = ["/radar-core-diamante/", *("/radar-core-diamante/edicoes/" + p.name for p in REGULAR_EDITIONS)]
+
 
 class Scan(HTMLParser):
     def __init__(self):
@@ -99,13 +102,18 @@ for page in PAGES:
                 ERRORS.append(f"index.html: ícone de prioridade fora da capa e dos atos ({section})")
         if len(re.findall(r'<article class="highlight\b', html)) != 2:
             ERRORS.append("index.html: a capa deve ter exatamente dois destaques")
-    if page.name != "atos.html":
+    if page.name == "index.html" or page in REGULAR_EDITIONS:
         menu = re.search(r'<nav class="edition-menu"[^>]*>(.*?)</nav>', html, re.S)
-        if menu:
+        if not menu:
+            ERRORS.append(f"{page.name}: seletor de edições ausente")
+        else:
             current = re.findall(r'<a href="([^"]+)" aria-current="page"', menu.group(1))
             expected = "/radar-core-diamante/" + ("" if page.name == "index.html" else "edicoes/" + page.name)
             if len(current) != 1 or urlsplit(current[0]).path != expected:
-                (ERRORS if page.name == "index.html" else WARNINGS).append(f"{page.name}: menu não identifica a edição visualizada")
+                ERRORS.append(f"{page.name}: menu não identifica a edição visualizada")
+            destinations = [urlsplit(url).path for url in re.findall(r'<a href="([^"]+)"', menu.group(1))]
+            if destinations != EXPECTED_MENU:
+                ERRORS.append(f"{page.name}: menu incompleto, duplicado ou fora da ordem cronológica")
 
 for data in (ROOT / "dados").glob("*.json"):
     try:
