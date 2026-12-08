@@ -224,16 +224,6 @@
           "publicado_leis_org": null
         }
       ]
-    },
-    "2026-12-04": {
-      "data": "2026-12-04",
-      "executado_em": null,
-      "status": "inconclusivo",
-      "candidatos_verificados": null,
-      "avisos": [
-        "Busca editorial matinal em 04/12: nenhum novo ato de impacto direto confirmado nas buscas indexadas de 03 e 04/12. Consulta oficial do DOU indisponível; não equivale a ausência de atos. REN 1.182/2026 complementada na data original de 02/12. Metadados da coleta automática preservados."
-      ],
-      "atos": []
     }
   },
   "ultimo_status": "inconclusivo",
@@ -253,5 +243,17 @@
     "Busca indexada não retornou RSS verificável: site:in.gov.br/web/dou/-/ \"Pecém\"",
     "Busca indexada não retornou RSS verificável: site:in.gov.br/web/dou/-/ \"Itaqui\" \"ANEEL\""
   ],
-  "candidatos_verificados_ultima_execucao": 0
+  "candidatos_verificados_ultima_execucao": 0,
+  "registro_coletas_sem_ato": {
+    "2026-12-04": {
+      "data": "2026-12-04",
+      "executado_em": null,
+      "status": "inconclusivo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Busca editorial matinal em 04/12: nenhum novo ato de impacto direto confirmado nas buscas indexadas de 03 e 04/12. Consulta oficial do DOU indisponível; não equivale a ausência de atos. REN 1.182/2026 complementada na data original de 02/12. Metadados da coleta automática preservados."
+      ],
+      "atos": []
+    }
+  }
 }
