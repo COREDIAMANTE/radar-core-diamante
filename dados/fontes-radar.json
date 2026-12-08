@@ -502,7 +502,8 @@
     "20": "CP ANP 25/2026 retirada do acompanhamento ativo em 01/12/2026 por decisão editorial do CORE, que informou não pretender contribuir. Não reinserir sem nova orientação ou fato material pertinente. Preservar registros históricos.",
     "21": "Texto fixo de apresentação da capa: \"Principais movimentos regulatórios e de mercado da semana.\" Não acrescentar complementos.",
     "22": "Navegação histórica: o link da edição atual nas páginas arquivadas deve apontar para a raiz com o rótulo Edição atual; a edição visualizada deve apontar ao seu próprio arquivo e ter aria-current=page. Preservar o conteúdo analítico histórico; corrigir somente a navegação e atributos técnicos.",
-    "ineditismo_noticias": "Em cada edição, comparar capa e Atos, decisões e notícias com as edições anteriores e entre si. Publicar cada fato novo material uma única vez. Não republicar notícia antiga sem desdobramento verificável; assuntos pendentes continuam apenas no Monitor CORE, Agenda ou Processos. Preservar histórico e Atos do Dia. Se houver poucos fatos novos, publicar menos notícias, sem preenchimento artificial."
+    "ineditismo_noticias": "Em cada edição, comparar capa e Atos, decisões e notícias com as edições anteriores e entre si. Publicar cada fato novo material uma única vez. Não republicar notícia antiga sem desdobramento verificável; assuntos pendentes continuam apenas no Monitor CORE, Agenda ou Processos. Preservar histórico e Atos do Dia. Se houver poucos fatos novos, publicar menos notícias, sem preenchimento artificial.",
+    "preferencia_monitor_core": "Por orientação do CORE em 08/12/2026, não incluir bloco Agenda e ações CORE. Retirar CP ANEEL 47/2026, CP ANEEL 42/2026 e leilão de baterias dos temas em acompanhamento; não reinserir sem orientação expressa ou fato novo material. Preservar notícias inéditas e demais processos monitorados."
   },
   "historico_evidencias": [
     {
@@ -4172,7 +4173,8 @@
         "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
         "Forward semana 50 e Newcastle sem nova referência validada; não apresentar como cotação atual."
       ],
-      "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados."
+      "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
+      "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas."
     }
   },
   "monitoramento_atos_aneel": {
@@ -4358,6 +4360,7 @@
       "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
       "Forward semana 50 e Newcastle sem nova referência validada; não apresentar como cotação atual."
     ],
-    "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados."
+    "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
+    "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas."
   }
 }
