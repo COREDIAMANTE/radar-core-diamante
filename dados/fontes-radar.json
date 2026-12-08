@@ -4070,9 +4070,9 @@
   },
   "validacao_operacional": {
     "data": "2026-12-08",
-    "mercado": "CSV CCEE PLD 08/12 e média 01–07/12; CSV ONS EAR 06/12 e PMO RV1 05–11/12; EIA 01/12; Newcastle fechamento 07/12 via Investing.",
-    "curva_forward": "Boletim oficial semana 49 de 02/12 confirmado; semana 50 ainda não localizada.",
-    "regulacao": "REN 1182/2026; CO CCEE 958/26; LRCAP armazenamento; PL 3716; CP47; Novo Modelo.",
+    "mercado": "CSV CCEE/ONS verificados; ICE último negócio de 07/12; EIA Daily Prices de 07/12, Henry Hub entrega no dia e Brent fechamento 04/12.",
+    "curva_forward": "Dcide semana 49 diretamente confirmada, semana 50 não localizada.",
+    "regulacao": "REN 1182/CO 958, LRCAP, PL 3716, CP 47, Novo Modelo e PDE 2036; Despacho 4583 CER CTJL.",
     "processos": "Cinco processos permanentes preservados; status interno não atualizado sem evidência.",
     "ultima_edicao": {
       "edicao": "2026-12-08",
@@ -4137,24 +4137,49 @@
           "validacao_csv": "CVU_USINA_TERMICA_2026 (5).csv: PMO dezembro RV1, códigos 24,25,26,27,163,167,176, todos coincidentes"
         },
         "henry": {
-          "data": "2026-12-01",
-          "valor": 3.14,
+          "data": "2026-12-07",
+          "valor": 2.54,
           "unidade": "US$/MMBtu",
-          "fonte": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
+          "tipo": "spot para entrega no dia; SNL Energy republicado pela EIA",
+          "fonte": "https://www.eia.gov/todayinenergy/prices.php",
+          "serie_anterior": {
+            "data": "2026-12-01",
+            "valor": 3.14,
+            "unidade": "US$/MMBtu",
+            "fonte": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
+          }
         },
         "brent": {
-          "data": "2026-12-01",
-          "valor": 98.28,
+          "data": "2026-12-04",
+          "publicacao": "2026-12-07",
+          "valor": 96.89,
           "unidade": "US$/bbl",
-          "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+          "tipo": "fechamento spot Refinitiv republicado pela EIA",
+          "fonte": "https://www.eia.gov/todayinenergy/prices.php",
+          "serie_anterior": {
+            "data": "2026-12-01",
+            "valor": 98.28,
+            "unidade": "US$/bbl",
+            "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+          }
         },
         "newcastle": {
           "data": "2026-12-07",
+          "hora_gmt": "16:33",
           "contrato": "dez/26",
-          "valor": 156.2,
+          "valor": 156.1,
           "unidade": "US$/t",
-          "tipo": "fechamento diário publicado por Investing, ICE; ajuste oficial não confirmado",
-          "fonte": "https://au.investing.com/commodities/newcastle-coal-futures-historical-data"
+          "tipo": "último negócio ICE Futures Europe, não ajuste",
+          "fonte": "https://status.ice.com/products/1137/globalCOAL-Newcastle-Coal-Futures/data",
+          "observacao": "A página primária apresenta Last 156.100 e Time(GMT) 16:33; Investing 156,20 corresponde a fechamento em outra referência, não comparável diretamente.",
+          "referencia_anterior": {
+            "data": "2026-12-07",
+            "contrato": "dez/26",
+            "valor": 156.2,
+            "unidade": "US$/t",
+            "tipo": "fechamento diário publicado por Investing, ICE; ajuste oficial não confirmado",
+            "fonte": "https://au.investing.com/commodities/newcastle-coal-futures-historical-data"
+          }
         },
         "forward": {
           "semana": 49,
@@ -4168,7 +4193,7 @@
           "trimestre": "dez/2026 a fev/2027",
           "longo": "2028 a 2031",
           "fonte": "https://www.dcide.com.br/wp-content/uploads/2026/12/Boletim-Semanal-Semana-49.pdf",
-          "status": "Boletim oficial localizado e conferido visualmente; semana 50 não localizada em 08/12. Valores já constantes da edição mantidos."
+          "status": "Página oficial da Dcide em 08/12 aponta boletim 49 de 02/12; tabela conferida visualmente. Semana 50 não localizada. Boletim contém ressalva de redistribuição: confirmar autorização antes de divulgar a terceiros."
         }
       },
       "regulacao": [
@@ -4187,15 +4212,40 @@
           "data": "2026-12-07",
           "fonte": "https://www.ccee.org.br/-/ons-ccee-e-epe-atualizam-cronograma-de-validacao-com-agentes-do-novo-modelo-computacional-do-setor-eletrico",
           "resultado": "Reuniões 08,15,22/12; cronograma indicativo"
+        },
+        {
+          "tema": "Despacho ANEEL 4.583/2026",
+          "data_dou": "2026-12-02",
+          "processos": [
+            "48500.011033/2026-18",
+            "48500.028922/2026-14"
+          ],
+          "fontes": [
+            "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario03122026.pdf/4dbe9b1c-5f3d-96cc-ca47-17f1e348812c#page=24",
+            "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional-de-energia",
+            "https://captario.com.br/dou/ato/despacho-n-4-583-de-1-de-dezembro-de-2026-9024690106"
+          ],
+          "resultado": "Efeitos 01/04–31/12/2026; RF e CVU originais do CER restabelecidos em 01/01/2027; anexos substituídos; CCEE deve contabilizar diferenças.",
+          "lacuna": "PDF original ANEEL/DOU indisponível, screenshot do InfoPLD falhou; texto extraído da publicação CCEE corroborado por dois espelhos do DOU. Anexos não verificados."
+        },
+        {
+          "tema": "PDE 2036 Caderno de Geração",
+          "data": "2026-12-04",
+          "fontes": [
+            "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira/",
+            "https://epe.gov.br/pt/imprensa/noticias/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira"
+          ],
+          "resultado": "Cenário indicativo 31 GW térmicas a gás, 23 GW contribuição à demanda líquida máxima em 2036; custos operativos elevados a partir de 2031 em cenários desfavoráveis."
         }
       ],
       "lacunas": [
-        "Processos individuais ANEEL e TCU sem nova evidência de andamento; preservar último status CORE; prazo TCU 11/12 informado internamente.",
         "Confirmar envio formal CP MME 243, operacionalização CCEE do aditivo CER e declaração tributária por contrato.",
         "Pauta 25ª RPO identificada no portal ANEEL, itens e resultado não confirmados.",
         "Consulta direta de DOU/Leis.org não exaustiva; Atos do Dia independente.",
         "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
-        "Semana 50 da Dcide não localizada; ajuste oficial ICE não confirmado; fechamento de 07/12 disponível via Investing."
+        "Semana 50 da Dcide não localizada; ICE último negócio disponível, ajuste não confirmado.",
+        "Despacho 4.583 confirmado na CCEE e espelhos DOU; anexos e PDF oficial não extraídos. TCU e execução CCEE sem nova confirmação.",
+        "Dados Dcide: verificar autorização de divulgação a terceiros, pois boletim inclui ressalva de reprodução."
       ],
       "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
       "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas.",
@@ -4221,6 +4271,13 @@
         "validacao": "Quatro CSVs encaminhados pelo CORE conferidos por data, códigos ONS e subsistemas. PLD, CMO, CVU coincidentes; EAR Nordeste corrigido.",
         "newcastle": "Atualizado para fechamento 07/12, fonte secundária explicitada.",
         "forward": "Boletim 49 confirmado; horizontes e data de publicação corrigidos."
+      },
+      "revisao_08": {
+        "csv": "Reprocessados os quatro arquivos enviados; 28 registros únicos de PLD 01–07/12, média 59,87142857; 4 registros EAR em 06/12, 4 CMO em 11/12 e 7 códigos CVU RV1 em 05–11/12.",
+        "mercado": "ICE fonte primária e EIA Daily Prices; Dcide boletim 49 confirmado diretamente no site.",
+        "regulacao": "Despacho 4.583/2026 atualizado no processo; PDE 2036 incluído como notícia inédita de 04/12. CCEE 958 reconferido.",
+        "publicacao_anterior": "Revisão 07 workflow 48051709086 concluído com sucesso.",
+        "limites": "Consulta direta pauta ANEEL e DOU não acessível; sem novas confirmações internas. Não assumir que não há outros atos. Semana 50 não localizada; ajuste oficial ICE não disponível."
       }
     }
   },
@@ -4370,24 +4427,49 @@
         "validacao_csv": "CVU_USINA_TERMICA_2026 (5).csv: PMO dezembro RV1, códigos 24,25,26,27,163,167,176, todos coincidentes"
       },
       "henry": {
-        "data": "2026-12-01",
-        "valor": 3.14,
+        "data": "2026-12-07",
+        "valor": 2.54,
         "unidade": "US$/MMBtu",
-        "fonte": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
+        "tipo": "spot para entrega no dia; SNL Energy republicado pela EIA",
+        "fonte": "https://www.eia.gov/todayinenergy/prices.php",
+        "serie_anterior": {
+          "data": "2026-12-01",
+          "valor": 3.14,
+          "unidade": "US$/MMBtu",
+          "fonte": "https://www.eia.gov/dnav/ng/hist/rngwhhdd.htm"
+        }
       },
       "brent": {
-        "data": "2026-12-01",
-        "valor": 98.28,
+        "data": "2026-12-04",
+        "publicacao": "2026-12-07",
+        "valor": 96.89,
         "unidade": "US$/bbl",
-        "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+        "tipo": "fechamento spot Refinitiv republicado pela EIA",
+        "fonte": "https://www.eia.gov/todayinenergy/prices.php",
+        "serie_anterior": {
+          "data": "2026-12-01",
+          "valor": 98.28,
+          "unidade": "US$/bbl",
+          "fonte": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+        }
       },
       "newcastle": {
         "data": "2026-12-07",
+        "hora_gmt": "16:33",
         "contrato": "dez/26",
-        "valor": 156.2,
+        "valor": 156.1,
         "unidade": "US$/t",
-        "tipo": "fechamento diário publicado por Investing, ICE; ajuste oficial não confirmado",
-        "fonte": "https://au.investing.com/commodities/newcastle-coal-futures-historical-data"
+        "tipo": "último negócio ICE Futures Europe, não ajuste",
+        "fonte": "https://status.ice.com/products/1137/globalCOAL-Newcastle-Coal-Futures/data",
+        "observacao": "A página primária apresenta Last 156.100 e Time(GMT) 16:33; Investing 156,20 corresponde a fechamento em outra referência, não comparável diretamente.",
+        "referencia_anterior": {
+          "data": "2026-12-07",
+          "contrato": "dez/26",
+          "valor": 156.2,
+          "unidade": "US$/t",
+          "tipo": "fechamento diário publicado por Investing, ICE; ajuste oficial não confirmado",
+          "fonte": "https://au.investing.com/commodities/newcastle-coal-futures-historical-data"
+        }
       },
       "forward": {
         "semana": 49,
@@ -4401,7 +4483,7 @@
         "trimestre": "dez/2026 a fev/2027",
         "longo": "2028 a 2031",
         "fonte": "https://www.dcide.com.br/wp-content/uploads/2026/12/Boletim-Semanal-Semana-49.pdf",
-        "status": "Boletim oficial localizado e conferido visualmente; semana 50 não localizada em 08/12. Valores já constantes da edição mantidos."
+        "status": "Página oficial da Dcide em 08/12 aponta boletim 49 de 02/12; tabela conferida visualmente. Semana 50 não localizada. Boletim contém ressalva de redistribuição: confirmar autorização antes de divulgar a terceiros."
       }
     },
     "regulacao": [
@@ -4420,15 +4502,40 @@
         "data": "2026-12-07",
         "fonte": "https://www.ccee.org.br/-/ons-ccee-e-epe-atualizam-cronograma-de-validacao-com-agentes-do-novo-modelo-computacional-do-setor-eletrico",
         "resultado": "Reuniões 08,15,22/12; cronograma indicativo"
+      },
+      {
+        "tema": "Despacho ANEEL 4.583/2026",
+        "data_dou": "2026-12-02",
+        "processos": [
+          "48500.011033/2026-18",
+          "48500.028922/2026-14"
+        ],
+        "fontes": [
+          "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario03122026.pdf/4dbe9b1c-5f3d-96cc-ca47-17f1e348812c#page=24",
+          "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional-de-energia",
+          "https://captario.com.br/dou/ato/despacho-n-4-583-de-1-de-dezembro-de-2026-9024690106"
+        ],
+        "resultado": "Efeitos 01/04–31/12/2026; RF e CVU originais do CER restabelecidos em 01/01/2027; anexos substituídos; CCEE deve contabilizar diferenças.",
+        "lacuna": "PDF original ANEEL/DOU indisponível, screenshot do InfoPLD falhou; texto extraído da publicação CCEE corroborado por dois espelhos do DOU. Anexos não verificados."
+      },
+      {
+        "tema": "PDE 2036 Caderno de Geração",
+        "data": "2026-12-04",
+        "fontes": [
+          "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira/",
+          "https://epe.gov.br/pt/imprensa/noticias/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira"
+        ],
+        "resultado": "Cenário indicativo 31 GW térmicas a gás, 23 GW contribuição à demanda líquida máxima em 2036; custos operativos elevados a partir de 2031 em cenários desfavoráveis."
       }
     ],
     "lacunas": [
-      "Processos individuais ANEEL e TCU sem nova evidência de andamento; preservar último status CORE; prazo TCU 11/12 informado internamente.",
       "Confirmar envio formal CP MME 243, operacionalização CCEE do aditivo CER e declaração tributária por contrato.",
       "Pauta 25ª RPO identificada no portal ANEEL, itens e resultado não confirmados.",
       "Consulta direta de DOU/Leis.org não exaustiva; Atos do Dia independente.",
       "Screenshot InfoPLD indisponível; tabela textual oficial extraída; PMO páginas 15,21,22 conferidas visualmente.",
-      "Semana 50 da Dcide não localizada; ajuste oficial ICE não confirmado; fechamento de 07/12 disponível via Investing."
+      "Semana 50 da Dcide não localizada; ICE último negócio disponível, ajuste não confirmado.",
+      "Despacho 4.583 confirmado na CCEE e espelhos DOU; anexos e PDF oficial não extraídos. TCU e execução CCEE sem nova confirmação.",
+      "Dados Dcide: verificar autorização de divulgação a terceiros, pois boletim inclui ressalva de reprodução."
     ],
     "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
     "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas.",
@@ -4454,6 +4561,13 @@
       "validacao": "Quatro CSVs encaminhados pelo CORE conferidos por data, códigos ONS e subsistemas. PLD, CMO, CVU coincidentes; EAR Nordeste corrigido.",
       "newcastle": "Atualizado para fechamento 07/12, fonte secundária explicitada.",
       "forward": "Boletim 49 confirmado; horizontes e data de publicação corrigidos."
+    },
+    "revisao_08": {
+      "csv": "Reprocessados os quatro arquivos enviados; 28 registros únicos de PLD 01–07/12, média 59,87142857; 4 registros EAR em 06/12, 4 CMO em 11/12 e 7 códigos CVU RV1 em 05–11/12.",
+      "mercado": "ICE fonte primária e EIA Daily Prices; Dcide boletim 49 confirmado diretamente no site.",
+      "regulacao": "Despacho 4.583/2026 atualizado no processo; PDE 2036 incluído como notícia inédita de 04/12. CCEE 958 reconferido.",
+      "publicacao_anterior": "Revisão 07 workflow 48051709086 concluído com sucesso.",
+      "limites": "Consulta direta pauta ANEEL e DOU não acessível; sem novas confirmações internas. Não assumir que não há outros atos. Semana 50 não localizada; ajuste oficial ICE não disponível."
     }
   }
 }
