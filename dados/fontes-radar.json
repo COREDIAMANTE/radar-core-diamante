@@ -4327,10 +4327,30 @@
           "https://www.ccee.org.br/documents/80415/37727269/InfoLeilao_expresso_0607LRCAP_2026.pdf/b6b6d1b7-b886-158e-a0dc-ccda7fd6b28c",
           "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-136-2026.pdf",
           "https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias",
-          "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12"
+          "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+          "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_6LRCAP.pdf/970f7630-51f3-a7f7-6602-a67205b19cae",
+          "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb#page=1",
+          "https://www.ccee.org.br/acervo-ccee?as=&especie=38753"
         ],
-        "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Sem análise prospectiva ou empresarial.",
-        "revisao_editorial": "Sete seções técnicas e factuais; quatro tabelas preservadas integralmente; removidos painéis introdutórios, exemplos didáticos, redundâncias e análise empresarial; tema claro preservado."
+        "limites": "Relatórios nominais A e B, InfoLeilão e informes EPE conferidos visualmente. Links de fontes oficiais verificados por consulta web; acesso direto ao processo e ao PDF do STF indisponível nesta consulta, substituídos por publicação no índice oficial de notícias e reprodução identificada. Cronograma completo individual dos editais não reproduzido. Não inferir número de grupos econômicos distintos a partir dos proponentes.",
+        "revisao_editorial": "Resultados nominais oficiais em PDF, sem transcrição manual, com acervo CCEE como alternativa. Sete seções técnicas, tema claro.",
+        "resultados_nominais": {
+          "A": {
+            "proponentes_vencedores": 24,
+            "empreendimentos": 69,
+            "potencia_injetada_mw": 2508.296,
+            "paginas": 3,
+            "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_6LRCAP.pdf/970f7630-51f3-a7f7-6602-a67205b19cae"
+          },
+          "B": {
+            "proponentes_vencedores": 13,
+            "empreendimentos": 24,
+            "potencia_injetada_mw": 1001.407,
+            "paginas": 2,
+            "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb#page=1"
+          },
+          "status": "Resultados provisórios; relatórios completos conferidos visualmente nas cinco páginas em 08/12/2026."
+        }
       }
     }
   },
@@ -4664,10 +4684,30 @@
         "https://www.ccee.org.br/documents/80415/37727269/InfoLeilao_expresso_0607LRCAP_2026.pdf/b6b6d1b7-b886-158e-a0dc-ccda7fd6b28c",
         "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-136-2026.pdf",
         "https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias",
-        "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12"
+        "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12",
+        "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_6LRCAP.pdf/970f7630-51f3-a7f7-6602-a67205b19cae",
+        "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb#page=1",
+        "https://www.ccee.org.br/acervo-ccee?as=&especie=38753"
       ],
-      "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Sem análise prospectiva ou empresarial.",
-      "revisao_editorial": "Sete seções técnicas e factuais; quatro tabelas preservadas integralmente; removidos painéis introdutórios, exemplos didáticos, redundâncias e análise empresarial; tema claro preservado."
+      "limites": "Relatórios nominais A e B, InfoLeilão e informes EPE conferidos visualmente. Links de fontes oficiais verificados por consulta web; acesso direto ao processo e ao PDF do STF indisponível nesta consulta, substituídos por publicação no índice oficial de notícias e reprodução identificada. Cronograma completo individual dos editais não reproduzido. Não inferir número de grupos econômicos distintos a partir dos proponentes.",
+      "revisao_editorial": "Resultados nominais oficiais em PDF, sem transcrição manual, com acervo CCEE como alternativa. Sete seções técnicas, tema claro.",
+      "resultados_nominais": {
+        "A": {
+          "proponentes_vencedores": 24,
+          "empreendimentos": 69,
+          "potencia_injetada_mw": 2508.296,
+          "paginas": 3,
+          "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_6LRCAP.pdf/970f7630-51f3-a7f7-6602-a67205b19cae"
+        },
+        "B": {
+          "proponentes_vencedores": 13,
+          "empreendimentos": 24,
+          "potencia_injetada_mw": 1001.407,
+          "paginas": 2,
+          "url": "https://www.ccee.org.br/documents/80415/37727269/resumo_vendedor_7LRCAP.pdf/2e0bd307-e604-49c2-6eb9-19017d9f11cb#page=1"
+        },
+        "status": "Resultados provisórios; relatórios completos conferidos visualmente nas cinco páginas em 08/12/2026."
+      }
     }
   }
 }
