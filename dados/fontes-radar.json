@@ -4184,6 +4184,15 @@
         "forward": "Endpoint indisponível; semana 50 não localizada.",
         "newcastle": "Página oficial ICE localizada; tabela de cotações Dec26 não extraída.",
         "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente."
+      },
+      "atualizacao_core": {
+        "data": "2026-12-08",
+        "cp_mme_243": "Contribuição ainda não enviada oficialmente, conforme confirmação do CORE.",
+        "reajuste_rf_cer": "Sem informação nova sobre operacionalização pela CCEE; preservado último status.",
+        "reequilibrio_cer": "Sem informação nova sobre vigência após 31/12/2026; preservado último status.",
+        "tcu_005914": "Sem informação nova sobre protocolo da manifestação; prazo informado permanece 11/12/2026.",
+        "ren_1182": "Sem informação sobre envio da declaração; prazo oficial 14/12/2026.",
+        "regra": "Sem informação não equivale a não realização; não inferir alteração de mérito ou cumprimento de obrigação."
       }
     }
   },
@@ -4380,6 +4389,15 @@
       "forward": "Endpoint indisponível; semana 50 não localizada.",
       "newcastle": "Página oficial ICE localizada; tabela de cotações Dec26 não extraída.",
       "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente."
+    },
+    "atualizacao_core": {
+      "data": "2026-12-08",
+      "cp_mme_243": "Contribuição ainda não enviada oficialmente, conforme confirmação do CORE.",
+      "reajuste_rf_cer": "Sem informação nova sobre operacionalização pela CCEE; preservado último status.",
+      "reequilibrio_cer": "Sem informação nova sobre vigência após 31/12/2026; preservado último status.",
+      "tcu_005914": "Sem informação nova sobre protocolo da manifestação; prazo informado permanece 11/12/2026.",
+      "ren_1182": "Sem informação sobre envio da declaração; prazo oficial 14/12/2026.",
+      "regra": "Sem informação não equivale a não realização; não inferir alteração de mérito ou cumprimento de obrigação."
     }
   }
 }
