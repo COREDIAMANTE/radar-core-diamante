@@ -506,7 +506,8 @@
     "preferencia_monitor_core": "Por orientação do CORE em 08/12/2026, não incluir bloco Agenda e ações CORE. Retirar CP ANEEL 47/2026, CP ANEEL 42/2026 e leilão de baterias dos temas em acompanhamento; não reinserir sem orientação expressa ou fato novo material. Preservar notícias inéditas e demais processos monitorados.",
     "apresentacao_ear": "Apresentar EAR observado no próprio cartão do Painel Mercado como gráfico de barras horizontais por subsistema, escala fixa 0–100%, rótulo percentual explícito, fonte e data de referência; preservar acessibilidade e impressão. Enxugar notas e evitar duplicar notícias e processos entre seções, preservando dados e metodologia.",
     "linguagem_editorial": "Na edição visível, usar linguagem institucional, objetiva e impessoal. Excluir comentários sobre bastidores, coleta, confirmações internas, conferência de documentos e origem interna dos prazos (ex.: 'prazo informado pelo CORE', 'não confirmado nesta coleta', 'último status informado'). Registrar limitações de pesquisa e origem dos dados no cadastro de evidências, sem converter ausência de informação em fato. Preservar datas de referência, fontes, natureza das cotações e incertezas materiais.",
-    "exclusoes_monitor_08_12": "Por orientação do CORE, retirar do acompanhamento ativo o processo ANEEL 48500.011030/2026-84 (reajuste RF CER) e CP MME 239/2026; não reinserir sem orientação expressa. Manter CP ANEEL 037/2026. TCU 005.914/2026-4: prazo final 11/12/2026."
+    "exclusoes_monitor_08_12": "Por orientação do CORE, retirar do acompanhamento ativo o processo ANEEL 48500.011030/2026-84 (reajuste RF CER) e CP MME 239/2026; não reinserir sem orientação expressa. Manter CP ANEEL 037/2026. TCU 005.914/2026-4: prazo final 11/12/2026.",
+    "sinalizacao_visual": "Exibir somente o sinalizador de alerta (!) para prioridade alta. Não utilizar sinalizador de relevância (◆), nem reservar espaço para ele. Notícias relevantes comuns permanecem sem ícone; manter acessibilidade dos alertas."
   },
   "historico_evidencias": [
     {
@@ -4289,7 +4290,8 @@
         "prazo_tcu": "2026-12-11",
         "fonte_prazo": "Orientação expressa do usuário em 08/12; documento processual não reconferido.",
         "editorial": "Eliminadas observações de bastidores na edição corrente; ressalvas mantidas em evidências; quatro cards de processos restantes. Histórico e Atos do Dia preservados."
-      }
+      },
+      "revisao_10": "Retirados os cinco sinalizadores de relevância da edição atual; mantido o alerta de prioridade alta. Tema compartilhado oculta sinalizadores antigos sem modificar o conteúdo histórico."
     }
   },
   "monitoramento_atos_aneel": {
@@ -4588,6 +4590,7 @@
       "prazo_tcu": "2026-12-11",
       "fonte_prazo": "Orientação expressa do usuário em 08/12; documento processual não reconferido.",
       "editorial": "Eliminadas observações de bastidores na edição corrente; ressalvas mantidas em evidências; quatro cards de processos restantes. Histórico e Atos do Dia preservados."
-    }
+    },
+    "revisao_10": "Retirados os cinco sinalizadores de relevância da edição atual; mantido o alerta de prioridade alta. Tema compartilhado oculta sinalizadores antigos sem modificar o conteúdo histórico."
   }
 }
