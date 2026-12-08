@@ -507,7 +507,8 @@
     "apresentacao_ear": "Apresentar EAR observado no próprio cartão do Painel Mercado como gráfico de barras horizontais por subsistema, escala fixa 0–100%, rótulo percentual explícito, fonte e data de referência; preservar acessibilidade e impressão. Enxugar notas e evitar duplicar notícias e processos entre seções, preservando dados e metodologia.",
     "linguagem_editorial": "Na edição visível, usar linguagem institucional, objetiva e impessoal. Excluir comentários sobre bastidores, coleta, confirmações internas, conferência de documentos e origem interna dos prazos (ex.: 'prazo informado pelo CORE', 'não confirmado nesta coleta', 'último status informado'). Registrar limitações de pesquisa e origem dos dados no cadastro de evidências, sem converter ausência de informação em fato. Preservar datas de referência, fontes, natureza das cotações e incertezas materiais.",
     "exclusoes_monitor_08_12": "Por orientação do CORE, retirar do acompanhamento ativo o processo ANEEL 48500.011030/2026-84 (reajuste RF CER) e CP MME 239/2026; não reinserir sem orientação expressa. Manter CP ANEEL 037/2026. TCU 005.914/2026-4: prazo final 11/12/2026.",
-    "sinalizacao_visual": "Exibir somente o sinalizador de alerta (!) para prioridade alta. Não utilizar sinalizador de relevância (◆), nem reservar espaço para ele. Notícias relevantes comuns permanecem sem ícone; manter acessibilidade dos alertas."
+    "sinalizacao_visual": "Exibir somente o sinalizador de alerta (!) para prioridade alta. Não utilizar sinalizador de relevância (◆), nem reservar espaço para ele. Notícias relevantes comuns permanecem sem ícone; manter acessibilidade dos alertas.",
+    "especial_edicao": "Preservar página especial de leilões vinculada à edição 08/12/2026 e seu link ao arquivar essa edição. Não replicar o botão Especial · Leilões nas edições posteriores; preservar arquivo separado e excluir do seletor de edições regulares."
   },
   "historico_evidencias": [
     {
@@ -4291,7 +4292,43 @@
         "fonte_prazo": "Orientação expressa do usuário em 08/12; documento processual não reconferido.",
         "editorial": "Eliminadas observações de bastidores na edição corrente; ressalvas mantidas em evidências; quatro cards de processos restantes. Histórico e Atos do Dia preservados."
       },
-      "revisao_10": "Retirados os cinco sinalizadores de relevância da edição atual; mantido o alerta de prioridade alta. Tema compartilhado oculta sinalizadores antigos sem modificar o conteúdo histórico."
+      "revisao_10": "Retirados os cinco sinalizadores de relevância da edição atual; mantido o alerta de prioridade alta. Tema compartilhado oculta sinalizadores antigos sem modificar o conteúdo histórico.",
+      "especial_lrcap": {
+        "edicao": "2026-12-08",
+        "path": "edicoes/2026-12-08-especial-leiloes.html",
+        "escopo": "Página especial exclusiva da edição 08/12; preservar quando arquivar esta edição, não copiar link para novas edições.",
+        "dados": {
+          "A": {
+            "mw": 2172.574,
+            "projetos": 69,
+            "rf": 1938993786.46,
+            "investimento": 14915434890,
+            "preco_medio": 817035.79
+          },
+          "B": {
+            "mw": 824.244,
+            "projetos": 24,
+            "rf": 668113124.36,
+            "investimento": 5512390570,
+            "preco_medio": 738168.36
+          },
+          "consolidado": {
+            "mw": 2996.818,
+            "projetos": 93,
+            "rf_anual": 2607106910.82,
+            "receita_15_anos": 39106603662.3,
+            "investimento": 20427825460,
+            "economia_referencia": 45013067212.65
+          }
+        },
+        "fontes": [
+          "https://www.ccee.org.br/documents/80415/37727269/InfoLeilao_expresso_0607LRCAP_2026.pdf/b6b6d1b7-b886-158e-a0dc-ccda7fd6b28c",
+          "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-136-2026.pdf",
+          "https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias",
+          "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12"
+        ],
+        "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Análise setorial prospectiva sem atribuir participação à Diamante."
+      }
     }
   },
   "monitoramento_atos_aneel": {
@@ -4591,6 +4628,42 @@
       "fonte_prazo": "Orientação expressa do usuário em 08/12; documento processual não reconferido.",
       "editorial": "Eliminadas observações de bastidores na edição corrente; ressalvas mantidas em evidências; quatro cards de processos restantes. Histórico e Atos do Dia preservados."
     },
-    "revisao_10": "Retirados os cinco sinalizadores de relevância da edição atual; mantido o alerta de prioridade alta. Tema compartilhado oculta sinalizadores antigos sem modificar o conteúdo histórico."
+    "revisao_10": "Retirados os cinco sinalizadores de relevância da edição atual; mantido o alerta de prioridade alta. Tema compartilhado oculta sinalizadores antigos sem modificar o conteúdo histórico.",
+    "especial_lrcap": {
+      "edicao": "2026-12-08",
+      "path": "edicoes/2026-12-08-especial-leiloes.html",
+      "escopo": "Página especial exclusiva da edição 08/12; preservar quando arquivar esta edição, não copiar link para novas edições.",
+      "dados": {
+        "A": {
+          "mw": 2172.574,
+          "projetos": 69,
+          "rf": 1938993786.46,
+          "investimento": 14915434890,
+          "preco_medio": 817035.79
+        },
+        "B": {
+          "mw": 824.244,
+          "projetos": 24,
+          "rf": 668113124.36,
+          "investimento": 5512390570,
+          "preco_medio": 738168.36
+        },
+        "consolidado": {
+          "mw": 2996.818,
+          "projetos": 93,
+          "rf_anual": 2607106910.82,
+          "receita_15_anos": 39106603662.3,
+          "investimento": 20427825460,
+          "economia_referencia": 45013067212.65
+        }
+      },
+      "fontes": [
+        "https://www.ccee.org.br/documents/80415/37727269/InfoLeilao_expresso_0607LRCAP_2026.pdf/b6b6d1b7-b886-158e-a0dc-ccda7fd6b28c",
+        "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-136-2026.pdf",
+        "https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias",
+        "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12"
+      ],
+      "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Análise setorial prospectiva sem atribuir participação à Diamante."
+    }
   }
 }
