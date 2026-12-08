@@ -205,14 +205,15 @@
             "Contratos regulados"
           ],
           "status": "publicacao_dou_espelho_integra_localizada",
-          "resumo": "Segundo a agência eixos (02/12), estabelece ajustes nos preços e receitas dos contratos regulados abrangidos, com retirada de PIS/Cofins (3,65% ou 9,25%, conforme regime) para fatos geradores a partir de janeiro de 2027, e exclusão desses tributos dos CVUs termelétricos. A notícia informa prazo de dez dias da publicação para declaração do regime tributário aplicável aos contratos, com aplicação de 9,25% na ausência de declaração. Atenção: verificar enquadramento dos contratos, destinatários e prazo efetivo, além dos procedimentos de atualização dos CVUs, após conferência da íntegra oficial.  Complemento de 04/12: inteiro teor localizado em espelho do DOU (02/12, p. 149). Art. 11: CCEE ajustará CVUs de térmicas contratadas; ANEEL publicará novos valores para térmicas sem contratos; efeitos a partir de 01/01/2027. Art. 7: redução dos preços de CER e CRCAP refletida no EER e ERCAP a partir de janeiro de 2027. Art. 12: CBS e IBS recuperáveis não integram custos reembolsáveis pela CCC ou Subconta Carvão Mineral. Acesso direto ao DOU indisponível.",
+          "resumo": "Estabelece ajustes dos preços e receitas dos contratos regulados abrangidos para fatos geradores a partir de 01/01/2027, com alíquotas de 3,65% ou 9,25%, ponderação no regime misto e demais hipóteses do art. 1º. Art. 11: exclusão de PIS/Cofins dos CVUs de 2027. Art. 7º: redução dos preços de CER e CRCAP refletida no EER e ERCAP a partir de janeiro de 2027. Art. 12: CBS e IBS recuperáveis não integram custos reembolsáveis pela CCC ou Subconta Carvão Mineral. Prazo para declaração do regime tributário à CCEE: 14/12/2026 (CO 958/26); na ausência de declaração, aplicação de 9,25%.",
           "publicado_leis_org": null,
-          "fonte_noticia": "https://eixos.com.br/energia/aneel-regulamenta-transicao-da-reforma-tributaria-para-contratos-e-tarifas-de-energia/"
+          "fonte_noticia": "https://eixos.com.br/energia/aneel-regulamenta-transicao-da-reforma-tributaria-para-contratos-e-tarifas-de-energia/",
+          "fonte_complementar": "https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados"
         },
         {
           "titulo": "Despacho ANEEL nº 4.583, de 1º de dezembro de 2026 · CTJL",
           "url": "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional-de-energia",
-          "fonte_complementar": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario02122026.pdf/71fcb014-06e3-6de3-2921-3eba6a783cdb#page=24",
+          "fonte_complementar": "https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario03122026.pdf/4dbe9b1c-5f3d-96cc-ca47-17f1e348812c#page=24",
           "data_dou": "2026-12-02",
           "data_ato": "2026-12-01",
           "ativos": [
@@ -220,7 +221,7 @@
             "CTJL"
           ],
           "status": "publicacao_dou_espelho_confirmada_ccee_anexos_pendentes",
-          "resumo": "Altera o Despacho ANEEL nº 4.008/2026 e substitui seus Anexos I e II, com valores referenciados a janeiro de 2025. Os efeitos econômicos do reequilíbrio do CER CTJL nº 478/2025 abrangem 01/04/2026 a 31/12/2026, com restabelecimento dos valores originais de CVU e Receita Fixa a partir de 01/01/2027. Determina à CCEE a aplicação dos valores homologados e a contabilização das diferenças. Processos nº 48500.011033/2026-18 e 48500.028922/2026-14. DOU de 02/12/2026, Seção 1, edição 226, p. 150; texto publicado em espelho e corroborado pela CCEE. Anexos pendentes de conferência.",
+          "resumo": "Altera o Despacho ANEEL nº 4.008/2026 e substitui seus Anexos I e II, com valores referenciados a janeiro de 2025. Os efeitos econômicos do reequilíbrio do CER CTJL nº 478/2025 abrangem 01/04/2026 a 31/12/2026, com restabelecimento dos valores originais de CVU e Receita Fixa a partir de 01/01/2027. Determina à CCEE a aplicação dos valores homologados e a contabilização das diferenças. Processos nº 48500.011033/2026-18 e 48500.028922/2026-14. DOU de 02/12/2026, Seção 1, edição 226, p. 150.",
           "publicado_leis_org": null
         }
       ]
