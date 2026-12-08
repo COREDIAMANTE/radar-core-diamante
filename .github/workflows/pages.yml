@@ -27,6 +27,8 @@ jobs:
         uses: actions/configure-pages@v5
         with:
           enablement: true
+      - name: Sincronizar navegação de todas as edições
+        run: python3 scripts/sincronizar_edicoes.py
       - name: Validar site antes do envio
         run: python3 scripts/validar_site.py
       - name: Preparar somente arquivos publicados
