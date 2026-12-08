@@ -508,7 +508,8 @@
     "linguagem_editorial": "Na edição visível, usar linguagem institucional, objetiva e impessoal. Excluir comentários sobre bastidores, coleta, confirmações internas, conferência de documentos e origem interna dos prazos (ex.: 'prazo informado pelo CORE', 'não confirmado nesta coleta', 'último status informado'). Registrar limitações de pesquisa e origem dos dados no cadastro de evidências, sem converter ausência de informação em fato. Preservar datas de referência, fontes, natureza das cotações e incertezas materiais.",
     "exclusoes_monitor_08_12": "Por orientação do CORE, retirar do acompanhamento ativo o processo ANEEL 48500.011030/2026-84 (reajuste RF CER) e CP MME 239/2026; não reinserir sem orientação expressa. Manter CP ANEEL 037/2026. TCU 005.914/2026-4: prazo final 11/12/2026.",
     "sinalizacao_visual": "Exibir somente o sinalizador de alerta (!) para prioridade alta. Não utilizar sinalizador de relevância (◆), nem reservar espaço para ele. Notícias relevantes comuns permanecem sem ícone; manter acessibilidade dos alertas.",
-    "especial_edicao": "Preservar página especial de leilões vinculada à edição 08/12/2026 e seu link ao arquivar essa edição. Não replicar o botão Especial · Leilões nas edições posteriores; preservar arquivo separado e excluir do seletor de edições regulares."
+    "especial_edicao": "Preservar página especial de leilões vinculada à edição 08/12/2026 e seu link ao arquivar essa edição. Não replicar o botão Especial · Leilões nas edições posteriores; preservar arquivo separado e excluir do seletor de edições regulares.",
+    "especial_leiloes_neutralidade": "O especial LRCAP 08/12/2026 deve ser estritamente factual e impessoal, sem referências ao CORE ou à Diamante no conteúdo visível, análises prospectivas, opiniões, sugestões ou impactos empresariais. Manter resultados, regras, explicações técnicas, cronograma, fontes e situação jurídica documentada."
   },
   "historico_evidencias": [
     {
@@ -4327,7 +4328,8 @@
           "https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias",
           "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12"
         ],
-        "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Análise setorial prospectiva sem atribuir participação à Diamante."
+        "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Sem análise prospectiva ou empresarial.",
+        "revisao_editorial": "Sete seções factuais; removida a seção de impactos setoriais e as referências institucionais visíveis; tema branco e azul preservado."
       }
     }
   },
@@ -4663,7 +4665,8 @@
         "https://www.epe.gov.br/pt/imprensa/noticias/brasil-inaugura-uma-nova-etapa-do-setor-eletrico-com-a-contratacao-de-3-gw-em-sistemas-de-armazenamento-em-baterias",
         "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12"
       ],
-      "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Análise setorial prospectiva sem atribuir participação à Diamante."
+      "limites": "InfoLeilão conferido visualmente. Portaria consultada e páginas técnicas conferidas. Informe EPE A extraído em texto, screenshot indisponível; B conferido visualmente. Não extraída relação nominal completa de 93 vencedores, nem cronograma completo individual de ambos os editais; links oficiais disponibilizados. Resultado sujeito à habilitação. Sem análise prospectiva ou empresarial.",
+      "revisao_editorial": "Sete seções factuais; removida a seção de impactos setoriais e as referências institucionais visíveis; tema branco e azul preservado."
     }
   }
 }
