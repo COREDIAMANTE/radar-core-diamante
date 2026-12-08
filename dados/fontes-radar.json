@@ -4157,7 +4157,8 @@
             "https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados",
             "https://juridicoempauta.com.br/materia/1396163-resolucao-normativa-n-1-182-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional"
           ],
-          "observacao": "ANEEL confirma regime, prazo normativo e penalidade; espelho DOU consultado, original CEDOC não acessível; CCEE comunicado indexado, íntegra não extraída. Prazo operacional exato não confirmado; meta prudencial 11/12, não afirmar como prazo oficial."
+          "observacao": "Íntegra do CO CCEE 958/26, publicado 07/12 às 22h20 e atualizado às 22h35, reconferida em 08/12: prazo operacional 14/12/2026; omissão implica 9,25%, sem ajuste posterior do vendedor; comunicado com parâmetros declarados previsto até 22/01/2027. REN consultada em espelho; original CEDOC não extraído.",
+          "prazo_operacional": "2026-12-14"
         },
         {
           "tema": "Novo Modelo computacional",
@@ -4176,7 +4177,14 @@
       ],
       "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
       "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas.",
-      "revisao_visual": "Revisão 04: EAR em barras no cartão existente, notas e metodologia concisas, TCU 005.914/2026-4 mantido exclusivamente no acompanhamento de processos; dados e notícias preservados."
+      "revisao_visual": "Revisão 04: EAR em barras no cartão existente, notas e metodologia concisas, TCU 005.914/2026-4 mantido exclusivamente no acompanhamento de processos; dados e notícias preservados.",
+      "auditoria_08_12": {
+        "pld_media_recalculada": 59.87,
+        "henry_brent": "EIA séries reconferidas: última observação 01/12, divulgação 02/12, próxima divulgação 09/12.",
+        "forward": "Endpoint indisponível; semana 50 não localizada.",
+        "newcastle": "Página oficial ICE localizada; tabela de cotações Dec26 não extraída.",
+        "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente."
+      }
     }
   },
   "monitoramento_atos_aneel": {
@@ -4345,7 +4353,8 @@
           "https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados",
           "https://juridicoempauta.com.br/materia/1396163-resolucao-normativa-n-1-182-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional"
         ],
-        "observacao": "ANEEL confirma regime, prazo normativo e penalidade; espelho DOU consultado, original CEDOC não acessível; CCEE comunicado indexado, íntegra não extraída. Prazo operacional exato não confirmado; meta prudencial 11/12, não afirmar como prazo oficial."
+        "observacao": "Íntegra do CO CCEE 958/26, publicado 07/12 às 22h20 e atualizado às 22h35, reconferida em 08/12: prazo operacional 14/12/2026; omissão implica 9,25%, sem ajuste posterior do vendedor; comunicado com parâmetros declarados previsto até 22/01/2027. REN consultada em espelho; original CEDOC não extraído.",
+        "prazo_operacional": "2026-12-14"
       },
       {
         "tema": "Novo Modelo computacional",
@@ -4364,6 +4373,13 @@
     ],
     "revisao_editorial": "Revisão 02: retiradas notícias STF 30/11, CP MME 239 prorrogação e SBCE 27/11 por repetição; REN 1182 e LRCAP consolidados exclusivamente na capa. Cinco notícias distintas. Monitor e histórico preservados.",
     "revisao_monitor": "Revisão 03: removidos Agenda e ações CORE e cards CP 47, CP 42 e leilão de baterias do Monitor; notícias da capa e atos mantidas.",
-    "revisao_visual": "Revisão 04: EAR em barras no cartão existente, notas e metodologia concisas, TCU 005.914/2026-4 mantido exclusivamente no acompanhamento de processos; dados e notícias preservados."
+    "revisao_visual": "Revisão 04: EAR em barras no cartão existente, notas e metodologia concisas, TCU 005.914/2026-4 mantido exclusivamente no acompanhamento de processos; dados e notícias preservados.",
+    "auditoria_08_12": {
+      "pld_media_recalculada": 59.87,
+      "henry_brent": "EIA séries reconferidas: última observação 01/12, divulgação 02/12, próxima divulgação 09/12.",
+      "forward": "Endpoint indisponível; semana 50 não localizada.",
+      "newcastle": "Página oficial ICE localizada; tabela de cotações Dec26 não extraída.",
+      "publicacao": "Workflow revisão 04 concluído com sucesso; acesso à URL pública não validado diretamente."
+    }
   }
 }
