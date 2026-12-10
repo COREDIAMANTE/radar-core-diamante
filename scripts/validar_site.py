@@ -11,7 +11,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = [ROOT / "index.html", ROOT / "atos.html", *sorted((ROOT / "edicoes").glob("*.html"))]
+PAGES = [ROOT / "index.html", ROOT / "atos.html", ROOT / "assets/horizonte.html", *sorted((ROOT / "edicoes").glob("*.html"))]
 ERRORS = []
 WARNINGS = []
 REGULAR_EDITIONS = sorted((p for p in (ROOT / "edicoes").glob("*.html") if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.html", p.name)), reverse=True)
@@ -100,6 +100,15 @@ for page in PAGES:
         for section, body in re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>', html, re.S):
             if section not in {"capa", "atos"} and re.search(r'class="[^"]*core-(?:critical|relevant)(?:-icon)?\b', body):
                 ERRORS.append(f"index.html: ícone de prioridade fora da capa e dos atos ({section})")
+        portal = re.search(r'<div id="core-portal">.*?</nav></div>', html, re.S)
+        if not portal or len(re.findall(r'class="cp-card(?: cp-auction)?"', portal.group(0))) != 4:
+            ERRORS.append("index.html: capa deve conter quatro módulos")
+        if html.count('id="core-portal"') != 1 or 'core-portal-mode' not in html:
+            ERRORS.append("index.html: rota da capa ausente ou duplicada")
+        if not all(x in html for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "especial-leiloes.html")):
+            ERRORS.append("index.html: destino de módulo ausente")
+        if 'core-home-link' not in html:
+            ERRORS.append("index.html: retorno ao portal ausente")
         if len(re.findall(r'<article class="highlight\b', html)) != 2:
             ERRORS.append("index.html: a capa deve ter exatamente dois destaques")
     if page.name == "index.html" or page in REGULAR_EDITIONS:
@@ -118,6 +127,37 @@ for page in PAGES:
 for data in (ROOT / "dados").glob("*.json"):
     try:
         parsed = json.loads(data.read_text(encoding="utf-8"))
+        if data.name == "horizonte-regulatorio.json":
+            from datetime import date
+            if parsed.get("schema_version") != 2 or date.fromisoformat(parsed["atualizado_em"]).isoformat() != parsed["atualizado_em"]:
+                raise ValueError("Versão ou data de atualização inválida")
+            if not isinstance(parsed.get("eventos"), list):
+                raise ValueError("Lista de compromissos ausente")
+            seen_ids, seen_events = set(), set()
+            for event in parsed["eventos"]:
+                for field in ("id", "titulo", "orgao", "tipo", "data", "url", "validacao"):
+                    if not isinstance(event.get(field), str) or not event[field].strip():
+                        raise ValueError(f"Campo obrigatório inválido: {field}")
+                if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", event["id"]):
+                    raise ValueError("ID de compromisso inválido")
+                if date.fromisoformat(event["data"]).isoformat() != event["data"]:
+                    raise ValueError("Data de compromisso inválida")
+                if event["tipo"] not in {"Consulta pública", "Tomada de subsídios", "Obrigação", "Contrato", "Vigência", "Leilão", "Reunião", "Audiência pública"}:
+                    raise ValueError("Tipo de compromisso inválido")
+                if event["validacao"] not in {"fonte_institucional", "fonte_secundaria"}:
+                    raise ValueError("Proveniência de fonte inválida")
+                if event["validacao"] == "fonte_secundaria" and not event.get("nota"):
+                    raise ValueError("Fonte secundária sem ressalva")
+                identity = (event["orgao"], event["titulo"], event["data"])
+                if event["id"] in seen_ids or identity in seen_events:
+                    raise ValueError("Compromisso duplicado")
+                seen_ids.add(event["id"])
+                seen_events.add(identity)
+                for field in ("url", "url_oficial"):
+                    if field in event:
+                        url = urlsplit(event[field])
+                        if url.scheme != "https" or not url.netloc or url.username or url.password:
+                            raise ValueError("Link de referência inválido")
         if data.name == "atos-aneel.json":
             if not isinstance(parsed.get("dias"), dict):
                 raise ValueError("Histórico sem mapa de datas")
