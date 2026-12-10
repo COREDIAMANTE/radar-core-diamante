@@ -3,60 +3,130 @@
   "eventos": [
     {
       "data": "2026-12-14",
-      "orgao": "CCEE",
-      "tipo": "Obrigação",
-      "titulo": "Declaração do regime tributário de vendedores de contratos regulados",
-      "url": "https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados"
-    },
-    {
-      "data": "2026-12-14",
       "orgao": "ANEEL",
       "tipo": "Consulta pública",
       "titulo": "CP 040/2026 | Descontos de TUSD e TUST",
-      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/mercado-livre-de-energia-consulta-publica-propoe-regulamentacao-do-fim-do-desconto-nas-tarifas-de-uso-dos-sistemas"
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/mercado-livre-de-energia-consulta-publica-propoe-regulamentacao-do-fim-do-desconto-nas-tarifas-de-uso-dos-sistemas",
+      "id": "aneel-cp-040-2026",
+      "validacao": "fonte_institucional"
     },
     {
-      "data": "2026-12-20",
+      "data": "2026-12-14",
+      "orgao": "CCEE",
+      "tipo": "Obrigação",
+      "titulo": "Declaração do regime tributário de vendedores de contratos regulados",
+      "url": "https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados",
+      "id": "ccee-tributos-2026",
+      "validacao": "fonte_institucional"
+    },
+    {
+      "data": "2026-12-21",
       "orgao": "ANEEL",
       "tipo": "Tomada de subsídios",
       "titulo": "TS 022/2024 (2ª fase) | TUST e TUSDg",
-      "nota": "Data do aviso original; confirmar eventual prorrogação antes do envio.",
-      "url": "https://juridicoempauta.com.br/materia/92426-aviso-superintendencia-de-mediacao-administrativa-e-das-relacoes-de-consumo"
+      "nota": "Prazo prorrogado para 21/12 às 23h59, segundo reprodução da página ANEEL. Aviso original: 20/12. Por cautela, confirmar diretamente no portal antes de protocolar.",
+      "url": "https://proctracker.app/blog/aneel-tomada-subsidios-22-2024-segunda-fase-ferramenta-calculo-tust-tusdg-nodal-siase-t-codigo-aberto",
+      "id": "aneel-ts-022-2024-f2",
+      "validacao": "fonte_secundaria",
+      "data_aviso": "2026-12-20"
+    },
+    {
+      "id": "aneel-ts-043-2026",
+      "data": "2026-12-24",
+      "orgao": "ANEEL",
+      "tipo": "Tomada de subsídios",
+      "titulo": "TS 043/2026 | Requisitos técnicos de conexão à transmissão",
+      "url": "https://juridicoempauta.com.br/materia/120960-aviso-de-tomada-de-subsidios-n-43-2026-superintendencia-de-mediacao-administrativa-e-das",
+      "validacao": "fonte_secundaria",
+      "nota": "Prazo do aviso reproduzido do DOU. Processo 48500.020021/2026-84."
     },
     {
       "data": "2026-12-31",
       "orgao": "ANEEL",
       "tipo": "Contrato",
       "titulo": "Encerramento do período de efeitos econômicos do reequilíbrio do CER CTJL",
-      "url": "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional"
+      "url": "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional",
+      "id": "ctjl-cer-reequilibrio-2026",
+      "validacao": "fonte_secundaria"
     },
     {
       "data": "2027-01-01",
       "orgao": "ANEEL",
       "tipo": "Vigência",
       "titulo": "REN 1.182/2026 | Efeitos da transição tributária nos contratos",
-      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria"
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria",
+      "id": "aneel-ren-1182-2026",
+      "validacao": "fonte_institucional"
+    },
+    {
+      "id": "aneel-cp-042-2026",
+      "data": "2027-01-04",
+      "orgao": "ANEEL",
+      "tipo": "Consulta pública",
+      "titulo": "CP 042/2026 | Contabilização do excedente de MMGD",
+      "url": "https://energiaenegocios.rn.sebrae.com.br/geracao-distribuida-revisao-aneel/",
+      "validacao": "fonte_secundaria",
+      "nota": "Acompanhamento indireto; confirmar prazo no portal ANEEL."
     },
     {
       "data": "2027-01-11",
       "orgao": "MME",
       "tipo": "Consulta pública",
       "titulo": "CP 243/2026 | Flexibilidade operativa do SIN",
-      "url": "https://brasilparticipativo.presidencia.gov.br/processes/cpmme243"
+      "url": "https://brasilparticipativo.presidencia.gov.br/processes/cpmme243",
+      "id": "mme-cp-243-2026",
+      "validacao": "fonte_institucional"
+    },
+    {
+      "id": "aneel-cp-048-2026",
+      "data": "2027-01-25",
+      "orgao": "ANEEL",
+      "tipo": "Consulta pública",
+      "titulo": "CP 048/2026 | Regras de comercialização dos leilões A-1, A-2 e A-3",
+      "url": "https://proctracker.app/blog/radar/aneel-cp-48-2026-rcp-leiloes-energia-existente-a1-a2-a3",
+      "validacao": "fonte_secundaria",
+      "url_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=530&pagina=200",
+      "nota": "Prazo corroborado pela listagem de notícias da ANEEL; íntegra do DOU não acessível nesta conferência."
     },
     {
       "data": "2027-01-29",
       "orgao": "Fazenda",
       "tipo": "Consulta pública",
       "titulo": "SBCE | Regulamentação do mercado de carbono",
-      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono"
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono",
+      "id": "fazenda-sbce-2027",
+      "validacao": "fonte_institucional"
+    },
+    {
+      "id": "aneel-cp-044-2026",
+      "data": "2027-01-31",
+      "orgao": "ANEEL",
+      "tipo": "Consulta pública",
+      "titulo": "CP 044/2026 | Sandbox de acionamento da MMGD",
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-discutira-proposta-de-sandbox-para-coordenar-acionamentos-de-mmgd-entre-ons-e-distribuidoras",
+      "validacao": "fonte_institucional",
+      "nota": "Acompanhamento indireto, com foco na operação do SIN."
+    },
+    {
+      "id": "aneel-cp-050-2026",
+      "data": "2027-02-02",
+      "orgao": "ANEEL",
+      "tipo": "Consulta pública",
+      "titulo": "CP 050/2026 | Monitoramento do mercado de energia elétrica",
+      "url": "https://proctracker.app/blog/radar/aneel-cp-50-2026-monitoramento-mercado-energia-eletrica",
+      "url_oficial": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=09%2F12%2F2026&jornal=530&pagina=200",
+      "validacao": "fonte_secundaria",
+      "nota": "Prazo reproduzido do aviso do DOU; confirmar no portal ANEEL."
     },
     {
       "data": "2027-03-03",
       "orgao": "ANEEL",
       "tipo": "Consulta pública",
       "titulo": "CP 047/2026 | Experimentação regulatória",
-      "url": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/participacao-social/consultas-publicas"
+      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-tratar-das-regras-de-experimentacao-regulatoria-no-setor-eletrico",
+      "id": "aneel-cp-047-2026",
+      "validacao": "fonte_institucional"
     }
-  ]
+  ],
+  "schema_version": 2
 }
