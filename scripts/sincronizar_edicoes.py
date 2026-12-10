@@ -22,7 +22,7 @@ HOME = '<a class="btn core-home-link" href="' + BASE + '" style="text-decoration
 ATOS_HEADER = re.compile(r'<a\b[^>]*href="[^"]*atos\.html"[^>]*>\s*Atos do dia\s*</a>', re.I)
 
 BRAND = re.compile(r'<div>\s*<div class="brand-name">[^<]*</div>\s*<div class="brand-sub">[^<]*</div>\s*</div>')
-BRAND_HTML = "<div class=\"core-header-brand\"><img class=\"core-header-logo\" src=\"https://corediamante.github.io/radar-core-diamante/assets/core-logo.webp\" alt=\"CORE - Comercialização e Regulação\" width=\"220\" height=\"164\" decoding=\"async\"></div>"
+BRAND_HTML = "<div class=\"core-header-brand\"><img class=\"core-header-logo\" src=\"https://corediamante.github.io/radar-core-diamante/assets/core-white.png\" alt=\"CORE - Comercialização e Regulação\" width=\"220\" height=\"145\" decoding=\"async\"></div>"
 
 def normalize_shell(html, current, shell):
     html = PORTAL_BODY.sub("", html)
