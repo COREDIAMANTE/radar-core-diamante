@@ -38,3 +38,9 @@ body.hz{margin:0;min-height:100vh;color:var(--portal-ink);background:radial-grad
 #core-portal .cp-card.cp-auction svg,#core-portal .cp-card.cp-auction .cp-arrow{color:#205b91}
 #core-portal .cp-card.cp-auction svg .accent{stroke:#205b91}
 #core-portal .cp-card.cp-auction:hover{background:linear-gradient(140deg,rgba(255,255,255,.97),rgba(226,242,255,.87) 60%,rgba(214,235,252,.84));border-color:rgba(255,255,255,.9);box-shadow:0 8px 24px rgba(4,18,38,.24),inset 0 1px 0 rgba(255,255,255,.95)}
+
+/* Hierarquia da marca: identificação institucional discreta e CORE em destaque. */
+#core-portal .cp-brand{position:absolute;top:clamp(18px,3.6vh,34px);left:20px;right:20px;font-size:9px;font-weight:500;letter-spacing:.18em;color:#91a9bd;line-height:1.5}
+#core-portal .cp-core-mark{font-size:13px;font-weight:800;letter-spacing:.35em;text-indent:.35em;color:#e5a767;line-height:1.4;text-align:center;margin:0 0 11px}
+html.core-portal-mode #core-portal{padding-top:clamp(65px,9vh,100px)}
+@media(max-width:560px){#core-portal .cp-brand{font-size:8px;top:17px}#core-portal .cp-core-mark{font-size:12px;margin-bottom:9px}}
