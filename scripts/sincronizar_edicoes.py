@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Gera a navegação das edições a partir dos arquivos existentes."""
 from datetime import date
+import json
 from html import escape
 from pathlib import Path
 import re
@@ -12,10 +13,37 @@ MENU = re.compile(r'<nav class="edition-menu"[^>]*>.*?</nav>', re.S)
 REGULAR = re.compile(r"\d{4}-\d{2}-\d{2}\.html\Z")
 
 
+
+# A capa pertence ao portal, não à edição semanal. Reconstrói a versão publicada
+# a partir do componente canônico, inclusive quando uma edição nova é gerada.
+PORTAL_BODY = re.compile(r'<!-- CORE PORTAL:[\s\S]*?</nav></div>\s*')
+PORTAL_HEAD = re.compile(r'<link rel="stylesheet" href="[^"]*core-portal\.css(?:\?[^"]*)?">\s*<script>[\s\S]*?</script>\s*')
+HOME = '<a class="btn core-home-link" href="' + BASE + '" style="text-decoration:none;white-space:nowrap;display:inline-flex">← Início</a>'
+ATOS_HEADER = re.compile(r'<a\b[^>]*href="[^"]*atos\.html"[^>]*>\s*Atos do dia\s*</a>', re.I)
+
+def normalize_shell(html, current, shell):
+    html = PORTAL_BODY.sub("", html)
+    html = PORTAL_HEAD.sub("", html)
+    if 'id="core-portal"' in html or 'core-portal-mode' in html:
+        raise ValueError("Estrutura de capa duplicada ou não reconhecida")
+    if current:
+        if "</head>" not in html or not re.search(r"<body\b[^>]*>", html):
+            raise ValueError("Edição sem head/body")
+        html = html.replace("</head>", shell["head"] + "\n</head>", 1)
+        html = re.sub(r"<body\b[^>]*>", lambda m: m[0] + "\n" + shell["body"] + "\n", html, count=1)
+    if 'core-home-link' not in html:
+        html, count = re.subn(r'<div class="actions">', lambda m: m[0] + HOME, html, count=1)
+        if count != 1:
+            raise ValueError("Cabeçalho de navegação ausente")
+    if current:
+        html = ATOS_HEADER.sub("", html)
+    return html
+
 def sync(root=ROOT):
     root = Path(root)
     main = root / "index.html"
     main_html = main.read_text(encoding="utf-8")
+    shell = json.loads((root / "scripts" / "portal-shell.json").read_text(encoding="utf-8"))
     archives = sorted(
         (p for p in (root / "edicoes").glob("*.html") if REGULAR.fullmatch(p.name)),
         reverse=True,
@@ -50,7 +78,7 @@ def sync(root=ROOT):
             status = "Visualizando" if dest == page else ("Edição atual" if dest == main else "Abrir")
             items.append(f'<a href="{escape(url, quote=True)}"{active}><span>{label}</span><small>{status}</small></a>')
         menu = '<nav class="edition-menu" aria-label="Edições do Radar"><span class="edition-menu-title">EDIÇÕES DISPONÍVEIS</span>' + "".join(items) + "</nav>"
-        updated = MENU.sub(lambda _: menu, html)
+        updated = normalize_shell(MENU.sub(lambda _: menu, html), page == main, shell)
         prepared.append((page, html, updated))
     for page, old, updated in prepared:
         if updated != old:
