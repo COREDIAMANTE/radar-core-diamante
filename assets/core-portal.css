@@ -30,3 +30,11 @@ body.hz{margin:0;min-height:100vh;color:var(--portal-ink);background:radial-grad
 
 /* O acesso ao início permanece visível também em telas pequenas. */
 .actions .core-home-link{display:inline-flex!important;align-items:center}
+
+/* Leilões: mesmo vidro branco-azulado do destaque especial da edição semanal. */
+#core-portal .cp-card.cp-auction{background:linear-gradient(140deg,rgba(255,255,255,.94),rgba(222,239,253,.80) 60%,rgba(206,229,248,.79));color:#17365f!important;border:1px solid rgba(255,255,255,.72);box-shadow:0 7px 22px rgba(4,18,38,.20),inset 0 1px 0 rgba(255,255,255,.90),inset 0 -1px 0 rgba(109,158,198,.16);backdrop-filter:blur(22px) saturate(150%)}
+#core-portal .cp-card.cp-auction strong{color:#17365f}
+#core-portal .cp-card.cp-auction small{color:#496781}
+#core-portal .cp-card.cp-auction svg,#core-portal .cp-card.cp-auction .cp-arrow{color:#205b91}
+#core-portal .cp-card.cp-auction svg .accent{stroke:#205b91}
+#core-portal .cp-card.cp-auction:hover{background:linear-gradient(140deg,rgba(255,255,255,.97),rgba(226,242,255,.87) 60%,rgba(214,235,252,.84));border-color:rgba(255,255,255,.9);box-shadow:0 8px 24px rgba(4,18,38,.24),inset 0 1px 0 rgba(255,255,255,.95)}
