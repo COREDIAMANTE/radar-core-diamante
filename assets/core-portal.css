@@ -31,13 +31,13 @@ body.hz{margin:0;min-height:100vh;color:var(--portal-ink);background:radial-grad
 /* O acesso ao início permanece visível também em telas pequenas. */
 .actions .core-home-link{display:inline-flex!important;align-items:center}
 
-/* Leilões: mesmo vidro branco-azulado do destaque especial da edição semanal. */
-#core-portal .cp-card.cp-auction{background:linear-gradient(140deg,rgba(255,255,255,.94),rgba(222,239,253,.80) 60%,rgba(206,229,248,.79));color:#17365f!important;border:1px solid rgba(255,255,255,.72);box-shadow:0 7px 22px rgba(4,18,38,.20),inset 0 1px 0 rgba(255,255,255,.90),inset 0 -1px 0 rgba(109,158,198,.16);backdrop-filter:blur(22px) saturate(150%)}
-#core-portal .cp-card.cp-auction strong{color:#17365f}
-#core-portal .cp-card.cp-auction small{color:#496781}
-#core-portal .cp-card.cp-auction svg,#core-portal .cp-card.cp-auction .cp-arrow{color:#205b91}
-#core-portal .cp-card.cp-auction svg .accent{stroke:#205b91}
-#core-portal .cp-card.cp-auction:hover{background:linear-gradient(140deg,rgba(255,255,255,.97),rgba(226,242,255,.87) 60%,rgba(214,235,252,.84));border-color:rgba(255,255,255,.9);box-shadow:0 8px 24px rgba(4,18,38,.24),inset 0 1px 0 rgba(255,255,255,.95)}
+/* Leilões: vidro azul-claro suave, integrado ao fundo do portal. */
+#core-portal .cp-card.cp-auction{background:linear-gradient(140deg,rgba(229,244,255,.31),rgba(190,220,246,.22) 60%,rgba(164,207,240,.16));color:#f4f9ff!important;border:1px solid rgba(220,239,255,.40);box-shadow:0 7px 22px rgba(4,18,38,.18),inset 0 1px 0 rgba(255,255,255,.23);backdrop-filter:blur(22px) saturate(120%)}
+#core-portal .cp-card.cp-auction strong{color:#f4f9ff}
+#core-portal .cp-card.cp-auction small{color:#e0edf9}
+#core-portal .cp-card.cp-auction svg,#core-portal .cp-card.cp-auction .cp-arrow{color:#d8edff}
+#core-portal .cp-card.cp-auction svg .accent{stroke:#9cc8ed}
+#core-portal .cp-card.cp-auction:hover{background:linear-gradient(140deg,rgba(229,244,255,.37),rgba(190,220,246,.27) 60%,rgba(164,207,240,.20));border-color:rgba(220,239,255,.58);box-shadow:0 8px 24px rgba(4,18,38,.24),inset 0 1px 0 rgba(255,255,255,.29)}
 
 /* Hierarquia da marca: identificação institucional discreta e CORE em destaque. */
 #core-portal .cp-brand{position:absolute;top:clamp(18px,3.6vh,34px);left:20px;right:20px;font-size:9px;font-weight:500;letter-spacing:.18em;color:#91a9bd;line-height:1.5}
