@@ -140,6 +140,86 @@
           "referencia": "RAC, Anexo II, p. 33; contribuição 121"
         }
       ]
+    },
+    {
+      "id": "aneel-013-2026",
+      "consulta": "CP ANEEL nº 013/2026",
+      "titulo": "Submódulo 1.4 | Cadastro de Agentes e Representantes do ONS",
+      "processo": "48500.026110/2025-53 · Carta CE-DGE-CORE-00022/2026, 22/06/2026 · NT 153/2026-STD/ANEEL (SEI 0456414) · RAC (SEI 0456464)",
+      "dataResposta": "06/10/2026",
+      "nota": "A NT 153/2026, Tabela 01 (p. 3), registra sete contribuições da Diamante: duas de Responsabilidades, duas de Operacional e três genéricas. O RAC individualiza as manifestações 14 a 20, sem marcação de repetição nessas linhas. Seis foram classificadas fora do escopo e uma não aceita; nenhuma foi aceita integral ou parcialmente. A REN 1.169/2026, publicada em 14/10/2026, aprova o Submódulo 1.4 com vigência em 01/01/2027. O pedido central de exclusividade no endereçamento de comunicações não foi incorporado. A sugestão sobre grupos econômicos foi registrada para avaliação futura, sem aceitação formal. A classificação fora do escopo não equivale a rejeição de mérito.",
+      "documentos": [
+        {
+          "titulo": "ANEEL · resultado da CP 013/2026",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-regras-para-cadastro-de-agentes-e-representantes-nos-procedimentos-de-rede"
+        },
+        {
+          "titulo": "Pesquisa pública SEI · processo 48500.026110/2025-53 (RAC 0456464; NT 0456414; REN 0475988)",
+          "url": "https://www.gov.br/aneel/pt-br/canais_atendimento/processo-eletronico/pesquisa-publica"
+        },
+        {
+          "titulo": "Baixar extrato das sete contribuições do RAC (CSV)",
+          "url": "dados/rac-cp013-2026-diamante.csv"
+        }
+      ],
+      "propostas": [
+        {
+          "item": "RAC 14 | Portal como fonte oficial de comunicações (genérica)",
+          "proposta": "Reconhecer expressamente o Portal de Relacionamento como fonte oficial de endereçamento das comunicações aos agentes; a Diamante apoia a formalização das regras cadastrais.",
+          "resposta": "A proposta extrapola o escopo do Submódulo 1.4, cujo objetivo é definir responsabilidades e procedimentos para gestão cadastral dos representantes.",
+          "status": "out",
+          "fundamento": "O pedido de disciplinar as comunicações oficiais não foi abrangido pela revisão cadastral.",
+          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 14 (linha 16); Carta, § 2."
+        },
+        {
+          "item": "RAC 15 | Fonte exclusiva de endereçamento (Responsabilidades, item 2.1, alínea g proposta)",
+          "proposta": "Obrigar o ONS a usar os dados cadastrais do Portal como fonte primária e exclusiva de todas as correspondências, convocações e comunicações oficiais, vedando outras bases ou dados desatualizados.",
+          "resposta": "A definição das fontes de comunicações oficiais envolve processos institucionais, operacionais e regulatórios mais amplos, não abrangidos pela revisão.",
+          "status": "out",
+          "fundamento": "Não incluída a obrigação de exclusividade. O item 2.1 aprovado não contém a alínea proposta.",
+          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 15 (linha 17); Carta, §§ 4–5; REN 1.169/2026, Anexo II, item 2.1."
+        },
+        {
+          "item": "RAC 16 | Unicidade e integração cadastral (Responsabilidades, item 2.1, alínea h proposta)",
+          "proposta": "Definir o Portal como fonte cadastral primária e assegurar sincronização automática e periódica dos demais sistemas institucionais do ONS.",
+          "resposta": "O Portal já é o canal corporativo de gestão cadastral e referência para outros processos de relacionamento. Mecanismos de sincronização, replicação e integração são aspectos tecnológicos e operacionais fora do objeto do submódulo.",
+          "status": "out",
+          "fundamento": "A classificação oficial não é de acolhimento; a obrigação específica de sincronização não foi incorporada.",
+          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 16 (linha 18); Carta, § 6; REN 1.169/2026, Anexo II, item 2.1."
+        },
+        {
+          "item": "RAC 17 | Prazo de cinco dias úteis (Operacional, item 2.1, alínea c proposta)",
+          "proposta": "Fixar prazo máximo de cinco dias úteis após confirmação da atualização no Portal para utilização dos dados nas comunicações oficiais do ONS.",
+          "resposta": "A definição das fontes de comunicações oficiais envolve processos mais amplos, não sendo objeto da revisão de gestão cadastral.",
+          "status": "out",
+          "fundamento": "Não foi instituído o prazo de cinco dias úteis na redação aprovada.",
+          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 17 (linha 19); Carta, § 7; REN 1.169/2026, Anexo III, item 2.1."
+        },
+        {
+          "item": "RAC 18 | Confirmação de recebimento e reenvio (Operacional)",
+          "proposta": "Instituir confirmação de recebimento das correspondências e procedimento formal de reenvio, utilizando os dados cadastrais oficiais do Portal.",
+          "resposta": "A proposta extrapola o objetivo do Submódulo 1.4, voltado às responsabilidades e procedimentos de gestão cadastral dos representantes.",
+          "status": "out",
+          "fundamento": "Não foi incluído o mecanismo específico de confirmação e reenvio.",
+          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 18 (linha 20); Carta, § 8; REN 1.169/2026, Anexo III."
+        },
+        {
+          "item": "RAC 19 | Grupos econômicos e múltiplos empreendimentos (genérica)",
+          "proposta": "Permitir a vinculação clara entre representantes, pessoas jurídicas e ativos de um mesmo grupo econômico, mantendo a individualização das responsabilidades.",
+          "resposta": "O Portal não realiza atualmente segmentação por grupos econômicos; a funcionalidade sistêmica não está contemplada no Submódulo 1.4. A sugestão será registrada para avaliação em futuras evoluções da plataforma.",
+          "status": "rejected",
+          "fundamento": "A ANEEL classificou expressamente como não aceita, embora tenha previsto registro da sugestão para avaliação futura. Não houve compromisso de implementação.",
+          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 19 (linha 21); Carta, § 9."
+        },
+        {
+          "item": "RAC 20 | Canal único e oficial (genérica)",
+          "proposta": "Reconhecer expressamente o Portal do ONS como canal único e oficial para cadastro e endereçamento das comunicações institucionais aos agentes.",
+          "resposta": "A definição das fontes utilizadas nas comunicações oficiais do ONS envolve processos institucionais, operacionais e regulatórios mais amplos, fora do escopo da revisão.",
+          "status": "out",
+          "fundamento": "A regra aprovada disciplina cadastro e manutenção dos mecanismos de comunicação, mas não determina exclusividade de endereçamento.",
+          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 20 (linha 22); Carta, § 10; REN 1.169/2026, Anexo III, item 3(d)."
+        }
+      ]
     }
   ]
 }
