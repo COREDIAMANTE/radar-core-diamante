@@ -12,7 +12,7 @@ body.hz{font-size:14px}.hz header{background:rgba(6,27,55,.76);border-bottom:2px
 </style>
 </head>
 <body class="hz">
-<header><a class="core-header-brand" href="https://corediamante.github.io/radar-core-diamante/" aria-label="Radar CORE, início"><img class="core-header-logo" src="assets/core-white.png" alt="CORE"></a><a class="hz-button" href="https://corediamante.github.io/radar-core-diamante/">← Menu inicial</a></header>
+<header><a class="core-header-brand" data-core-home="true" href="https://corediamante.github.io/radar-core-diamante/?view=portal&amp;v=core-20261215-edicao-35-r13" aria-label="Radar CORE, início"><img class="core-header-logo" src="assets/core-white.png" alt="CORE"></a><a class="hz-button" data-core-home="true" href="https://corediamante.github.io/radar-core-diamante/?view=portal&amp;v=core-20261215-edicao-35-r13">← Menu inicial</a></header>
 <main>
 <div class="page-intro"><div><div class="hz-kicker">CORE · Regulação</div><h1>Contribuições</h1><p class="hz-muted">Propostas da Diamante e decisões da ANEEL.</p></div><label class="picker" id="picker" hidden>Consulta pública<select id="consultation" class="hz-select"><option value="">Todas as consultas</option></select></label></div>
 <section class="hz-panel overview" aria-label="Resumo de aproveitamento"><div class="rate"><div class="muted">Aproveitamento</div><strong id="rate">—</strong><div id="total" class="muted">Aguardando dados</div></div><div><h2 id="overview-title">Resultado das contribuições</h2><div id="bar" class="distribution" aria-hidden="true"></div><div id="breakdown" class="breakdown"></div><details class="context"><summary>Como o índice é calculado</summary><p id="method">Contribuições aceitas integral ou parcialmente divididas pelo total de contribuições classificadas.</p></details></div></section>
@@ -23,6 +23,8 @@ body.hz{font-size:14px}.hz header{background:rgba(6,27,55,.76);border-bottom:2px
 </main>
 <script>
 'use strict';
+// Navegação para a capa: URL exclusiva por retorno, evitando HTML antigo em cache.
+document.querySelectorAll('[data-core-home]').forEach(link=>link.addEventListener('click',()=>{const url=new URL(link.href);url.searchParams.set('portal_return',String(Date.now()));link.href=url.href;}));
 const labels={accepted:'Aceita',partial:'Parcialmente aceita',rejected:'Não aceita',out:'Fora do escopo',pending:'Sem conclusão'};
 const plurals={accepted:'Aceitas',partial:'Parcialmente aceitas',rejected:'Não aceitas',out:'Fora do escopo',pending:'Sem conclusão'};
 const order=['accepted','partial','rejected','out','pending'];
