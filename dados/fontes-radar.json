@@ -114,7 +114,7 @@
       "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "EIA 14/12: Henry Hub Louisiana US$2,87/MMBtu para entrega 14/12."
+      "validacao": "EIA Daily Prices de 14/12 revalidado em 15/12: Louisiana (Henry Hub, conforme tabela de pontos de gás) US$2,87/MMBtu para entrega 14/12."
     },
     {
       "id": "F013",
@@ -123,7 +123,7 @@
       "url": "https://br.investing.com/commodities/newcastle-coal-futures-historical-data",
       "tipo": "complementar",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "Histórico do contrato Newcastle out/26 consultado em 22/10/2026; fechamento de 21/10 atribuído à fonte complementar."
+      "validacao": "Histórico Newcastle dez/26 (NCFMc1) consultado em 15/12: fechamento 14/12 US$160,35/t, fonte complementar Investing.com."
     },
     {
       "id": "F014",
@@ -255,7 +255,7 @@
       "tipo": "primaria",
       "acesso": "público; tabela de mercado com atraso",
       "metodo": "Registrar contrato/vencimento, tipo de campo (last, settlement ou bid/offer), data/hora e volume. Não tratar último negócio como settlement nem como preço físico entregue.",
-      "validacao": "Resultado indexado ICE contrato Dec26, Last US$158,50/t em 09/12; tabela não extraível na abertura direta. Referência datada, não settlement."
+      "validacao": "Página primária ICE consultada em 15/12, tabela de preços não exibida; ajuste oficial de 14/12 não confirmado."
     },
     {
       "id": "F027",
@@ -295,7 +295,7 @@
       "tipo": "primaria",
       "acesso": "público; tabela histórica diária",
       "metodo": "Registrar data da observação e data de divulgação; usar como Brent spot Europe. Não confundir com contrato futuro, vencimento ou cotação intradiária.",
-      "validacao": "EIA 14/12: Brent spot fechamento 11/12 US$84,37/bbl."
+      "validacao": "EIA Daily Prices de 14/12 revalidado em 15/12: Brent spot fechamento 11/12 US$84,37/bbl."
     },
     {
       "id": "F031",
@@ -4498,6 +4498,23 @@
       "edicao": "2026-12-15",
       "substitui_id": "EVID-20261215-REGRAS",
       "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/assuntos/noticias/"
+    },
+    {
+      "id": "EVID-20261215-NEWCASTLE14",
+      "fonte_id": "F013",
+      "url_documento": "https://br.investing.com/commodities/newcastle-coal-futures-historical-data",
+      "titulo": "Newcastle Dec26 — histórico de fechamento 14/12",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-14",
+      "data_referencia_fim": "2026-12-14",
+      "coletado_em": "2026-12-15",
+      "unidade": "USD/t",
+      "valor_ou_resumo": 160.35,
+      "status_validacao": "fonte_complementar_atribuida_ajuste_ice_nao_confirmado",
+      "metodo": "Histórico Investing.com NCFMc1 Dec26, campo preço/fechamento em 14/12. A página primária ICE não exibiu tabela de cotações na consulta. Não assumir settlement.",
+      "edicao": "2026-12-15",
+      "substitui_id": "EVID-20261215-ICE",
+      "fonte_url_na_coleta": "https://br.investing.com/commodities/newcastle-coal-futures-historical-data"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -5330,7 +5347,7 @@
     "status": "indicadores_operacionais_validados_csv_demais_fontes_parciais",
     "lacunas": [
       "Dcide semana 50 longo prazo e boletim primário não extraídos",
-      "Newcastle referência 09/12",
+      "Newcastle 14/12 via Investing.com, ajuste oficial ICE não confirmado",
       "Pauta ANEEL e processos não integralmente revalidados",
       "Despacho 4.740 identificado por fonte complementar e corroborado pelo comunicado ANEEL; íntegra pendente"
     ],
@@ -5352,7 +5369,15 @@
       "EVID-20261215-CMSE",
       "EVID-20261215-EAR-OBS",
       "EVID-20261215-FORWARD50",
-      "EVID-20261215-DESP4740"
-    ]
+      "EVID-20261215-DESP4740",
+      "EVID-20261215-NEWCASTLE14"
+    ],
+    "auditoria_mercado": {
+      "data": "2026-12-15",
+      "csvs": "PLD: 28 registros únicos, média 61,340714285714284; PLD diário 144,88 nos quatro submercados. EAR 13/12: SE 61,1732%; S 84,2372%; NE 59,5179%; N 45,5777%. CMO 12–18/12: SE/S/NE 2,70, N 289,25. CVUs 7 códigos conferidos, revisão 2.",
+      "pmo": "Tabela 2 ENA mensal confirmada; tabela 7 CMO e seção 9 CVUs conferidos visualmente.",
+      "editorial": "ENA deslocada para nota do EAR; retirado Panorama do mercado.",
+      "commodities": "EIA 14/12 conferida; Newcastle 14/12 via fonte complementar; Dcide semana 50 via Broadcast/GESEL, sem boletim primário."
+    }
   }
 }
