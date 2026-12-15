@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "atualizado_em": "2026-12-08",
+  "atualizado_em": "2026-12-15",
   "repositorio": "COREDIAMANTE/radar-core-diamante",
   "descricao": "Cadastro canônico de fontes, metodologia e histórico de evidências do Radar CORE. Cadastro não equivale a validação dos valores publicados.",
   "fontes": [
@@ -41,7 +41,7 @@
       "url": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/participacao-social/consultas-publicas",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "CP 036/2026 com prazo até 22/11 encerrado; CP 037/2026 (ERCAP) aguarda relatório de contribuições e deliberação definitiva. CP 044/2026: contribuições de 19/11/2026 a 31/01/2027; proposta experimental de 24 meses (notícia ANEEL de 17/11).",
+      "validacao": "CP 050/2026, anúncio 10/12, prazo 02/02/2027; CP 054/2026 confirmada pelo DOU de 14/12, seção 3 p.153, prazo 12/01/2027.",
       "metodo": "Aplicar monitoramento_atos_aneel: buscar também avisos de prorrogação e retificação de CPs por assunto, mesmo sem citar ativos nominalmente; registrar prazo e fonte oficial."
     },
     {
@@ -69,7 +69,7 @@
       "url": "https://dados.ons.org.br/dataset/cvu-usitermica",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "CSV ONS CVU_USINA_TERMICA_2026 e PMO dezembro RV1 revalidados em 08/12; semana 05–11/12 e códigos 24,25,26,27,163,167,176 conferidos individualmente."
+      "validacao": "PMO RV2, 12–18/12: sete CVUs verificados por nome da unidade; códigos preservados do cadastro CORE. CTJL A1 522,87; A2 419,92; B 410,40; C 350,34; Pecém I 434,33; Pecém II 439,61; Itaqui 430,58 R$/MWh."
     },
     {
       "id": "F008",
@@ -78,7 +78,7 @@
       "url": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "CSV CCEE pld_media_diaria_2026 revalidado em 08/12: PLD diário 08/12 R$57,31/MWh nos quatro submercados; média simples 01–07/12 R$59,87/MWh, 28 observações."
+      "validacao": "PLD 15/12: 24 preços horários, média SE/CO 144,88 R$/MWh. Série completa 08–14/12 não extraída; média semanal indisponível."
     },
     {
       "id": "F009",
@@ -114,7 +114,7 @@
       "url": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "EIA Daily Prices consultado em 08/12/2026: Henry Hub representado por Louisiana, spot para entrega em 08/12, US$2,87/MMBtu, republicado de SNL Energy."
+      "validacao": "EIA 14/12: Henry Hub Louisiana US$2,87/MMBtu para entrega 14/12."
     },
     {
       "id": "F013",
@@ -141,7 +141,7 @@
       "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "Despacho ANEEL 4.370/2026, publicado em 23/11: recurso de seis consórcios ION acolhido condicionalmente; recurso TermoG permanece pendente após pedido de vista na cobertura consultada."
+      "validacao": "Decisão 08/12: regras 2027, exportação termelétrica e manutenção provisória da compensação de usinas a carvão CER."
     },
     {
       "id": "F016",
@@ -216,7 +216,7 @@
       "tipo": "primaria",
       "acesso": "público sem login; GET retornou HTTP 200 e JSON success=true em 16/10/2026",
       "metodo": "GET endpoint_publico. Ler data.indices_curva_forward_por_data: data_base, data_publicacao, descricao_semana e tabela. Tabela possui convencional_trimestre, convencional_longo_prazo, incentivada_50_trimestre e incentivada_50_longo_prazo. Converter indice para decimal. SE; Trimestre M+1 a M+3 e Longo Prazo A+1 a A+4. Não chamar de preço médio geral nem de curva completa BBCE.",
-      "validacao": "Endpoint público revalidado em 08/12/2026: data-base 30/11, publicação 01/12, semana 49; convencional trimestre 126,85, convencional longo 223,74, incentivada 50% trimestre 154,21 e incentivada 50% longo 250,99 R$/MWh no SE/CO. Semana 50 não publicada no endpoint no corte.",
+      "validacao": "Acesso ao endpoint não concluído em 15/12. Índices da semana 49 (base 30/11) preservados explicitamente como referência anterior; semana nova não confirmada.",
       "endpoint_publico": "https://widget-api.denergia.com.br/indices-curva-forward"
     },
     {
@@ -255,7 +255,7 @@
       "tipo": "primaria",
       "acesso": "público; tabela de mercado com atraso",
       "metodo": "Registrar contrato/vencimento, tipo de campo (last, settlement ou bid/offer), data/hora e volume. Não tratar último negócio como settlement nem como preço físico entregue.",
-      "validacao": "ICE Futures Europe revalidado em 08/12/2026: contrato Dec26, Last US$156,100/t em 07/12 às 16h33 GMT, volume 53; não é settlement."
+      "validacao": "Resultado indexado ICE contrato Dec26, Last US$158,50/t em 09/12; tabela não extraível na abertura direta. Referência datada, não settlement."
     },
     {
       "id": "F027",
@@ -285,7 +285,7 @@
       "tipo": "primaria",
       "acesso": "público; CSV anual",
       "metodo": "Extrair CMO_SEMANAL_2026.csv; usar val_cmomediasemanal por subsistema e referência din_instante. Não confundir com PLD ou CMO por patamar.",
-      "validacao": "CMO oficial ONS revalidado no PMO dezembro RV1/CSV: semana 05–11/12, SE/CO, S e NE R$3,37/MWh; N R$289,25/MWh."
+      "validacao": "PMO RV2, 12–18/12: CMO SE/CO, Sul e NE 2,70; Norte 289,25 R$/MWh."
     },
     {
       "id": "F030",
@@ -295,7 +295,7 @@
       "tipo": "primaria",
       "acesso": "público; tabela histórica diária",
       "metodo": "Registrar data da observação e data de divulgação; usar como Brent spot Europe. Não confundir com contrato futuro, vencimento ou cotação intradiária.",
-      "validacao": "EIA Daily Prices consultado em 08/12/2026: Brent spot Europe fechamento de 07/12 US$95,19/bbl, republicado de Refinitiv."
+      "validacao": "EIA 14/12: Brent spot fechamento 11/12 US$84,37/bbl."
     },
     {
       "id": "F031",
@@ -315,7 +315,7 @@
       "tipo": "primaria",
       "acesso": "público",
       "metodo": "Registrar a notícia específica, data de divulgação e data da agenda. Separar estudo, consulta, agenda e decisão vigente.",
-      "validacao": "Notícias oficiais de 18/11 e 23/11 sobre garantias financeiras e encontro especial do PLD verificadas em 24/11."
+      "validacao": "Comunicado CCEE 10/12; prazo declaração tributária 14/12, aplicação de 9,25% na omissão."
     },
     {
       "id": "F033",
@@ -4192,6 +4192,261 @@
       "edicao": "2026-12-08",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.ccee.org.br/dados-e-analises/dados-pld"
+    },
+    {
+      "id": "EVID-20261215-CVU",
+      "fonte_id": "F007",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-12_12_26%20a%2018_12_26.pdf#page=21",
+      "titulo": "CVU ONS PMO RV2",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-12",
+      "data_referencia_fim": "2026-12-18",
+      "coletado_em": "2026-12-15",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": "PMO RV2, 12–18/12: sete CVUs verificados por nome da unidade; códigos preservados do cadastro CORE. CTJL A1 522,87; A2 419,92; B 410,40; C 350,34; Pecém I 434,33; Pecém II 439,61; Itaqui 430,58 R$/MWh.",
+      "status_validacao": "validado_pmo",
+      "metodo": "Seção 9, pp.21–22; conferência visual das tabelas; códigos do cadastro anterior.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cvu-usitermica"
+    },
+    {
+      "id": "EVID-20261215-CMO",
+      "fonte_id": "F029",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-12_12_26%20a%2018_12_26.pdf#page=15",
+      "titulo": "CMO PMO RV2",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-12",
+      "data_referencia_fim": "2026-12-18",
+      "coletado_em": "2026-12-15",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": "PMO RV2, 12–18/12: CMO SE/CO, Sul e NE 2,70; Norte 289,25 R$/MWh.",
+      "status_validacao": "validado_pmo",
+      "metodo": "Tabela 7.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cmo-semanal"
+    },
+    {
+      "id": "EVID-20261215-EAR",
+      "fonte_id": "F010",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-12_12_26%20a%2018_12_26.pdf#page=15",
+      "titulo": "EAR projetada PMO RV2",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-18",
+      "data_referencia_fim": "2026-12-18",
+      "coletado_em": "2026-12-15",
+      "unidade": "%EARmax",
+      "valor_ou_resumo": "SE/CO 60,2; S 88,4; NE 60,2; N 47,0.",
+      "status_validacao": "validado_projecao",
+      "metodo": "Figura 18, semana 3; não dado diário observado.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ons.org.br/paginas/imprensa/sala-de-imprensa"
+    },
+    {
+      "id": "EVID-20261215-ENA",
+      "fonte_id": "F010",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-12_12_26%20a%2018_12_26.pdf#page=4",
+      "titulo": "ENA mensal prevista PMO RV2",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-01",
+      "data_referencia_fim": "2026-12-31",
+      "coletado_em": "2026-12-15",
+      "unidade": "%MLT",
+      "valor_ou_resumo": "SE/CO 129; S 234; NE 48; N 48.",
+      "status_validacao": "validado_projecao",
+      "metodo": "Tabela 2.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ons.org.br/paginas/imprensa/sala-de-imprensa"
+    },
+    {
+      "id": "EVID-20261215-PLD",
+      "fonte_id": "F008",
+      "url_documento": "https://www.ccee.org.br/login/pages/pld/",
+      "titulo": "PLD diário calculado 15/12",
+      "data_publicacao": "2026-12-15",
+      "data_referencia_inicio": "2026-12-15",
+      "data_referencia_fim": "2026-12-15",
+      "coletado_em": "2026-12-15",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": 144.88,
+      "status_validacao": "validado_horario",
+      "metodo": "Média aritmética dos 24 preços horários SE/CO.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria"
+    },
+    {
+      "id": "EVID-20261215-PLD7",
+      "fonte_id": "F008",
+      "url_documento": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
+      "titulo": "PLD média sete dias",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-08",
+      "data_referencia_fim": "2026-12-14",
+      "coletado_em": "2026-12-15",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": null,
+      "status_validacao": "pendente",
+      "metodo": "Série integral não extraída; não publicada.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria"
+    },
+    {
+      "id": "EVID-20261215-HH",
+      "fonte_id": "F012",
+      "url_documento": "https://www.eia.gov/TODAYINENERGY/prices.php",
+      "titulo": "Henry Hub spot",
+      "data_publicacao": "2026-12-14",
+      "data_referencia_inicio": "2026-12-14",
+      "data_referencia_fim": "2026-12-14",
+      "coletado_em": "2026-12-15",
+      "unidade": "USD/MMBtu",
+      "valor_ou_resumo": 2.87,
+      "status_validacao": "validado",
+      "metodo": "EIA, tabela Louisiana/SNL.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.eia.gov/dnav/ng/hist/rngwhhdD.htm"
+    },
+    {
+      "id": "EVID-20261215-BRENT",
+      "fonte_id": "F030",
+      "url_documento": "https://www.eia.gov/TODAYINENERGY/prices.php",
+      "titulo": "Brent spot",
+      "data_publicacao": "2026-12-14",
+      "data_referencia_inicio": "2026-12-11",
+      "data_referencia_fim": "2026-12-11",
+      "coletado_em": "2026-12-15",
+      "unidade": "USD/bbl",
+      "valor_ou_resumo": 84.37,
+      "status_validacao": "validado",
+      "metodo": "EIA, Refinitiv fechamento.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.eia.gov/dnav/pet/hist/RBRTED.htm"
+    },
+    {
+      "id": "EVID-20261215-ICE",
+      "fonte_id": "F026",
+      "url_documento": "https://status.ice.com/products/1137/globalCOAL-Newcastle-Coal-Futures/data",
+      "titulo": "Newcastle Dec26 último negócio",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-09",
+      "data_referencia_fim": "2026-12-09",
+      "coletado_em": "2026-12-15",
+      "unidade": "USD/t",
+      "valor_ou_resumo": 158.5,
+      "status_validacao": "referencia_indexada_data_explicita",
+      "metodo": "Resultado indexado ICE; acesso à tabela direta não concluído.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ice.com/products/1137/globalCOAL-Newcastle-Coal-Futures/data?marketId=5310550&span=1"
+    },
+    {
+      "id": "EVID-20261215-FORWARD",
+      "fonte_id": "F022",
+      "url_documento": "https://widget-api.denergia.com.br/indices-curva-forward",
+      "titulo": "Dcide curva forward",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-11-30",
+      "data_referencia_fim": "2026-11-30",
+      "coletado_em": "2026-12-15",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": "Semana 49 preservada, sem nova validação.",
+      "status_validacao": "referencia_anterior",
+      "metodo": "Endpoint não extraído; não presumir ausência de nova publicação.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://denergia.com.br/"
+    },
+    {
+      "id": "EVID-20261215-REGRAS",
+      "fonte_id": "F015",
+      "url_documento": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aprovadas-as-regras-de-comercializacao-para-2027",
+      "titulo": "Regras de Comercialização 2027",
+      "data_publicacao": "2026-12-08",
+      "data_referencia_inicio": null,
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-15",
+      "unidade": null,
+      "valor_ou_resumo": "Decisão 08/12: regras 2027, exportação termelétrica e manutenção provisória da compensação de usinas a carvão CER.",
+      "status_validacao": "validado_comunicado_oficial",
+      "metodo": "Notícia ANEEL; número do despacho específico não confirmado.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/assuntos/noticias/"
+    },
+    {
+      "id": "EVID-20261215-CP50",
+      "fonte_id": "F004",
+      "url_documento": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-sobre-monitoramento-do-mercado-de-energia-e-fiscalizacao-setorial",
+      "titulo": "CP ANEEL 50/2026",
+      "data_publicacao": "2026-12-10",
+      "data_referencia_inicio": null,
+      "data_referencia_fim": "2027-02-02",
+      "coletado_em": "2026-12-15",
+      "unidade": null,
+      "valor_ou_resumo": "Monitoramento de mercado, barreiras à entrada e comportamento de consumidores.",
+      "status_validacao": "validado",
+      "metodo": "Comunicado ANEEL.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/participacao-social/consultas-publicas"
+    },
+    {
+      "id": "EVID-20261215-CP54",
+      "fonte_id": "F004",
+      "url_documento": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=14%2F12%2F2026&jornal=530&pagina=153",
+      "titulo": "CP ANEEL 54/2026",
+      "data_publicacao": "2026-12-14",
+      "data_referencia_inicio": "2026-12-14",
+      "data_referencia_fim": "2027-01-12",
+      "coletado_em": "2026-12-15",
+      "unidade": null,
+      "valor_ou_resumo": "Escopo restrito a CUST sem garantias originárias, projetos sem operação comercial e rescisão ou impedimento judicial.",
+      "status_validacao": "validado_documento_fornecido",
+      "metodo": "Aviso DOU seção 3 p.153, minuta e NT 180/2026 enviados pelo usuário.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/acesso-a-informacao/participacao-social/consultas-publicas"
+    },
+    {
+      "id": "EVID-20261215-TAX",
+      "fonte_id": "F032",
+      "url_documento": "https://www.ccee.org.br/-/ccee-reforca-preparacao-do-mercado-regulado-para-mudancas-da-reforma-tributaria",
+      "titulo": "Declaração regime tributário",
+      "data_publicacao": "2026-12-10",
+      "data_referencia_inicio": null,
+      "data_referencia_fim": "2026-12-14",
+      "coletado_em": "2026-12-15",
+      "unidade": null,
+      "valor_ou_resumo": "Comunicado CCEE 10/12; prazo declaração tributária 14/12, aplicação de 9,25% na omissão.",
+      "status_validacao": "validado",
+      "metodo": "Comunicado CCEE.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ccee.org.br/web/guest/noticias"
+    },
+    {
+      "id": "EVID-20261215-CMSE",
+      "fonte_id": "F002",
+      "url_documento": "https://www.gov.br/mme/pt-br/assuntos/secretarias/secretaria-nacional-energia-eletrica/mais-noticias/cmse-reforca-medidas-contra-impacto-do-el-nino-para-garantir-a-seguranca-eletroenergetica-do-pais-em-2027",
+      "titulo": "CMSE 09/12",
+      "data_publicacao": "2026-12-09",
+      "data_referencia_inicio": null,
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-15",
+      "unidade": "MW",
+      "valor_ou_resumo": "1.797,30 MW, 12 contratos de usinas a gás natural antecipados para 2027; CRef 2027 aprovadas.",
+      "status_validacao": "validado",
+      "metodo": "Comunicado oficial MME.",
+      "edicao": "2026-12-15",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/mme/pt-br/assuntos/noticias"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -4229,8 +4484,8 @@
     "intervalo_dias": 7,
     "inicio": "2026-10-16",
     "nova_edicao_por_execucao": true,
-    "ultima_edicao": "2026-12-08",
-    "ultima_coleta": "2026-12-08T13:04:00-03:00"
+    "ultima_edicao": "2026-12-15",
+    "ultima_coleta": "2026-12-15"
   },
   "referencias_edicoes": [
     {
@@ -5018,5 +5273,34 @@
       "forward": "Endpoint F022 revalidado em 08/12 e permaneceu na semana 49; semana 50 ausente no corte.",
       "limites": "Despacho 4.583 sem anexos oficiais extraídos; TCU sem novo documento; ajuste ICE não disponível; resultado LRCAP sujeito a habilitação/homologação."
     }
+  },
+  "fechamento_2026_12_15": {
+    "edicao": "2026-12-15",
+    "status": "atualizacao_parcial_validada",
+    "lacunas": [
+      "PLD médio 08–14/12 não extraído",
+      "EAR observado diário não extraído; substituído por projeção PMO com identificação",
+      "Dcide sem nova validação",
+      "Newcastle referência 09/12",
+      "Pauta ANEEL e processos não integralmente revalidados",
+      "Despacho 4.740 não confirmado em fonte primária"
+    ],
+    "evidencias": [
+      "EVID-20261215-CVU",
+      "EVID-20261215-CMO",
+      "EVID-20261215-EAR",
+      "EVID-20261215-ENA",
+      "EVID-20261215-PLD",
+      "EVID-20261215-PLD7",
+      "EVID-20261215-HH",
+      "EVID-20261215-BRENT",
+      "EVID-20261215-ICE",
+      "EVID-20261215-FORWARD",
+      "EVID-20261215-REGRAS",
+      "EVID-20261215-CP50",
+      "EVID-20261215-CP54",
+      "EVID-20261215-TAX",
+      "EVID-20261215-CMSE"
+    ]
   }
 }
