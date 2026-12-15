@@ -69,7 +69,7 @@
       "url": "https://dados.ons.org.br/dataset/cvu-usitermica",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "PMO RV2, 12–18/12: sete CVUs verificados por nome da unidade; códigos preservados do cadastro CORE. CTJL A1 522,87; A2 419,92; B 410,40; C 350,34; Pecém I 434,33; Pecém II 439,61; Itaqui 430,58 R$/MWh."
+      "validacao": "CVU confirmado pelo CSV enviado em 15/12, semana 12–18/12, revisão 2, sete códigos conferidos."
     },
     {
       "id": "F008",
@@ -78,7 +78,7 @@
       "url": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "PLD 15/12: 24 preços horários, média SE/CO 144,88 R$/MWh. Série completa 08–14/12 não extraída; média semanal indisponível."
+      "validacao": "CSV enviado em 15/12: PLD diário 144,88 em quatro submercados; média 08–14/12 de 61,34 (28 observações)."
     },
     {
       "id": "F009",
@@ -216,7 +216,7 @@
       "tipo": "primaria",
       "acesso": "público sem login; GET retornou HTTP 200 e JSON success=true em 16/10/2026",
       "metodo": "GET endpoint_publico. Ler data.indices_curva_forward_por_data: data_base, data_publicacao, descricao_semana e tabela. Tabela possui convencional_trimestre, convencional_longo_prazo, incentivada_50_trimestre e incentivada_50_longo_prazo. Converter indice para decimal. SE; Trimestre M+1 a M+3 e Longo Prazo A+1 a A+4. Não chamar de preço médio geral nem de curva completa BBCE.",
-      "validacao": "Acesso ao endpoint não concluído em 15/12. Índices da semana 49 (base 30/11) preservados explicitamente como referência anterior; semana nova não confirmada.",
+      "validacao": "Semana 50: índices trimestrais 143,30 convencional e 171,06 incentivada 50%, via Broadcast/GESEL; fonte primária e longo prazo pendentes.",
       "endpoint_publico": "https://widget-api.denergia.com.br/indices-curva-forward"
     },
     {
@@ -285,7 +285,7 @@
       "tipo": "primaria",
       "acesso": "público; CSV anual",
       "metodo": "Extrair CMO_SEMANAL_2026.csv; usar val_cmomediasemanal por subsistema e referência din_instante. Não confundir com PLD ou CMO por patamar.",
-      "validacao": "PMO RV2, 12–18/12: CMO SE/CO, Sul e NE 2,70; Norte 289,25 R$/MWh."
+      "validacao": "CMO CSV enviado em 15/12 confirma semana 12–18/12: SE, S, NE 2,70; N 289,25."
     },
     {
       "id": "F030",
@@ -4204,8 +4204,8 @@
       "coletado_em": "2026-12-15",
       "unidade": "R$/MWh",
       "valor_ou_resumo": "PMO RV2, 12–18/12: sete CVUs verificados por nome da unidade; códigos preservados do cadastro CORE. CTJL A1 522,87; A2 419,92; B 410,40; C 350,34; Pecém I 434,33; Pecém II 439,61; Itaqui 430,58 R$/MWh.",
-      "status_validacao": "validado_pmo",
-      "metodo": "Seção 9, pp.21–22; conferência visual das tabelas; códigos do cadastro anterior.",
+      "status_validacao": "validado_pmo_e_csv_fornecido",
+      "metodo": "CVU_USINA_TERMICA_2026 (6).csv: 7 registros únicos, códigos 24,25,26,27,163,167,176, revisão 2, 12–18/12; valores idênticos ao PMO.",
       "edicao": "2026-12-15",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cvu-usitermica"
@@ -4221,8 +4221,8 @@
       "coletado_em": "2026-12-15",
       "unidade": "R$/MWh",
       "valor_ou_resumo": "PMO RV2, 12–18/12: CMO SE/CO, Sul e NE 2,70; Norte 289,25 R$/MWh.",
-      "status_validacao": "validado_pmo",
-      "metodo": "Tabela 7.",
+      "status_validacao": "validado_pmo_e_csv_fornecido",
+      "metodo": "CMO_SEMANAL_2026 (2).csv, din_instante=18/12, val_cmomediasemanal; confere com PMO.",
       "edicao": "2026-12-15",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cmo-semanal"
@@ -4264,7 +4264,7 @@
     {
       "id": "EVID-20261215-PLD",
       "fonte_id": "F008",
-      "url_documento": "https://www.ccee.org.br/login/pages/pld/",
+      "url_documento": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
       "titulo": "PLD diário calculado 15/12",
       "data_publicacao": "2026-12-15",
       "data_referencia_inicio": "2026-12-15",
@@ -4272,8 +4272,8 @@
       "coletado_em": "2026-12-15",
       "unidade": "R$/MWh",
       "valor_ou_resumo": 144.88,
-      "status_validacao": "validado_horario",
-      "metodo": "Média aritmética dos 24 preços horários SE/CO.",
+      "status_validacao": "validado_csv_fornecido",
+      "metodo": "pld_media_diaria_2026 (4).csv: quatro submercados, todos R$144,88/MWh em 15/12.",
       "edicao": "2026-12-15",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria"
@@ -4288,9 +4288,9 @@
       "data_referencia_fim": "2026-12-14",
       "coletado_em": "2026-12-15",
       "unidade": "R$/MWh",
-      "valor_ou_resumo": null,
-      "status_validacao": "pendente",
-      "metodo": "Série integral não extraída; não publicada.",
+      "valor_ou_resumo": 61.340714285714284,
+      "status_validacao": "validado_csv_fornecido",
+      "metodo": "pld_media_diaria_2026 (4).csv: 28 registros únicos, 7 dias × 4 submercados; média simples, arredondada a R$61,34/MWh.",
       "edicao": "2026-12-15",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria"
@@ -4447,6 +4447,57 @@
       "edicao": "2026-12-15",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.gov.br/mme/pt-br/assuntos/noticias"
+    },
+    {
+      "id": "EVID-20261215-EAR-OBS",
+      "fonte_id": "F010",
+      "url_documento": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+      "titulo": "EAR observado ONS",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-13",
+      "data_referencia_fim": "2026-12-13",
+      "coletado_em": "2026-12-15",
+      "unidade": "%EARmax",
+      "valor_ou_resumo": "SE 61,1732%; S 84,2372%; NE 59,5179%; N 45,5777%.",
+      "status_validacao": "validado_csv_fornecido",
+      "metodo": "EAR_DIARIO_SUBSISTEMA_2026 (3).csv; última data disponível, quatro subsistemas; arredondamento a uma casa.",
+      "edicao": "2026-12-15",
+      "substitui_id": "EVID-20261215-EAR",
+      "fonte_url_na_coleta": "https://www.ons.org.br/paginas/imprensa/sala-de-imprensa"
+    },
+    {
+      "id": "EVID-20261215-FORWARD50",
+      "fonte_id": "F022",
+      "url_documento": "https://gesel.ie.ufrj.br/ife/ife-diario-6553/",
+      "titulo": "Dcide semana 50 – índices trimestrais",
+      "data_publicacao": "2026-12-09",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": "2027-03-31",
+      "coletado_em": "2026-12-15",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": "Convencional 143,30; incentivada 50% 171,06 R$/MWh.",
+      "status_validacao": "fonte_complementar_atribuida",
+      "metodo": "Broadcast Energia 09/12, reproduzida GESEL 10/12; boletim primário e longo prazo não extraídos.",
+      "edicao": "2026-12-15",
+      "substitui_id": "EVID-20261215-FORWARD",
+      "fonte_url_na_coleta": "https://denergia.com.br/"
+    },
+    {
+      "id": "EVID-20261215-DESP4740",
+      "fonte_id": "F015",
+      "url_documento": "https://atlaspublico.com.br/noticias/aneel-aprova-modulo-garantia-fisica-para-2027-e-manda-ccee-110444",
+      "titulo": "Despacho ANEEL 4.740/2026",
+      "data_publicacao": "2026-12-14",
+      "data_referencia_inicio": null,
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-15",
+      "unidade": null,
+      "valor_ou_resumo": "Fonte complementar identifica ato de 08/12, DOU 14/12, apuração da compensação por usina em 30 dias; ANEEL corrobora manutenção das regras provisórias.",
+      "status_validacao": "fonte_complementar_corrobora_comunicado_aneel_integra_pendente",
+      "metodo": "Atlas Público e notícia oficial ANEEL; página 106 DOU identificada, texto integral não extraído.",
+      "edicao": "2026-12-15",
+      "substitui_id": "EVID-20261215-REGRAS",
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/assuntos/noticias/"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -5276,14 +5327,12 @@
   },
   "fechamento_2026_12_15": {
     "edicao": "2026-12-15",
-    "status": "atualizacao_parcial_validada",
+    "status": "indicadores_operacionais_validados_csv_demais_fontes_parciais",
     "lacunas": [
-      "PLD médio 08–14/12 não extraído",
-      "EAR observado diário não extraído; substituído por projeção PMO com identificação",
-      "Dcide sem nova validação",
+      "Dcide semana 50 longo prazo e boletim primário não extraídos",
       "Newcastle referência 09/12",
       "Pauta ANEEL e processos não integralmente revalidados",
-      "Despacho 4.740 não confirmado em fonte primária"
+      "Despacho 4.740 identificado por fonte complementar e corroborado pelo comunicado ANEEL; íntegra pendente"
     ],
     "evidencias": [
       "EVID-20261215-CVU",
@@ -5300,7 +5349,10 @@
       "EVID-20261215-CP50",
       "EVID-20261215-CP54",
       "EVID-20261215-TAX",
-      "EVID-20261215-CMSE"
+      "EVID-20261215-CMSE",
+      "EVID-20261215-EAR-OBS",
+      "EVID-20261215-FORWARD50",
+      "EVID-20261215-DESP4740"
     ]
   }
 }
