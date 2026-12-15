@@ -1,4 +1,145 @@
 {
   "versao": 1,
-  "consultas": []
+  "consultas": [
+    {
+      "id": "aneel-030-2026",
+      "consulta": "CP ANEEL nº 030/2026",
+      "titulo": "Regras de Comercialização de Energia Elétrica | versão 2027",
+      "processo": "48500.017724/2026-25 · Carta CE-DGE-CORE-00027/2026 · 02/10/2026",
+      "dataResposta": "08/12/2026",
+      "nota": "RAC (Anexo II da NT 187/2026-SGM/ANEEL), contribuições 107 a 121, e síntese oficial na p. 9 da Nota Técnica. Desdobramento relevante: o Despacho nº 4.740/2026 preserva o tratamento provisório da compensação de exportação dos CERs de carvão com repartição do benefício até a conclusão da CP MME 221/2026; determina apuração pela CCEE e relatórios de acompanhamento. Isso não constitui aceitação definitiva da contribuição 107 nem altera os números formais do RAC.",
+      "documentos": [
+        {
+          "titulo": "Pesquisa pública ANEEL · processo 48500.017724/2026-25",
+          "url": "https://www.gov.br/aneel/pt-br/canais_atendimento/processo-eletronico/pesquisa-publica"
+        },
+        {
+          "titulo": "ANEEL · resultado da CP (08/12/2026)",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aprovadas-as-regras-de-comercializacao-para-2027"
+        }
+      ],
+      "propostas": [
+        {
+          "item": "RAC 107 | CER / compensação CONER",
+          "proposta": "Excluir a compensação genérica VC_CONER_EXP/VM_CCONER_EXP quando o CER já prevê repartição específica do benefício da exportação (Módulo 18, Anexo IX, itens 354 e 356).",
+          "resposta": "A Portaria MME nº 86/2024 não prevê a isenção; eventual alteração deverá refletir novo comando ministerial.",
+          "status": "rejected",
+          "fundamento": "O voto e o Despacho 4.740/2026 preservam as regras provisórias até a conclusão da CP MME 221/2026, sem acolhimento definitivo da isenção.",
+          "referencia": "RAC, Anexo II, p. 31; contribuição 107"
+        },
+        {
+          "item": "RAC 108 | Benefício líquido da exportação",
+          "proposta": "Uniformizar bases de receita, tributos, custos e CCENEX, aplicar piso zero e vedar compensação intermensal de resultado negativo.",
+          "resposta": "A regra já contém máximo de zero em REP_BF_EXP. Eventual aprimoramento pode ser tratado em revisão dos Procedimentos de Comercialização.",
+          "status": "rejected",
+          "fundamento": "A solução algébrica adicional não foi incorporada.",
+          "referencia": "RAC, Anexo II, p. 31; contribuição 108"
+        },
+        {
+          "item": "RAC 109 | CRCAP / compensação CONCAP",
+          "proposta": "Limitar compensação à potência contratada efetivamente exportada e à receita fixa horária, excluindo causas sistêmicas e programações canceladas.",
+          "resposta": "A CCEE informou que a regra já relaciona potência de exportação e disponibilidade comprometida com CRCAP; sem geração verificada não há compensação.",
+          "status": "rejected",
+          "fundamento": "A regra já atende, segundo a CCEE, à solicitação, embora por outra álgebra.",
+          "referencia": "RAC, Anexo II, p. 31; contribuição 109"
+        },
+        {
+          "item": "RAC 110 | CRCAP / não cumulação",
+          "proposta": "Impedir que o mesmo fato gere compensação CONCAP e penalidade por despacho, indisponibilidade ou outra sanção, salvo fato autônomo.",
+          "resposta": "O ONS exclui exportação do TOT_DESP_ONS; a ANEEL não identificou impacto em TEIF/TEIP ou penalidade CRCAP além da compensação prevista na Portaria 86.",
+          "status": "rejected",
+          "fundamento": "Não foi introduzida a regra de precedência proposta.",
+          "referencia": "RAC, Anexo II, p. 31; contribuição 110"
+        },
+        {
+          "item": "RAC 111 | Exportação / sanção de 5%",
+          "proposta": "Excluir a sanção adicional de 5% do PLD Máximo Estrutural por não entrega, ou submeter fórmula completa a nova participação social.",
+          "resposta": "O art. 2º, § 7º, da Portaria 86/2024 permite sanções; a metodologia já era utilizada sob a Portaria 418/2019.",
+          "status": "rejected",
+          "fundamento": "Mantida a possibilidade de sanção adicional.",
+          "referencia": "RAC, Anexo II, p. 31; contribuição 111"
+        },
+        {
+          "item": "RAC 112 | Operação Diferenciada / FAT_SAN_G_OD",
+          "proposta": "Manter o fator 0,15 e excluir causas sistêmicas na apuração do déficit sancionável.",
+          "resposta": "O fator 1,15 reúne a parcela não entregue (1,0) e a sanção (0,15); o motivo de não atendimento é dado já filtrado pelo ONS.",
+          "status": "rejected",
+          "fundamento": "Mantido o fator 1,15, conforme art. 7º da Portaria 88/2024.",
+          "referencia": "RAC, Anexo II, p. 32; contribuição 112"
+        },
+        {
+          "item": "RAC 113 | Operação Diferenciada / classificação",
+          "proposta": "Criar indicador exclusivo de classificação operativa e financeira por parcela, com precedência e recálculo de rubricas correlatas.",
+          "resposta": "A Agência informou que não compreendeu a contribuição e que a classificação de despacho se refere a procedimentos operativos do ONS.",
+          "status": "rejected",
+          "fundamento": "Não incorporado comando de exclusividade.",
+          "referencia": "RAC, Anexo II, p. 32; contribuição 113"
+        },
+        {
+          "item": "RAC 114 | CCENEX / quantidade contabilizada",
+          "proposta": "Renomear CEE para CCENEX, distinguir indicação declarada e quantidade contabilizada, preservar efeitos contratuais privados e excluir redução por garantia não imputável do déficit físico.",
+          "resposta": "A ANEEL informou que não foi possível compreender a contribuição.",
+          "status": "rejected",
+          "fundamento": "O despacho determina relatório mensal dos cortes de CCENEX por insuficiência de garantias, mas isso não altera a classificação do RAC.",
+          "referencia": "RAC, Anexo II, p. 32; contribuição 114"
+        },
+        {
+          "item": "RAC 115 | Lastro / garantia física na exportação",
+          "proposta": "Restringir eventual exclusão de garantia física ao montante comprometido com exportação, preservando o lastro da parcela não exportada.",
+          "resposta": "Segundo a CCEE, a regra já preserva o lastro: TGFIS_PNL_USI não deduz o montante exportado e TCV_PNL_ACL não considera contratos de exportação. Identificada necessidade de aprimorar a descrição da LC 9.1.",
+          "status": "partial",
+          "fundamento": "Acolhimento parcial de natureza textual para esclarecer a metodologia existente, sem adoção da álgebra alternativa proposta.",
+          "referencia": "RAC, Anexo II, p. 32; contribuição 115"
+        },
+        {
+          "item": "RAC 116 | CER / recurso de lastro",
+          "proposta": "Neutralizar exportação autorizada no cálculo do recurso CER quando já submetida à repartição ou compensação específica.",
+          "resposta": "A ANEEL apontou inexistência de previsão regulatória para o tratamento.",
+          "status": "rejected",
+          "fundamento": "Não adotada neutralização algébrica do RECURSO_CER.",
+          "referencia": "RAC, Anexo II, p. 33; contribuição 116"
+        },
+        {
+          "item": "RAC 117 | Recontabilização / rateio de inadimplência",
+          "proposta": "Recalcular simetricamente rubricas relacionadas a dados retificados e proteger créditos de exportação no rateio V_RAT_INAD quando previsto na regulamentação.",
+          "resposta": "A isenção de rateio de inadimplência se refere à Operação Diferenciada; exportação termelétrica não possui essa isenção.",
+          "status": "rejected",
+          "fundamento": "Não incluída a exclusão de crédito de exportação proposta.",
+          "referencia": "RAC, Anexo II, p. 33; contribuição 117"
+        },
+        {
+          "item": "RAC 118 | Reajuste / equivalência temporal IPCA",
+          "proposta": "Adotar defasagem simétrica dos índices ou ajuste posterior automático para preservar o período contratual mínimo de reajuste.",
+          "resposta": "ML é a data-base contratual; a defasagem no numerador decorre da indisponibilidade do IPCA do próprio mês de atualização.",
+          "status": "out",
+          "fundamento": "Classificação oficial: Fora do Escopo; não equivale a rejeição de mérito.",
+          "referencia": "RAC, Anexo II, p. 33; contribuição 118"
+        },
+        {
+          "item": "RAC 119 | Exportação / validação antes da liquidação",
+          "proposta": "Disponibilizar dados preliminares, memória e prazo para manifestação, correção e reprocessamento coordenado antes da liquidação.",
+          "resposta": "A contabilização é ex post, com dados dos agentes e do ONS; cabe ao gerador controlar medição e acompanhar dados divulgados na pós-operação.",
+          "status": "rejected",
+          "fundamento": "Não introduzido o procedimento preliminar solicitado.",
+          "referencia": "RAC, Anexo II, p. 33; contribuição 119"
+        },
+        {
+          "item": "RAC 120 | OCD / empilhamento de ofertas",
+          "proposta": "Disponibilizar memória da compensação estimada antes do empilhamento, permitindo correção de erro material e distinguindo estimativa de valor liquidado.",
+          "resposta": "A compensação é acionada após confirmação do ONS com dados do mês anterior; o gerador deve acompanhar dados de pós-operação e sua medição.",
+          "status": "rejected",
+          "fundamento": "Não adotado o procedimento de transparência prévia.",
+          "referencia": "RAC, Anexo II, p. 33; contribuição 120"
+        },
+        {
+          "item": "RAC 121 | Reajuste anual / Módulo 18, LC 319",
+          "proposta": "Explicitar números-índice do IPCA correspondentes a pelo menos 12 meses completos do ciclo anual contratual, sem alterar a metodologia.",
+          "resposta": "A redação do caderno nº 18 já remete à referência contratual e, segundo a ANEEL, atinge o objetivo da contribuição.",
+          "status": "rejected",
+          "fundamento": "Não incorporado o ajuste textual.",
+          "referencia": "RAC, Anexo II, p. 33; contribuição 121"
+        }
+      ]
+    }
+  ]
 }
