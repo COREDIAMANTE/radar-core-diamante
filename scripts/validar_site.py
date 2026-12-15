@@ -190,6 +190,14 @@ for data in (ROOT / "dados").glob("*.json"):
     except Exception as exc:
         ERRORS.append(f"{data.name}: JSON inválido: {exc}")
 
+# O atalho para a área diária deve permanecer ao lado do seletor de edições.
+try:
+    index_html = (ROOT / "index.html").read_text(encoding="utf-8")
+    if 'class="btn core-atos-link"' not in index_html or not re.search(r'href="[^"]*atos\.html"', index_html):
+        ERRORS.append("Atalho Atos do dia ausente do cabeçalho da edição principal")
+except OSError as exc:
+    ERRORS.append(f"Não foi possível validar Atos do dia no cabeçalho: {exc}")
+
 # Conferir manifesto contra a edição efetivamente empacotada.
 try:
     revision = re.search(r'<meta name="radar-edition-revision" content="([^"]+)"', (ROOT / "index.html").read_text(encoding="utf-8"))
