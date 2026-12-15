@@ -57,6 +57,11 @@ class IndicadoresTest(unittest.TestCase):
         self.assertIsNone(m.resumo("pld", rows + [rows[-1]], CORTE)["media_7_dias_anteriores"])
         self.assertIsNone(m.resumo("pld", rows[:-1], CORTE)["media_7_dias_anteriores"])
 
+    def test_competencias_na_virada(self):
+        self.assertEqual(m.anos_necessarios(dt.date(2027, 1, 5)), [2026, 2027])
+        self.assertEqual(m.anos_necessarios(dt.date(2027, 2, 1)), [2027])
+        self.assertEqual(m.fonte_anual("pld", 2026), m.FONTES["pld"])
+
     def test_valores_invalidos(self):
         for value in ("NaN", "inf", "-1", "101"):
             with self.subTest(value=value), self.assertRaises(ValueError):

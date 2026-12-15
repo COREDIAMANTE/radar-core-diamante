@@ -65,7 +65,7 @@ label{color:#e5a767}
    card.append(node('p','',ato.resumo||'Conferir íntegra e anexos.'));
    for(const [url,label] of [[ato.url,'Consultar fonte'],[ato.fonte_complementar,'Fonte complementar']]){
     if(typeof url!=='string')continue;
-    try {const dest=new URL(url);if(dest.protocol!=='https:')continue;const oficial=/(^|\.)(gov\.br|jus\.br|leg\.br|ccee\.org\.br|ons\.org\.br)$/i.test(dest.hostname);const a=node('a','',oficial?label:(label==='Consultar fonte'?'Consultar fonte secundária':'Fonte complementar secundária'));a.href=dest.href;a.target='_blank';a.rel='noopener noreferrer';if(label!=='Consultar fonte')a.style.marginLeft='16px';card.append(a)} catch {}
+    try {const dest=new URL(url);if(dest.protocol!=='https:'||dest.username||dest.password)continue;const oficial=/(^|\.)(gov\.br|jus\.br|leg\.br|ccee\.org\.br|ons\.org\.br)$/i.test(dest.hostname);const a=node('a','',oficial?label:(label==='Consultar fonte'?'Consultar fonte secundária':'Fonte complementar secundária'));a.href=dest.href;a.target='_blank';a.rel='noopener noreferrer';if(label!=='Consultar fonte')a.style.marginLeft='16px';card.append(a)} catch {}
    }
    area.append(card);
   }
@@ -84,7 +84,7 @@ label{color:#e5a767}
    const validDate=ultima&&!Number.isNaN(ultima.getTime());
    const quando=validDate?ultima.toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}):'não registrada';
    const st=String(data.ultimo_status||'não informado');
-   if(!['sucesso','validado','coleta_validada'].includes(st)||!validDate||Date.now()-ultima.getTime()>48*3600*1000){
+   if(!['sucesso','validado','coleta_validada'].includes(st)||!validDate||Date.now()-ultima.getTime()>48*3600*1000||ultima.getTime()>Date.now()+300000){
     cobertura.hidden=false;cobertura.textContent='Cobertura automática não confirmada · Última execução registrada: '+quando+'. Os registros editoriais podem ser mais recentes; a lista não comprova ausência de outras publicações.';
    }
    const dates=Object.keys(dias).sort().reverse();select.replaceChildren();

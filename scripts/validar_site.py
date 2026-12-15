@@ -127,6 +127,14 @@ for page in PAGES:
 for data in (ROOT / "dados").glob("*.json"):
     try:
         parsed = json.loads(data.read_text(encoding="utf-8"))
+        if data.name == "fontes-radar.json":
+            source_ids = [s["id"] for s in parsed["fontes"]]
+            evidence_ids = [e["id"] for e in parsed["historico_evidencias"]]
+            source_set = set(source_ids)
+            if len(source_ids) != len(source_set) or len(evidence_ids) != len(set(evidence_ids)):
+                raise ValueError("IDs duplicados no cadastro de fontes ou evidências")
+            if any(e["fonte_id"] not in source_set for e in parsed["historico_evidencias"]):
+                raise ValueError("Evidência aponta para fonte inexistente")
         if data.name == "horizonte-regulatorio.json":
             from datetime import date
             if parsed.get("schema_version") != 2 or date.fromisoformat(parsed["atualizado_em"]).isoformat() != parsed["atualizado_em"]:
@@ -181,6 +189,14 @@ for data in (ROOT / "dados").glob("*.json"):
                         raise ValueError(f"Data do DOU divergente: {day}")
     except Exception as exc:
         ERRORS.append(f"{data.name}: JSON inválido: {exc}")
+
+# Conferir manifesto contra a edição efetivamente empacotada.
+try:
+    revision = re.search(r'<meta name="radar-edition-revision" content="([^"]+)"', (ROOT / "index.html").read_text(encoding="utf-8"))
+    if revision and json.loads((ROOT / "assets/radar-revision.json").read_text(encoding="utf-8"))["revision"] != revision.group(1):
+        ERRORS.append("Manifesto de revisão divergente do HTML")
+except (OSError, ValueError, KeyError) as exc:
+    ERRORS.append(f"Manifesto de revisão inválido: {exc}")
 
 # Sintaxe dos scripts sem executar coletores ou acessar a rede.
 for script in (ROOT / "scripts").glob("*.py"):

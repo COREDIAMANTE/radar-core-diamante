@@ -13,13 +13,17 @@ import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
+import math
+
+ANO = str(dt.datetime.now(ZoneInfo("America/Sao_Paulo")).year)
 
 BASES = {
-    "PLD diario CCEE": ("https://dadosabertos.ccee.org.br", "pld_media_diaria", "2026"),
-    "PLD semanal oficial CCEE": ("https://dadosabertos.ccee.org.br", "pld_media_semanal", "2026"),
-    "CVU ONS": ("https://dados.ons.org.br", "cvu-usitermica", "2026"),
-    "EAR ONS": ("https://dados.ons.org.br", "ear-diario-por-subsistema", "2026"),
-    "CMO ONS": ("https://dados.ons.org.br", "cmo-semanal", "2026"),
+    "PLD diario CCEE": ("https://dadosabertos.ccee.org.br", "pld_media_diaria", ANO),
+    "PLD semanal oficial CCEE": ("https://dadosabertos.ccee.org.br", "pld_media_semanal", ANO),
+    "CVU ONS": ("https://dados.ons.org.br", "cvu-usitermica", ANO),
+    "EAR ONS": ("https://dados.ons.org.br", "ear-diario-por-subsistema", ANO),
+    "CMO ONS": ("https://dados.ons.org.br", "cmo-semanal", ANO),
 }
 HEADERS = {"User-Agent": "Radar-CORE-auditoria/1.0 (dados publicos)", "Accept": "application/json"}
 def get_json(url):
@@ -44,6 +48,7 @@ def inspect_csv(url, name):
     pld_latest = {}
     pld_week = collections.defaultdict(dict)
     pld_invalid = 0
+    pld_seen = set()
     pld_dates = set()
     today = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).date()
     last_sunday = today - dt.timedelta(days=today.weekday()+1)
@@ -59,6 +64,9 @@ def inspect_csv(url, name):
                     date = dt.datetime.strptime(date_text, "%d/%m/%Y").date()
                 sub = row["SUBMERCADO"].strip()
                 value = float(row["PLD_MEDIA_DIA"].strip().replace(",", "."))
+                if not math.isfinite(value) or value < 0 or (date, sub) in pld_seen:
+                    raise ValueError("PLD inválido ou duplicado")
+                pld_seen.add((date, sub))
                 pld_dates.add(date)
                 if date <= today and (sub not in pld_latest or date > pld_latest[sub][0]):
                     pld_latest[sub] = (date, value)
@@ -79,7 +87,7 @@ def inspect_csv(url, name):
             raise ValueError(f"PLD: {pld_invalid} linhas invalidas ou duplicadas")
         if not pld_dates:
             raise ValueError("PLD: nenhuma data valida")
-        if len(pld_latest) != 4:
+        if set(pld_latest) != {"NORDESTE", "NORTE", "SUDESTE", "SUL"} or len({d for d, _ in pld_latest.values()}) != 1:
             raise ValueError("PLD: não foram encontrados os quatro submercados")
         if len(pld_week) != 4 or not all(len(rows) == 7 for rows in pld_week.values()):
             raise ValueError("PLD: semana anterior incompleta")

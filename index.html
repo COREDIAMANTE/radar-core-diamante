@@ -6,7 +6,7 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="0">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="radar-edition-revision" content="core-20261215-edicao-35-r10">
+<meta name="radar-edition-revision" content="core-20261215-edicao-35-r11">
 <meta name="core-data-validation" content="PLD CSV CCEE 15/12 e média 08–14/12; EAR observado CSV ONS 13/12; CMO e CVU CSV ONS 12–18/12; EIA 14/12; Newcastle dez/26 histórico Investing.com 14/12; Dcide índices trimestrais via Broadcast/GESEL 09/12">
 <title>Radar Regulatório e de Mercado | Diamante Geração de Energia</title>
 <meta name="description" content="Radar Regulatório e de Mercado do CORE do Diamante Geração de Energia">
@@ -97,23 +97,6 @@ body>.layout .processes,body>.layout .monitor-grid{grid-template-columns:repeat(
 @media(max-width:360px){#mercado .ear-chart-row{grid-template-columns:60px minmax(0,1fr) 45px;gap:6px}#mercado .ear-chart-scale{margin-left:66px;margin-right:51px}}
 @media print{#mercado .ear-chart-label,#mercado .ear-chart-value,#mercado .ear-chart-scale{color:#173550!important}#mercado .ear-chart-track{background:#e3edf5!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}#mercado .ear-chart-fill{background:#409fea!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 </style>
-<style id="cover-lrcap-theme">
-/* Entrada do especial: branco e azul, restrita à capa de 08/12. */
-#capa .cover-lrcap{display:flex;align-items:center;gap:15px;width:100%;min-width:0;margin:20px 0 4px;padding:16px 19px;background:linear-gradient(140deg,rgba(255,255,255,.94),rgba(222,239,253,.80) 60%,rgba(206,229,248,.79));color:#17365f;border:1px solid rgba(255,255,255,.72);border-radius:14px;box-shadow:0 7px 22px rgba(4,18,38,.20),inset 0 1px 0 rgba(255,255,255,.90),inset 0 -1px 0 rgba(109,158,198,.16);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);text-decoration:none;transition:background .18s,border-color .18s,box-shadow .18s}
-#capa .cover-lrcap:hover{background:linear-gradient(140deg,rgba(255,255,255,.97),rgba(226,242,255,.87) 60%,rgba(214,235,252,.84));color:#17365f;border-color:rgba(255,255,255,.9);box-shadow:0 8px 24px rgba(4,18,38,.24),inset 0 1px 0 rgba(255,255,255,.95)}
-#capa .cover-lrcap:focus-visible{outline:3px solid #edaa64;outline-offset:4px}
-.cover-lrcap-icon{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center;background:rgba(255,255,255,.50);border:1px solid rgba(255,255,255,.65);box-shadow:inset 0 1px 0 rgba(255,255,255,.8);color:#205b91;border-radius:11px}
-.cover-lrcap-icon svg{width:29px;height:29px}
-.cover-lrcap-copy{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
-.cover-lrcap-kicker{color:#35658c;font-size:10px;font-weight:700;letter-spacing:.09em;line-height:1.4}
-.cover-lrcap-copy strong{color:#17365f;font-size:17px;line-height:1.3}
-.cover-lrcap-description{color:#496781;font-size:12px;line-height:1.5}
-.cover-lrcap-action{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.45);color:#194c7d;border:1px solid rgba(255,255,255,.72);box-shadow:inset 0 1px 0 rgba(255,255,255,.75);border-radius:8px;padding:10px 13px;font-size:12px;font-weight:750;white-space:nowrap}
-.cover-lrcap-action span{font-size:17px;line-height:1}
-#capa .cover-lrcap:hover .cover-lrcap-action{background:rgba(255,255,255,.72);border-color:rgba(255,255,255,.95)}
-@media(max-width:650px){#capa .cover-lrcap{flex-wrap:wrap;gap:11px;padding:14px}.cover-lrcap-icon{width:40px;height:40px;flex-basis:40px}.cover-lrcap-copy strong{font-size:15px}.cover-lrcap-action{margin-left:51px}.cover-lrcap-description{font-size:11px}}
-@media print{#capa .cover-lrcap{background:#fff;box-shadow:none;border:1px solid #bccddd;break-inside:avoid}.cover-lrcap-action{border:none;background:none;padding:0}}
-</style>
 <style id="core-monitor-strategic-pair">
 #monitor .monitor-strategic-pair{display:flex;flex-direction:column;align-items:stretch;gap:0}
 #monitor .monitor-strategic-part{min-width:0;position:relative}
@@ -140,6 +123,7 @@ body>.layout main #mercado .market-grid{grid-template-columns:repeat(2,minmax(0,
 <script>
 (function(){function route(){var q=new URLSearchParams(location.search);var archive=/\/edicoes\//.test(location.pathname);document.documentElement.classList.toggle("core-portal-mode",!archive&&!location.hash&&!q.has("edicoes")&&!q.has("radar_refresh")&&q.get("view")!=="radar");}route();window.addEventListener("hashchange",route);window.addEventListener("popstate",route);})();
 </script>
+<style>a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--orange2);outline-offset:3px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}#mercado .cvu-table td:first-child{overflow-wrap:anywhere}</style>
 </head>
 <body>
 <!-- CORE PORTAL: entrada independente da edição semanal -->
@@ -237,33 +221,20 @@ body>.layout main #mercado .market-grid{grid-template-columns:repeat(2,minmax(0,
 </div>
 
 <script>
-/* Verifica uma vez por abertura se o HTML servido está na revisão vigente.
-   O parâmetro único evita reutilizar uma resposta HTML em cache. */
+/* Consulta a revisão publicada sem baixar novamente a página inteira. */
 (function(){
-  const current=document.querySelector('meta[name="radar-edition-revision"]')?.content;
-  if(!current || !window.fetch || !window.DOMParser || !window.AbortController || !/^https?:$/.test(location.protocol))return;
-  const url=new URL(window.location.href);
-  const fresh=Number(url.searchParams.get('radar_fresh'));
-  if(fresh>0 && Math.abs(Date.now()-fresh)<30000)return;
-  const controller=new AbortController();
-  const timeout=setTimeout(()=>controller.abort(),5000);
-  fetch(window.location.pathname+'?radar_probe='+Date.now(),{cache:'no-store',signal:controller.signal})
-    .then(r=>r.ok?r.text():null)
-    .then(html=>{
-      if(!html)return;
-      const doc=new DOMParser().parseFromString(html,'text/html');
-      const latest=doc.querySelector('meta[name="radar-edition-revision"]')?.content;
-      if(latest && latest!==current){
-        const next=new URL(window.location.href);
-        next.searchParams.delete('v');
-        next.searchParams.delete('radar_probe');
-        next.searchParams.set('radar_fresh',Date.now());
-        window.location.replace(next.href);
-      }
-    })
-    .catch(()=>{})
-    .finally(()=>clearTimeout(timeout));
-
+ const current=document.querySelector('meta[name="radar-edition-revision"]')?.content;
+ if(!current||!window.fetch||!window.AbortController||!/^https?:$/.test(location.protocol))return;
+ const url=new URL(location.href),fresh=Number(url.searchParams.get('radar_fresh'));
+ if(fresh>0&&Math.abs(Date.now()-fresh)<30000)return;
+ const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),5000);
+ const manifest=new URL('assets/radar-revision.json',document.baseURI);
+ manifest.searchParams.set('probe',String(Date.now()));
+ fetch(manifest,{cache:'no-store',signal:controller.signal}).then(r=>r.ok?r.json():null).then(data=>{
+  const latest=data?.revision;
+  if(typeof latest!=='string'||!/^core-\d{8}-edicao-\d+(?:-r\d+)?$/.test(latest)||latest===current)return;
+  url.searchParams.delete('radar_probe');url.searchParams.set('v',latest);url.searchParams.set('radar_fresh',String(Date.now()));location.replace(url.href);
+ }).catch(()=>{}).finally(()=>clearTimeout(timeout));
 })();
 </script>
 <script>
@@ -273,7 +244,7 @@ if('IntersectionObserver' in window){
 const obs=new IntersectionObserver(entries=>{
   entries.forEach(e=>{
     if(e.isIntersecting){
-      links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));
+      links.forEach(a=>{const active=a.getAttribute('href')==='#'+e.target.id;a.classList.toggle('active',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});
     }
   })
 },{rootMargin:'-20% 0px -65% 0px',threshold:0});

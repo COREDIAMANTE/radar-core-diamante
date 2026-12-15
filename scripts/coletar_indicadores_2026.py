@@ -8,6 +8,7 @@ import math
 import unicodedata
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.parse import urlencode, urlsplit
 from zoneinfo import ZoneInfo
 
 FONTES = {
@@ -16,6 +17,26 @@ FONTES = {
  "ear":"https://ons-aws-prod-opendata.s3.amazonaws.com/dataset/ear_subsistema_di/EAR_DIARIO_SUBSISTEMA_2026.csv",
  "pld":"https://pda-download.ccee.org.br/T09SGpnfRN-2ZaeWfHgrMw/content",
 }
+# Descoberta oficial dos recursos posteriores a 2026; sem inventar URLs.
+DATASETS = {"cvu": ("https://dados.ons.org.br", "cvu-usitermica"), "cmo": ("https://dados.ons.org.br", "cmo-semanal"), "ear": ("https://dados.ons.org.br", "ear-diario-por-subsistema"), "pld": ("https://dadosabertos.ccee.org.br", "pld_media_diaria")}
+
+def anos_necessarios(corte):
+    return sorted({corte.year, (corte - dt.timedelta(days=8)).year})
+
+def fonte_anual(nome, ano):
+    if ano == 2026:
+        return FONTES[nome]
+    host, dataset = DATASETS[nome]
+    req = Request(host + "/api/3/action/package_show?" + urlencode({"id": dataset}), headers={"User-Agent": "RadarCORE/2.0", "Accept": "application/json"})
+    with urlopen(req, timeout=32) as response:
+        meta = json.load(response)
+    if not meta.get("success"):
+        raise ValueError("Consulta CKAN sem sucesso")
+    resources = [r for r in meta["result"]["resources"] if str(ano) in ((r.get("name") or "") + " " + (r.get("url") or "")) and (r.get("format") or "").upper() == "CSV" and urlsplit(r.get("url") or "").scheme == "https"]
+    if not resources:
+        raise ValueError(f"Recurso oficial {nome}/{ano} ainda não localizado")
+    return max(resources, key=lambda r: (r.get("last_modified") or r.get("created") or "", r["url"]))["url"]
+
 CODIGOS={"Jorge Lacerda A1":26,"Jorge Lacerda A2":27,"Jorge Lacerda B":25,"Jorge Lacerda C":24,"Pecém I":167,"Pecém II":163,"Itaqui":176}
 
 NOMES = {26: "J.LAC. A1", 27: "J.LAC. A2", 25: "J.LACER. B",
@@ -136,16 +157,23 @@ def main():
     out = {"coleta": "GitHub Actions; CSV oficiais; conferência editorial obrigatória",
            "executado_em": dt.datetime.now(ZoneInfo("America/Sao_Paulo")).isoformat()}
     failed = False
-    for name, url in FONTES.items():
+    corte = dt.datetime.now(ZoneInfo("America/Sao_Paulo")).date()
+    for name in FONTES:
+        urls = []
         try:
-            rows = ler(name, url)
-            result = resumo(name, rows)
-            out[name] = {"fonte": url, "linhas": len(rows), **result}
+            rows = []
+            for ano in anos_necessarios(corte):
+                url = fonte_anual(name, ano)
+                if url not in urls:
+                    urls.append(url)
+                    rows.extend(ler(name, url))
+            result = resumo(name, rows, corte)
+            out[name] = {"fonte": urls[-1], "fontes": urls, "linhas": len(rows), **result}
             if result.get("media_7_dias_status") == "incompleta_ou_duplicada" or result.get("semana_vigente_no_corte") is False:
                 out[name]["alerta"] = "Cobertura insuficiente para atualização; preservar referência anterior"
                 failed = True
         except Exception as exc:
-            out[name] = {"fonte": url, "erro": str(exc)[:250]}
+            out[name] = {"fontes": urls, "erro": str(exc)[:250]}
             failed = True
     out["status"] = "parcial" if failed else "coleta_conferida_estruturalmente"
     print(json.dumps(out, ensure_ascii=False))

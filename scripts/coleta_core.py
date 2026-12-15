@@ -4,12 +4,13 @@ import csv, io, json, os, re, urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+ANO = str(datetime.now(ZoneInfo("America/Sao_Paulo")).year)
 BASES = [
- ("CCEE", "pld_media_diaria", "2026"),
- ("CCEE", "pld_media_semanal", "2026"),
- ("ONS", "cvu-usitermica", "2026"),
- ("ONS", "ear-diario-por-subsistema", "2026"),
- ("ONS", "cmo-semanal", "2026"),
+ ("CCEE", "pld_media_diaria", ANO),
+ ("CCEE", "pld_media_semanal", ANO),
+ ("ONS", "cvu-usitermica", ANO),
+ ("ONS", "ear-diario-por-subsistema", ANO),
+ ("ONS", "cmo-semanal", ANO),
 ]
 HOSTS = {"CCEE":"https://dadosabertos.ccee.org.br", "ONS":"https://dados.ons.org.br"}
 CODES = {"Jorge Lacerda A1":"26","Jorge Lacerda A2":"27","Jorge Lacerda B":"25","Jorge Lacerda C":"24","Pecem I":"167","Pecem II":"163","Porto do Itaqui":"176"}
@@ -33,7 +34,7 @@ def main():
             meta=json.loads(raw)
             if not meta.get("success"): raise ValueError("API CKAN sem sucesso")
             resources=[x for x in meta["result"]["resources"] if year in (x.get("name","")+" "+x.get("url","")) and x.get("format","").upper()=="CSV"]
-            if not resources: raise ValueError("Recurso CSV 2026 nao encontrado")
+            if not resources: raise ValueError("Recurso CSV anual não encontrado")
             resource=max(resources, key=lambda r: (r.get("last_modified") or r.get("created") or "", r.get("url") or ""))
             content,_=request(resource["url"])
             if len(content)<20: raise ValueError("Arquivo vazio")
@@ -41,14 +42,24 @@ def main():
             dialect=csv.Sniffer().sniff(sample,delimiters=";,\t|")
             reader=csv.DictReader(io.StringIO(content.decode("utf-8-sig",errors="replace")),dialect=dialect)
             headers=reader.fieldnames or []
-            rows=list(reader)
-            if not rows: raise ValueError("CSV sem registros")
-            record.update(status="baixado_nao_validado",url=resource["url"],ultima_modificacao=resource.get("last_modified"),colunas=headers,total_linhas=len(rows))
+            from collections import deque
+            tail = deque(maxlen=30)
+            matches = deque(maxlen=250)
+            total = 0
+            for row in reader:
+                if None in row or any(v is None for v in row.values()):
+                    raise ValueError("CSV com linha truncada")
+                total += 1
+                tail.append(row)
+                if slug == "cvu-usitermica" and str(row.get("cod_usinaplanejamento", "")).strip() in CODES.values():
+                    matches.append(row)
+            if not total: raise ValueError("CSV sem registros")
+            rows = list(tail)
+            record.update(status="baixado_nao_validado",url=resource["url"],ultima_modificacao=resource.get("last_modified"),colunas=headers,total_linhas=total)
             if slug=="cvu-usitermica":
                 if "cod_usinaplanejamento" not in headers:
                     raise ValueError("Coluna de código ONS ausente")
-                matches=[row for row in rows if str(row.get("cod_usinaplanejamento","")).strip() in CODES.values()]
-                record["linhas_candidatas_cvu"]=matches[-250:]
+                record["linhas_candidatas_cvu"]=list(matches)
                 record["alerta"]="Linhas candidatas; confirmar coluna de codigo ONS, vigencia e revisao antes de publicar"
             elif slug=="pld_media_diaria":
                 dates=rows[-30:]

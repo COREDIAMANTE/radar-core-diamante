@@ -44,6 +44,7 @@ def normalize_shell(html, current, shell):
             raise ValueError("Identidade visual do cabeçalho ausente")
     if current:
         html = ATOS_HEADER.sub("", html)
+        html = re.sub(r'<span class="use">\s*Uso interno\s*</span>', "", html, flags=re.I)
     return html
 
 def sync(root=ROOT):
@@ -57,10 +58,10 @@ def sync(root=ROOT):
     )
     pages = [main, *archives]
     dates = {p: date.fromisoformat(p.stem) for p in archives}
-    revision = re.search(r'core-(\d{4})(\d{2})(\d{2})-edicao-(\d+)', main_html)
+    revision = re.search(r'core-(\d{4})(\d{2})(\d{2})-edicao-(\d+)(-r\d+)?', main_html)
     if revision:
         current_date = date(*map(int, revision.groups()[:3]))
-        version = "".join(revision.groups()[:3]) + "-nav" + revision[4]
+        version = "".join(revision.groups()[:3]) + "-nav" + revision[4] + (revision[5] or "")
     else:
         issue = re.search(r'<div class="issue-row"[^>]*>.*?(\d{2})/(\d{2})/(\d{4})', main_html, re.S)
         if not issue:
@@ -90,6 +91,9 @@ def sync(root=ROOT):
     for page, old, updated in prepared:
         if updated != old:
             page.write_text(updated, encoding="utf-8")
+    if revision:
+        manifest = root / "assets" / "radar-revision.json"
+        manifest.write_text(json.dumps({"revision": revision.group(0)}) + "\n", encoding="utf-8")
     print(f"Seletor sincronizado: {len(pages)} edições em cada página regular.")
 
 
