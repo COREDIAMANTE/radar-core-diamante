@@ -20,6 +20,7 @@ PORTAL_BODY = re.compile(r'<!-- CORE PORTAL:[\s\S]*?</nav></div>\s*')
 PORTAL_HEAD = re.compile(r'<link rel="stylesheet" href="[^"]*core-portal\.css(?:\?[^"]*)?">\s*<script>[\s\S]*?</script>\s*')
 HOME = '<a class="btn core-home-link" href="' + BASE + '" style="text-decoration:none;white-space:nowrap;display:inline-flex">← Início</a>'
 ATOS_HEADER = re.compile(r'<a\b[^>]*href="[^"]*atos\.html"[^>]*>\s*Atos do dia\s*</a>', re.I)
+ATOS_HTML = '<a class="btn core-atos-link" href="' + BASE + 'atos.html" style="text-decoration:none;white-space:nowrap">Atos do dia</a>'
 
 BRAND = re.compile(r'<div>\s*<div class="brand-name">[^<]*</div>\s*<div class="brand-sub">[^<]*</div>\s*</div>')
 BRAND_HTML = "<div class=\"core-header-brand\"><img class=\"core-header-logo\" src=\"https://corediamante.github.io/radar-core-diamante/assets/core-white.png\" alt=\"CORE - Comercialização e Regulação\" width=\"220\" height=\"145\" decoding=\"async\"></div>"
@@ -44,6 +45,9 @@ def normalize_shell(html, current, shell):
             raise ValueError("Identidade visual do cabeçalho ausente")
     if current:
         html = ATOS_HEADER.sub("", html)
+        html, count = re.subn(r"(</nav></details>)", lambda m: m[0] + ATOS_HTML, html, count=1)
+        if count != 1:
+            raise ValueError("Seletor de edições ausente para inserir Atos do dia")
         html = re.sub(r'<span class="use">\s*Uso interno\s*</span>', "", html, flags=re.I)
     return html
 
