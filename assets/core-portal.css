@@ -57,3 +57,13 @@ html.core-portal-mode #core-portal{padding-top:clamp(65px,9vh,100px)}
 #core-portal .cp-logo{display:block;width:98px;height:auto;max-width:30vw;background:transparent;padding:0;border-radius:0;margin:0 0 16px;box-shadow:none}
 @media(max-width:560px){#core-portal .cp-logo{width:83px;margin-bottom:11px}}
 .hz header .core-header-logo{height:54px}
+
+/* Cinco módulos: layout compacto e responsivo. */
+#core-portal .cp-grid{width:min(1000px,100%);grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+#core-portal .cp-card{grid-column:span 2;min-height:150px;padding:19px 22px}
+#core-portal .cp-card:nth-child(4),#core-portal .cp-card:nth-child(5){grid-column:span 3}
+#core-portal .cp-card svg{margin-bottom:10px}
+#core-portal .cp-card.cp-contributions{border-color:rgba(215,139,67,.55)}
+#core-portal .cp-subtitle{margin-bottom:24px}
+@media(max-width:820px){#core-portal .cp-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#core-portal .cp-card,#core-portal .cp-card:nth-child(4){grid-column:span 1}#core-portal .cp-card:nth-child(5){grid-column:1/-1}}
+@media(max-width:560px){#core-portal .cp-grid{grid-template-columns:1fr;gap:10px}#core-portal .cp-card,#core-portal .cp-card:nth-child(4),#core-portal .cp-card:nth-child(5){grid-column:1;min-height:0;padding:16px 20px 16px 65px}#core-portal .cp-card svg{margin:0}}

@@ -34,7 +34,7 @@ jobs:
       - name: Preparar somente arquivos publicados
         run: |
           mkdir -p _site
-          cp index.html atos.html _site/
+          cp index.html atos.html contribuicoes.html _site/
           cp -R assets edicoes dados _site/
       - name: Preparar artefato
         uses: actions/upload-pages-artifact@v3

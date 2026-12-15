@@ -11,7 +11,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = [ROOT / "index.html", ROOT / "atos.html", ROOT / "assets/horizonte.html", *sorted((ROOT / "edicoes").glob("*.html"))]
+PAGES = [ROOT / "index.html", ROOT / "atos.html", ROOT / "contribuicoes.html", ROOT / "assets/horizonte.html", *sorted((ROOT / "edicoes").glob("*.html"))]
 ERRORS = []
 WARNINGS = []
 REGULAR_EDITIONS = sorted((p for p in (ROOT / "edicoes").glob("*.html") if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.html", p.name)), reverse=True)
@@ -101,11 +101,13 @@ for page in PAGES:
             if section not in {"capa", "atos"} and re.search(r'class="[^"]*core-(?:critical|relevant)(?:-icon)?\b', body):
                 ERRORS.append(f"index.html: ícone de prioridade fora da capa e dos atos ({section})")
         portal = re.search(r'<div id="core-portal">.*?</nav></div>', html, re.S)
-        if not portal or len(re.findall(r'class="cp-card(?: cp-auction)?"', portal.group(0))) != 4:
-            ERRORS.append("index.html: capa deve conter quatro módulos")
+        if not portal or len(re.findall(r'class="cp-card(?: cp-auction| cp-contributions)?"', portal.group(0))) != 5:
+            ERRORS.append("index.html: capa deve conter cinco módulos")
+        if portal and portal.group(0).count('contribuicoes.html') != 1:
+            ERRORS.append("index.html: atalho Contribuições ausente ou duplicado")
         if html.count('id="core-portal"') != 1 or 'core-portal-mode' not in html:
             ERRORS.append("index.html: rota da capa ausente ou duplicada")
-        if not all(x in html for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "especial-leiloes.html")):
+        if not all(x in html for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "especial-leiloes.html", "contribuicoes.html")):
             ERRORS.append("index.html: destino de módulo ausente")
         if 'core-home-link' not in html:
             ERRORS.append("index.html: retorno ao portal ausente")
@@ -166,6 +168,21 @@ for data in (ROOT / "dados").glob("*.json"):
                         url = urlsplit(event[field])
                         if url.scheme != "https" or not url.netloc or url.username or url.password:
                             raise ValueError("Link de referência inválido")
+        if data.name == "contribuicoes.json":
+            if parsed.get("versao") != 1 or not isinstance(parsed.get("consultas"), list):
+                raise ValueError("Base de contribuições inválida")
+            ids = set()
+            for consulta in parsed["consultas"]:
+                if not consulta.get("id") or consulta["id"] in ids or not consulta.get("consulta") or not consulta.get("titulo"):
+                    raise ValueError("Consulta inválida ou duplicada")
+                ids.add(consulta["id"])
+                itens = set()
+                for proposta in consulta["propostas"]:
+                    if proposta.get("status") not in {"accepted", "partial", "rejected", "out", "pending"}:
+                        raise ValueError("Classificação de contribuição inválida")
+                    if not all(proposta.get(k) for k in ("item", "proposta", "resposta", "fundamento", "referencia")) or proposta["item"] in itens:
+                        raise ValueError("Contribuição incompleta ou duplicada")
+                    itens.add(proposta["item"])
         if data.name == "atos-aneel.json":
             if not isinstance(parsed.get("dias"), dict):
                 raise ValueError("Histórico sem mapa de datas")
