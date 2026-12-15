@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="radar-edition-revision" content="core-20261208-edicao-34">
+<meta name="core-data-validation" content="PLD CSV CCEE 08/12; média 01–07/12; EAR CSV ONS 06/12; CMO e CVU CSV ONS 05–11/12; Dcide semana 49 boletim 02/12; Newcastle dez/26 ICE 07/12; EIA Henry Hub entrega 08/12 e Brent fechamento 07/12">
+<title>Radar Regulatório e de Mercado | Diamante Geração de Energia</title>
+<meta name="description" content="Radar Regulatório e de Mercado do CORE do Diamante Geração de Energia">
+<style>
+:root{
+ --bg:#f5f7fb;--paper:#ffffff;--blue:#17365f;--blue2:#1f6fb2;--orange:#ed8a24;
+ --orange2:#f7a947;--ink:#182230;--muted:#637083;--line:#dbe3ec;--line2:#edf1f5;
+ --soft:#f7f9fc;--softblue:#eef5fb;--softorange:#fff6eb;--red:#b5473c;--green:#287d53;
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Segoe UI,Arial,sans-serif}
+button,a{font:inherit}.topbar{height:82px;background:#fff;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 38px;position:sticky;top:0;z-index:20}
+.brand-name{font-weight:850;letter-spacing:.13em;font-size:17px;color:var(--blue)}.brand-sub{font-size:10px;letter-spacing:.15em;color:#8291a2;margin-top:3px}
+.actions{display:flex;align-items:center;gap:9px}.use{font-size:11px;color:#6e7c8c;margin-right:5px}.btn{border:1px solid #c9d4df;background:#fff;color:var(--blue);padding:9px 12px;border-radius:7px;text-decoration:none;cursor:pointer}.btn:hover{border-color:#9db2c7;background:#f8fafc}
+.layout{max-width:1180px;margin:0 auto;padding:28px 26px 62px;display:grid;grid-template-columns:165px minmax(0,1fr);gap:28px}
+.sidebar{padding-top:52px;position:sticky;top:82px;height:calc(100vh - 108px)}.side-item{display:flex;gap:10px;align-items:center;text-decoration:none;color:#8493a3;border-left:2px solid #dbe4ec;padding:12px 0 12px 13px;margin:7px 0;font-size:12px;transition:.2s}.side-item.active{color:var(--orange);border-left-color:var(--orange)}.side-num{font-family:Georgia,serif}
+.issue-row{display:flex;justify-content:space-between;gap:18px;color:#64778b;font:11px "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;padding-bottom:38px}
+.eyebrow{color:var(--orange);font:12px "Courier New",monospace;letter-spacing:.13em;text-transform:uppercase}.hero-title{font-family:Georgia,"Times New Roman",serif;color:var(--blue);font-size:58px;line-height:.98;margin:18px 0 8px;font-weight:600}.hero-title em{display:block;color:var(--orange);font-weight:500}.hero-copy{max-width:780px;color:#526174;font-size:14px;line-height:1.65;margin-top:18px}
+.rule{border-top:1px solid var(--line);margin:34px 0 18px}.edition-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.edition-row .left{font-size:15px;color:var(--blue2)}.cut{font:10px "Courier New",monospace;letter-spacing:.1em;color:#677b90;text-transform:uppercase}
+.highlights{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#fff;margin-top:22px}.highlight{padding:31px;min-height:310px}.highlight+.highlight{border-left:1px solid var(--line)}.badge{display:inline-flex;align-items:center;gap:7px;padding:6px 9px;border-radius:999px;font:10px "Courier New",monospace;letter-spacing:.04em;text-transform:uppercase}.badge.orange{background:var(--softorange);color:#9a5514;border:1px solid #f2c891}.badge.blue{background:var(--softblue);color:#245f94;border:1px solid #bfd6ea}.badge.green{background:#eef8f2;color:#2f7250;border:1px solid #c7e6d3}.mini{float:right;color:#708ba1;font:10px "Courier New",monospace;letter-spacing:.1em;text-transform:uppercase}.highlight h2{font-family:Georgia,serif;color:var(--blue);font-size:30px;line-height:1.12;font-weight:500;margin:28px 0 15px}.highlight p{color:#4e5e6f;font-size:13px;line-height:1.65}.read{color:var(--orange);font-weight:750;font-size:12px;margin-top:16px;display:inline-block}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);margin:26px 0 68px}.metric{padding:0 21px;border-right:1px solid var(--line)}.metric:first-child{padding-left:0}.metric:last-child{border-right:0}.metric .num{font-family:Georgia,serif;color:var(--orange);font-size:31px}.metric .label{font-size:11px;color:#526174;line-height:1.4;margin-top:7px}
+.section{scroll-margin-top:105px;margin-top:68px}.section-kicker{font:11px "Courier New",monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--blue2)}.section-title{font-family:Georgia,serif;color:var(--blue);font-size:34px;font-weight:500;margin:8px 0 25px}
+.panel{background:#fff;border:1px solid var(--line)}.decision{display:grid;grid-template-columns:150px 1fr 205px;gap:18px;padding:21px 23px;border-bottom:1px solid var(--line2)}.decision:last-child{border-bottom:0}.type{font:10px "Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--orange)}.decision h3{font-family:Georgia,serif;color:var(--blue);font-size:21px;font-weight:500;margin:0 0 7px}.decision p,.next{font-size:12px;line-height:1.55;color:#59697a;margin:0}.next strong{display:block;color:var(--blue);margin-bottom:4px}.source{display:inline-block;color:var(--blue2);font-size:11px;margin-top:7px;text-decoration:underline}
+.insight{display:grid;grid-template-columns:1.35fr .65fr;background:#fff;border:1px solid var(--line)}.insight-main{padding:32px;border-right:1px solid var(--line)}.insight-main h3{font-family:Georgia,serif;color:var(--blue);font-size:32px;line-height:1.15;font-weight:500;margin:17px 0}.insight-main p{font-size:13px;line-height:1.72;color:#4d5d6e}.impact{background:var(--softblue);border-left:4px solid var(--blue2);padding:14px;margin-top:18px;font-size:12px;line-height:1.6}.action{background:var(--softorange);border-left:4px solid var(--orange);padding:14px;margin-top:10px;font-size:12px;line-height:1.6}.asset-list{padding:24px}.asset{padding:13px 0;border-bottom:1px solid var(--line2)}.asset:last-child{border-bottom:0}.asset strong{display:block;color:var(--blue);font-size:13px;margin-bottom:4px}.asset span{font-size:11px;line-height:1.5;color:#617184}
+.market-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;background:transparent;border:0}.market{background:#fff;border:1px solid var(--line)!important;border-radius:8px;padding:20px;min-height:180px;display:flex;flex-direction:column}.market .note{margin-top:auto;padding-top:14px;border-top:1px solid var(--line2)}.market-source{float:right;font:9px "Courier New",monospace;color:#93a0ad}.reservoir-row{margin:8px 0}.reservoir-head{display:flex;justify-content:space-between;font:9px "Courier New",monospace;color:#64778b}.reservoir-track{height:7px;background:#e8edf2;border-radius:4px;overflow:hidden;margin-top:4px}.reservoir-fill{height:100%;background:var(--blue2)}.market-bottom{display:grid;grid-template-columns:1fr;gap:14px;margin-top:14px}.energy-card,.cvu-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px}.energy-card{display:flex;flex-direction:column;min-height:280px}.energy-card .value{font-family:Georgia,serif;font-size:31px;color:var(--orange);margin:12px 0}.market-reading{font-size:11px;line-height:1.55;color:#526174;margin-top:auto;padding-top:14px;border-top:1px solid var(--line2)}.cvu-table{width:100%;border-collapse:collapse;margin-top:12px;font-size:11px}.cvu-table th{text-align:left;font:9px "Courier New",monospace;color:var(--blue2);text-transform:uppercase;padding:7px 8px;border-bottom:1px solid var(--line)}.cvu-table td{padding:8px;border-bottom:1px solid var(--line2)}.cvu-table td:last-child,.cvu-table th:last-child{text-align:right}.cvu-table td:last-child{font-weight:800;color:var(--orange)}.cvu-table tr:last-child td{border-bottom:0}.market{padding:18px;border-right:1px solid var(--line2);border-bottom:1px solid var(--line2);min-height:126px}.market:nth-child(4n){border-right:0}.market .name{font:10px "Courier New",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--blue2)}.market .value{font-family:Georgia,serif;font-size:23px;color:var(--orange);margin:10px 0 7px}.market .note{font-size:10.5px;line-height:1.45;color:#637486}
+details.tech{margin-top:13px;background:#fff;border:1px solid var(--line)}details.tech summary{cursor:pointer;padding:15px 18px;color:var(--blue);font-weight:750;font-size:12px}.tech-inner{padding:0 18px 18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.tech-item{border-top:1px solid var(--line2);padding:11px 0;font-size:11px;line-height:1.5;color:#5b6c7d}.tech-item strong{color:var(--blue);display:block;margin-bottom:3px}.pending{color:#9a5a1e;font-weight:700}
+.monitor-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.monitor,.agenda{background:#fff;border:1px solid var(--line);padding:22px}.monitor-item{padding:13px 0;border-bottom:1px solid var(--line2)}.monitor-item:last-child{border-bottom:0}.level{font:10px "Courier New",monospace;letter-spacing:.08em;text-transform:uppercase}.level.high{color:#b5473c}.level.med{color:#a5671e}.level.low{color:#2f6fa5}.monitor-item h3{font-family:Georgia,serif;color:var(--blue);font-size:19px;font-weight:500;margin:4px 0}.monitor-item p{font-size:11px;line-height:1.5;color:#617184;margin:0}.agenda-row{display:grid;grid-template-columns:84px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--line2)}.agenda-row:last-child{border-bottom:0}.agenda-row time{font:10px "Courier New",monospace;color:var(--orange)}.agenda-row div{font-size:11px;line-height:1.45;color:#546476}
+.actions-list{margin-top:14px;background:#fff;border:1px solid var(--line);padding:20px}.action-row{display:grid;grid-template-columns:34px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid var(--line2);font-size:11px;line-height:1.5;color:#566779}.action-row:last-child{border-bottom:0}.action-row b{color:var(--orange);font-family:Georgia,serif;font-size:17px}
+.processes{display:grid;grid-template-columns:1fr 1fr;gap:11px}.process{background:#fff;border:1px solid var(--line);padding:15px}.process code{font-size:10px;color:var(--blue2)}.process h3{font-family:Georgia,serif;color:var(--blue);font-size:17px;font-weight:500;margin:7px 0}.process p{font-size:10.5px;line-height:1.45;color:#687789;margin:0}.process .state{margin-top:8px;color:#8c5a26;font-weight:700}
+.footer{margin-top:66px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:18px;color:#7a8999;font-size:10px;line-height:1.5}
+@media print{.topbar,.sidebar{display:none}.layout{display:block;max-width:none;padding:0}.section{break-inside:avoid}.btn{display:none}}
+@media(max-width:940px){.market-grid{grid-template-columns:1fr 1fr}.market-bottom{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.sidebar{display:none}.highlights,.insight,.monitor-grid{grid-template-columns:1fr}.highlight+.highlight{border-left:0;border-top:1px solid var(--line)}.insight-main{border-right:0;border-bottom:1px solid var(--line)}.metrics,.market-grid,.tech-inner,.processes{grid-template-columns:1fr 1fr}.decision{grid-template-columns:1fr}.hero-title{font-size:45px}.topbar{padding:0 18px}.use{display:none}}
+@media(max-width:620px){.metrics,.market-grid,.tech-inner,.processes{grid-template-columns:1fr}.issue-row,.edition-row{align-items:flex-start;flex-direction:column}.highlight{padding:23px}.hero-title{font-size:39px}.actions .btn:first-of-type{display:none}}
+
+/* Seletor de edições CORE */
+.edition-picker{position:relative;flex-shrink:0;font-size:12px;color:var(--blue)}.edition-picker>summary{list-style:none;display:flex;align-items:center;gap:9px;border:1px solid #c9d4df;background:#fff;padding:9px 13px;border-radius:8px;cursor:pointer;font-weight:700;user-select:none;transition:background .15s,border-color .15s}.edition-picker>summary::-webkit-details-marker{display:none}.edition-picker>summary:hover,.edition-picker[open]>summary{background:var(--softblue);border-color:#9db2c7}.edition-picker-icon{color:var(--orange);font-size:15px}.edition-chevron{color:#8192a3;font-size:16px;margin-left:7px}.edition-picker[open] .edition-chevron{transform:rotate(180deg)}.edition-menu{position:absolute;right:0;top:calc(100% + 8px);width:225px;background:#fff;border:1px solid var(--line);border-radius:11px;box-shadow:0 12px 35px rgba(18,44,75,.15);padding:8px;z-index:40}.edition-menu-title{display:block;padding:9px 10px 7px;font-size:9px;letter-spacing:.13em;color:#8393a4;font-weight:800}.edition-menu a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:11px 10px;border-radius:7px;text-decoration:none;color:var(--blue);font-weight:700}.edition-menu a small{font-size:10px;color:#8796a6;font-weight:500}.edition-menu a[aria-current="page"]{background:var(--softblue)}.edition-menu a:hover{background:#f4f7fa}
+.data-pending{font-size:14px!important;line-height:1.4!important;color:#a5671e!important;font-weight:750!important;white-space:normal!important}.edition-menu .edition-test{color:#c62828;font-weight:800;font-size:10px;letter-spacing:.04em;margin-left:5px}/* Ajustes pontuais de legibilidade e acessibilidade */
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.market-source{float:none;display:block;margin-top:6px;font-size:10px;line-height:1.5;letter-spacing:0;overflow-wrap:anywhere}
+.market .name{line-height:1.5}.market .note,.monitor-item p,.agenda-row div{overflow-wrap:anywhere}
+.cvu-card{overflow-x:auto}.cvu-table{min-width:430px}.cvu-table th,.cvu-table td{line-height:1.5}
+@media(max-width:620px){.topbar{height:auto;min-height:82px;padding:12px 16px;gap:12px;flex-wrap:wrap}.actions{flex-wrap:wrap;gap:6px}.actions .btn{font-size:11px;padding:8px 9px}.layout{padding:20px 15px 48px}.highlight h2{font-size:25px}.section-title{font-size:29px}.market{min-height:0}.edition-menu{max-width:calc(100vw - 32px)}.section{scroll-margin-top:155px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.side-item,.edition-picker>summary{transition:none}}
+
+/* Mercado CORE: cartões de mesma altura, leitura hierárquica e CVU em largura total */
+#mercado .market-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:14px!important;align-items:stretch!important}
+#mercado .market{display:flex!important;flex-direction:column!important;min-width:0!important;min-height:190px!important;padding:20px 22px!important}
+#mercado .market .name{font-size:12px!important;line-height:1.5!important;letter-spacing:.06em!important}
+#mercado .market-source{display:block!important;font-size:10px!important;margin-top:4px!important;letter-spacing:.02em!important}
+#mercado .market .value{font-size:25px!important;line-height:1.25!important;overflow-wrap:anywhere!important;margin:15px 0 10px!important}
+#mercado .market .note{margin-top:auto!important;font-size:12px!important;line-height:1.55!important;min-height:0!important;padding-top:10px!important}
+#mercado .market .source{display:block!important;width:max-content!important;max-width:100%!important;font-size:11px!important;margin-top:10px!important}
+#mercado .market .ear-values{font-size:18px!important;line-height:1.65!important;color:#eaf5ff!important;margin:14px 0 10px!important;font-weight:650!important}
+#mercado .market-bottom{display:block!important;width:100%!important;margin-top:14px!important}
+#mercado .cvu-card{width:100%!important;max-width:none!important;padding:22px!important;overflow-x:auto!important}
+#mercado .cvu-table{width:100%!important;table-layout:auto!important}
+#mercado .cvu-table th,#mercado .cvu-table td{padding:10px 12px!important;font-size:12px!important}
+#mercado .cvu-table td:last-child,#mercado .cvu-table th:last-child{text-align:right!important;font-variant-numeric:tabular-nums!important}
+@media(max-width:700px){#mercado .market-grid{grid-template-columns:minmax(0,1fr)!important}#mercado .market{min-height:0!important}#mercado .cvu-card{padding:14px!important}}
+
+/* Ajustes de alinhamento e legibilidade da edição 17/11 */
+.monitor-grid{align-items:stretch}.monitor-grid>.monitor{min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}.monitor-item{min-width:0;margin:0!important;display:flex;flex-direction:column;align-items:flex-start;overflow-wrap:anywhere}.monitor-item h3{line-height:1.3}.monitor-item p{line-height:1.65;flex:1}.monitor-item .source{margin-top:8px}.decision{min-width:0}.decision>div{min-width:0}.decision p,.process p{overflow-wrap:anywhere}.market-grid>*{min-width:0}@media(max-width:780px){.monitor-grid>.monitor{grid-template-columns:1fr}}@media(max-width:480px){.monitor-item{padding:18px}.decision{gap:12px}}
+</style>
+<link rel="stylesheet" href="../assets/core-theme.css?v=50">
+<style id="core-emergency-layout-fix">
+/* Correção de entrega: largura controlada, sem depender de CSS em cache. */
+html,body{max-width:100%;overflow-x:hidden}
+body>.layout{box-sizing:border-box!important;width:100%!important;max-width:1180px!important;margin:0 auto!important;padding:24px 20px 55px!important;display:grid!important;grid-template-columns:165px minmax(0,1fr)!important;gap:24px!important}
+body>.layout>main{display:block!important;width:100%!important;min-width:0!important;max-width:100%!important}
+body>.layout>.sidebar{display:block!important;min-width:0!important}
+body>.layout main section,body>.layout main .market-grid,body>.layout main .market-bottom,body>.layout main .monitor-grid,body>.layout main .processes{min-width:0!important;max-width:100%!important}
+body>.layout main .market,body>.layout main .process,body>.layout main .monitor-item,body>.layout main .cvu-card{box-sizing:border-box!important;min-width:0!important;max-width:100%!important}
+body>.layout .market-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+body>.layout .market-bottom{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+body>.layout .processes,body>.layout .monitor-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+@media(max-width:940px){body>.layout{max-width:860px!important;grid-template-columns:minmax(0,1fr)!important}body>.layout>.sidebar{display:none!important}body>.layout .market-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:650px){body>.layout{padding:18px 14px 40px!important}body>.layout .market-grid,body>.layout .market-bottom,body>.layout .processes,body>.layout .monitor-grid{grid-template-columns:minmax(0,1fr)!important}}
+@media print{body>.layout{display:block!important;max-width:none!important}body>.layout>.sidebar{display:none!important}}
+</style>
+<style id="core-ear-chart">
+#mercado .ear-chart{display:grid;gap:9px;margin:15px 0 12px}
+#mercado .ear-chart-row{display:grid;grid-template-columns:70px minmax(0,1fr) 49px;gap:9px;align-items:center;min-width:0}
+#mercado .ear-chart-label,#mercado .ear-chart-value{font:600 11px/1.4 Inter,"Segoe UI",Arial,sans-serif;color:#eaf5ff;white-space:nowrap}
+#mercado .ear-chart-value{text-align:right;font-variant-numeric:tabular-nums}
+#mercado .ear-chart-track{display:block;height:10px;border-radius:3px;overflow:hidden;background:rgba(200,231,255,.18);position:relative}
+#mercado .ear-chart-track::after{content:"";position:absolute;left:50%;height:100%;top:0;border-left:1px solid rgba(232,246,255,.26)}
+#mercado .ear-chart-fill{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,#409fea,#9bd8ff)}
+#mercado .ear-chart-scale{display:flex;justify-content:space-between;margin:-3px 58px 0 79px;color:#b8d7f1;font:9px/1.4 "Courier New",monospace}
+@media(max-width:360px){#mercado .ear-chart-row{grid-template-columns:60px minmax(0,1fr) 45px;gap:6px}#mercado .ear-chart-scale{margin-left:66px;margin-right:51px}}
+@media print{#mercado .ear-chart-label,#mercado .ear-chart-value,#mercado .ear-chart-scale{color:#173550!important}#mercado .ear-chart-track{background:#e3edf5!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}#mercado .ear-chart-fill{background:#409fea!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+</style>
+<style id="cover-lrcap-theme">
+/* Entrada do especial: branco e azul, restrita à capa de 08/12. */
+#capa .cover-lrcap{display:flex;align-items:center;gap:15px;width:100%;min-width:0;margin:20px 0 4px;padding:16px 19px;background:linear-gradient(140deg,rgba(255,255,255,.94),rgba(222,239,253,.80) 60%,rgba(206,229,248,.79));color:#17365f;border:1px solid rgba(255,255,255,.72);border-radius:14px;box-shadow:0 7px 22px rgba(4,18,38,.20),inset 0 1px 0 rgba(255,255,255,.90),inset 0 -1px 0 rgba(109,158,198,.16);backdrop-filter:blur(22px) saturate(150%);-webkit-backdrop-filter:blur(22px) saturate(150%);text-decoration:none;transition:background .18s,border-color .18s,box-shadow .18s}
+#capa .cover-lrcap:hover{background:linear-gradient(140deg,rgba(255,255,255,.97),rgba(226,242,255,.87) 60%,rgba(214,235,252,.84));color:#17365f;border-color:rgba(255,255,255,.9);box-shadow:0 8px 24px rgba(4,18,38,.24),inset 0 1px 0 rgba(255,255,255,.95)}
+#capa .cover-lrcap:focus-visible{outline:3px solid #edaa64;outline-offset:4px}
+.cover-lrcap-icon{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center;background:rgba(255,255,255,.50);border:1px solid rgba(255,255,255,.65);box-shadow:inset 0 1px 0 rgba(255,255,255,.8);color:#205b91;border-radius:11px}
+.cover-lrcap-icon svg{width:29px;height:29px}
+.cover-lrcap-copy{display:flex;flex-direction:column;gap:4px;min-width:0;flex:1}
+.cover-lrcap-kicker{color:#35658c;font-size:10px;font-weight:700;letter-spacing:.09em;line-height:1.4}
+.cover-lrcap-copy strong{color:#17365f;font-size:17px;line-height:1.3}
+.cover-lrcap-description{color:#496781;font-size:12px;line-height:1.5}
+.cover-lrcap-action{display:inline-flex;align-items:center;gap:9px;background:rgba(255,255,255,.45);color:#194c7d;border:1px solid rgba(255,255,255,.72);box-shadow:inset 0 1px 0 rgba(255,255,255,.75);border-radius:8px;padding:10px 13px;font-size:12px;font-weight:750;white-space:nowrap}
+.cover-lrcap-action span{font-size:17px;line-height:1}
+#capa .cover-lrcap:hover .cover-lrcap-action{background:rgba(255,255,255,.72);border-color:rgba(255,255,255,.95)}
+@media(max-width:650px){#capa .cover-lrcap{flex-wrap:wrap;gap:11px;padding:14px}.cover-lrcap-icon{width:40px;height:40px;flex-basis:40px}.cover-lrcap-copy strong{font-size:15px}.cover-lrcap-action{margin-left:51px}.cover-lrcap-description{font-size:11px}}
+@media print{#capa .cover-lrcap{background:#fff;box-shadow:none;border:1px solid #bccddd;break-inside:avoid}.cover-lrcap-action{border:none;background:none;padding:0}}
+</style>
+<style id="core-monitor-strategic-pair">
+#monitor .monitor-strategic-pair{display:flex;flex-direction:column;align-items:stretch;gap:0}
+#monitor .monitor-strategic-part{min-width:0;position:relative}
+#monitor .monitor-strategic-part+.monitor-strategic-part{border-top:1px solid rgba(192,226,255,.35);margin-top:14px;padding-top:14px}
+#monitor .monitor-strategic-links{font-size:11px;line-height:1.5}
+@media print{#monitor .monitor-strategic-part+.monitor-strategic-part{border-color:#cbd9e7}}
+</style>
+<style id="core-final-grid">
+body>.layout main #monitor .monitor-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch!important;gap:12px!important}
+#monitor .monitor-grid>.monitor{display:contents!important}
+#monitor .monitor-grid .monitor-item{height:100%;min-height:0;align-items:stretch;justify-content:flex-start}
+#monitor .monitor-grid .monitor-item p{flex:0;margin:4px 0}
+#monitor .monitor-grid .monitor-item .source{align-self:flex-start}
+#monitor .monitor-priority,#monitor .monitor-strategic-pair{grid-column:1/-1}
+#monitor .monitor-strategic-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:18px}
+#monitor .monitor-strategic-part+.monitor-strategic-part{border-top:0;border-left:1px solid rgba(192,226,255,.35);padding:0 0 0 18px;margin:0}
+body>.layout main #mercado .market-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;align-items:stretch!important;gap:12px!important}
+#mercado .market-grid .market{min-height:0!important;height:100%;justify-content:flex-start}
+#mercado .market-grid .market .note{margin-top:auto}
+@media(max-width:700px){body>.layout main #monitor .monitor-grid,body>.layout main #mercado .market-grid{grid-template-columns:minmax(0,1fr)!important}#monitor .monitor-strategic-pair{grid-template-columns:1fr}#monitor .monitor-strategic-part+.monitor-strategic-part{border-left:0;border-top:1px solid rgba(192,226,255,.35);padding:14px 0 0}}
+</style>
+
+<link rel="stylesheet" href="https://corediamante.github.io/radar-core-diamante/assets/core-portal.css?v=7">
+<script>
+(function(){function route(){var q=new URLSearchParams(location.search);var archive=/\/edicoes\//.test(location.pathname);document.documentElement.classList.toggle("core-portal-mode",!archive&&!location.hash&&!q.has("edicoes")&&!q.has("radar_refresh")&&q.get("view")!=="radar");}route();window.addEventListener("hashchange",route);window.addEventListener("popstate",route);})();
+</script>
+</head>
+<body>
+<!-- CORE PORTAL: entrada independente da edição semanal -->
+<div id="core-portal"><div class="cp-brand">Diamante Geração de Energia</div><img class="cp-logo" src="https://corediamante.github.io/radar-core-diamante/assets/core-white.png" alt="CORE - Comercialização e Regulação" width="220" height="145" decoding="async"><h1>Radar Regulatório</h1><p class="cp-subtitle">Comercialização · Planejamento · Regulação</p><nav class="cp-grid" aria-label="Módulos do Radar CORE"><a class="cp-card" href="https://corediamante.github.io/radar-core-diamante/?view=radar#capa"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14l6 6v10M19 4v7h6M5 4v24h12M9 12h9M9 17h8M9 22h4"/><circle class="accent" cx="23" cy="23" r="5"/><path class="accent" d="m27 27 3 3"/></svg><strong>Radar Regulatório e de Mercado</strong><small>Edição semanal, indicadores e temas estratégicos.</small><span class="cp-arrow" aria-hidden="true">→</span></a>
+<a class="cp-card" href="https://corediamante.github.io/radar-core-diamante/assets/horizonte.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="24" height="22" rx="3"/><path d="M10 3v8M22 3v8M4 14h24M9 19h3M15 19h3M9 24h3M15 24h3"/><rect class="accent" x="21" y="21" width="4" height="4" rx="1"/></svg><strong>Horizonte Regulatório</strong><small>Calendário de prazos e marcos regulatórios.</small><span class="cp-arrow" aria-hidden="true">→</span></a>
+<a class="cp-card cp-auction" href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-12-08-especial-leiloes.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-40 16 13)"><rect x="11" y="4" width="10" height="14" rx="2"/><path d="M7 4h18M7 18h18M16 18v11"/></g><path class="accent" d="M4 28h15M6 25h11l2 3H4l2-3Z"/></svg><strong>Leilões</strong><small>Resultados, regras, cronogramas e documentos.</small><span class="cp-arrow" aria-hidden="true">→</span></a>
+<a class="cp-card" href="https://corediamante.github.io/radar-core-diamante/atos.html"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="21" height="24" rx="2"/><path d="M25 10h3v16a2 2 0 0 1-2 2h-4M9 18h11M9 23h11M16 9h4M16 13h4"/><rect class="accent" x="9" y="9" width="4" height="5" rx="1"/></svg><strong>Atos do Dia</strong><small>Publicações oficiais relevantes para a Diamante.</small><span class="cp-arrow" aria-hidden="true">→</span></a></nav></div>
+
+<header class="topbar">
+ <div class="core-header-brand"><img class="core-header-logo" src="https://corediamante.github.io/radar-core-diamante/assets/core-white.png" alt="CORE - Comercialização e Regulação" width="220" height="145" decoding="async"></div>
+ <div class="actions"><a class="btn core-home-link" href="https://corediamante.github.io/radar-core-diamante/" style="text-decoration:none;white-space:nowrap">← Início</a><span class="use">Uso interno</span><details class="edition-picker"><summary aria-label="Selecionar edição do Radar"><span class="edition-picker-icon">▦</span><span>Edições</span><span class="edition-chevron">⌄</span></summary><nav class="edition-menu" aria-label="Edições do Radar"><span class="edition-menu-title">EDIÇÕES DISPONÍVEIS</span><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-12-08.html" aria-current="page"><span>08 dez 2026</span><small>Visualizando</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-12-01.html?edicoes=20261208-nav20"><span>01 dez 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-11-24.html?edicoes=20261208-nav20"><span>24 nov 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-11-17.html?edicoes=20261208-nav20"><span>17 nov 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-11-10.html?edicoes=20261208-nav20"><span>10 nov 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-11-03.html?edicoes=20261208-nav20"><span>03 nov 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-10-27.html?edicoes=20261208-nav20"><span>27 out 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-10-20.html?edicoes=20261208-nav20"><span>20 out 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-10-13.html?edicoes=20261208-nav20"><span>13 out 2026</span><small>Abrir</small></a><a href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-10-06.html?edicoes=20261208-nav20"><span>06 out 2026</span><small>Abrir</small></a></nav></details><button class="btn" onclick="window.location.replace(window.location.pathname+'?radar_refresh='+Date.now()+window.location.hash)">↻ Atualizar</button><button class="btn" onclick="window.print()">Imprimir / PDF</button></div>
+</header>
+
+<div class="layout">
+<aside class="sidebar">
+ <a class="side-item active" href="#capa"><span class="side-num">01</span>Capa</a>
+ <a class="side-item" href="#atos"><span class="side-num">02</span>Atos & decisões</a>
+ <a class="side-item" href="#mercado"><span class="side-num">03</span>Mercado</a>
+ <a class="side-item" href="#monitor"><span class="side-num">04</span>Monitor CORE</a>
+</aside>
+
+<main>
+<section id="capa">
+ <div class="issue-row"><span>EDIÇÃO · TERÇA-FEIRA · 08/12/2026</span><span>LEITURA EXECUTIVA · ~8 MIN</span></div>
+ <div class="eyebrow">COMERCIALIZAÇÃO · PLANEJAMENTO · REGULAÇÃO</div>
+ <h1 class="hero-title">Radar Regulatório<em>e de Mercado.</em></h1>
+ <p class="hero-copy">Principais movimentos regulatórios e de mercado da semana</p>
+ <div class="rule"></div>
+ <div class="edition-row"><span class="left">Período de acompanhamento: 02 a 08/12/2026.</span><span class="cut">ATUALIZAÇÃO SEMANAL · 08/12/2026</span></div>
+ <a class="cover-lrcap" href="https://corediamante.github.io/radar-core-diamante/edicoes/2026-12-08-especial-leiloes.html?v=20261208-revisao26" aria-label="Acessar resultados dos leilões de baterias de 02 e 04 de dezembro de 2026"><div class="cover-lrcap-icon" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="7" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.8"/><path d="M23 12h2.5v4H23" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m14 9-4 6h4l-1 4 5-6h-4l1-4" fill="currentColor"/></svg></div><div class="cover-lrcap-copy"><span class="cover-lrcap-kicker">02 E 04/12/2026</span><strong>Leilões de baterias | LRCAP 2026</strong><span class="cover-lrcap-description">Resultados, vencedores, condições contratuais e documentos oficiais.</span></div><span class="cover-lrcap-action">Acessar leilões <span aria-hidden="true">→</span></span></a>
+ <div class="highlights">
+  <article class="highlight core-critical"><span class="core-critical-icon" role="img" aria-label="Prioridade alta" title="Prioridade alta">!</span><span class="badge green">Reforma tributária · 07/12</span><span class="mini">Destaque 01 · ANEEL / CCEE</span><h2>REN nº 1.182/2026: ajuste de contratos e CVU</h2><p>A CCEE abriu o procedimento de declaração do regime tributário de vendedores de contratos regulados (CO 958/26). A REN prevê ajustes das receitas elegíveis: 3,65% no regime cumulativo, 9,25% no não cumulativo, ponderação no misto e zero nas hipóteses comprovadas. O art. 11 trata da exclusão de PIS/Cofins dos CVUs de 2027. O envio deve ocorrer até 14/12/2026; a omissão implica aplicação automática de 9,25%, sem ajuste posterior pelo vendedor, ressalvado erro material da executora.</p><a class="read" href="https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados" target="_blank" rel="noopener noreferrer">CCEE · declaração</a> · <a class="read" href="https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria" target="_blank" rel="noopener noreferrer">ANEEL · decisão</a> · <a class="read" href="https://juridicoempauta.com.br/materia/1396163-resolucao-normativa-n-1-182-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional" target="_blank" rel="noopener noreferrer">REN · espelho DOU</a></article>
+  <article class="highlight"><span class="badge green">Capacidade · 04/12</span><span class="mini">Destaque 02 · MME / ANEEL</span><h2>Leilões de baterias contratam quase 3 GW</h2><p>Os certames de 02 e 04/12 contrataram 2.997 MW de disponibilidade de potência, em 93 projetos. Investimentos estimados em R$ 20,43 bilhões e deságio médio de 53,51%. No segundo certame, foram contratados 824,24 MW em 24 projetos, ao preço médio de R$ 738,17 mil/MW.ano. Contratos de 15 anos, com início previsto em 01/08/2028, sujeitos às etapas de habilitação e homologação.</p><a class="read" href="https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/com-alta-competitividade-leilao-de-baterias-contrata-3-gw-e-garante-r-20-bilhoes-em-investimentos" target="_blank" rel="noopener noreferrer">MME · resultados</a> · <a class="read" href="https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/nota-a-imprensa-leilao-de-reserva-de-capacidade-para-armazenamento-de-energia-do-dia-2-12" target="_blank" rel="noopener noreferrer">ANEEL · habilitação</a></article>
+ </div>
+</section>
+
+<section id="atos" class="section">
+ <div class="section-kicker">02 / REGULAÇÃO E MERCADO</div><h2 class="section-title">Atos, decisões e notícias</h2>
+ <div class="panel">
+   <div class="decision"><div class="type">07/12 · CCEE / ONS / EPE</div><div><h3>Novo Modelo: cronograma de validação estendido</h3><p>As reuniões técnicas indicativas estão previstas para 08, 15 e 22/12. Validação técnica para consolidação dos requisitos da primeira versão do Novo Modelo.</p><a class="source" href="https://www.ccee.org.br/-/ons-ccee-e-epe-atualizam-cronograma-de-validacao-com-agentes-do-novo-modelo-computacional-do-setor-eletrico" target="_blank" rel="noopener noreferrer">CCEE · cronograma</a></div><div class="next"><strong>Acompanhamento</strong>Cronograma de validação técnica atualizado.</div></div>
+   <div class="decision"><div class="type">04/12 · MME / EPE</div><div><h3>PDE 2036: termelétricas e flexibilidade no planejamento</h3><p>O novo Caderno de Geração projeta 31 GW de termelétricas a gás natural em 2036, com contribuição de 23 GW à demanda líquida máxima. O cenário de referência aponta maior exposição a custos operativos elevados a partir de 2031.</p><a class="source" href="https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira/" target="_blank" rel="noopener noreferrer">MME · estudo</a> · <a class="source" href="https://epe.gov.br/pt/imprensa/noticias/pde-2036-projeta-expansao-superior-a-100-gw-e-reforca-o-papel-da-flexibilidade-na-seguranca-energetica-brasileira" target="_blank" rel="noopener noreferrer">EPE · publicação</a></div><div class="next"><strong>Acompanhamento</strong>Cenário indicativo para potência e flexibilidade; não constitui contratação ou obrigação regulatória.</div></div>
+    <div class="decision"><div class="type">02/12 · ANEEL · consulta pública</div><div><h3>CP ANEEL nº 047/2026: experimentação regulatória</h3><p>Minuta de resolução e guia para iniciativas de experimentação regulatória no setor elétrico.</p><a class="source" href="https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-tratar-das-regras-de-experimentacao-regulatoria-no-setor-eletrico" target="_blank" rel="noopener noreferrer">ANEEL · consulta</a></div><div class="next"><strong>Acompanhamento</strong>Contribuições de 03/12/2026 a 03/03/2027.</div></div>
+ </div>
+ <h2 class="section-title" style="margin-top:26px">Panorama do mercado</h2><div class="panel" style="padding:20px">
+ <p><strong>Condições hidrológicas.</strong> Na revisão 1 do PMO de dezembro, o ONS prevê afluências mensais de 132% da MLT no SE/CO, 240% no Sul, 47% no Nordeste e 44% no Norte. Projeções acima da MLT no SE/CO e Sul e abaixo da MLT no Nordeste e Norte. <a class="source" href="https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-05_12_26%20a%2011_12_26.pdf#page=4" target="_blank" rel="noopener noreferrer">ONS · PMO de dezembro, tabela 2</a>.</p>
+ </div>
+</section>
+
+<section id="mercado" class="section">
+ <div class="section-kicker">03 / MERCADO</div><h2 class="section-title">Indicadores do mercado de energia</h2>
+ <div class="market-grid">
+  <div class="market"><div class="name">PLD · MÉDIA DIÁRIA <span class="market-source">CCEE · 08/12/2026</span></div><div class="value">R$ 57,31/MWh</div><div class="note">Média diária idêntica nos quatro submercados. <a class="source" href="https://www.ccee.org.br/login/pages/pld/" target="_blank" rel="noopener noreferrer">Fonte: CCEE</a></div></div>
+  <div class="market"><div class="name">PLD · MÉDIA DOS 7 DIAS <span class="market-source">CCEE · 01–07/12 · CÁLCULO CORE</span></div><div class="value">R$ 59,87/MWh</div><div class="note">Média simples, sem ponderação pela carga. <a class="source" href="https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario07122026.pdf/00f56b6d-a466-bc18-b181-e0e288467a4c" target="_blank" rel="noopener noreferrer">Fonte: InfoPLD</a></div></div>
+  <div class="market"><div class="name">CMO · MÉDIA SEMANAL · SE/CO <span class="market-source">ONS · 05–11/12</span></div><div class="value">R$ 3,37/MWh</div><div class="note">Sul e Nordeste: mesmo CMO do SE/CO. Norte: R$ 289,25/MWh. <a class="source" href="https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-05_12_26%20a%2011_12_26.pdf#page=15" target="_blank" rel="noopener noreferrer">Fonte: ONS</a></div></div>
+  <div class="market"><div class="name">EAR · OBSERVADO <span class="market-source">ONS · 06/12/2026</span></div><div class="ear-chart" role="group" aria-label="Energia armazenada em percentual da capacidade máxima por subsistema"><div class="ear-chart-row"><span class="ear-chart-label" title="Sudeste/Centro-Oeste">SE/CO</span><span class="ear-chart-track" role="meter" aria-label="Sudeste/Centro-Oeste" aria-valuemin="0" aria-valuemax="100" aria-valuenow="58.8"><span class="ear-chart-fill" style="width:58.8%"></span></span><strong class="ear-chart-value">58,8%</strong></div><div class="ear-chart-row"><span class="ear-chart-label" title="Sul">Sul</span><span class="ear-chart-track" role="meter" aria-label="Sul" aria-valuemin="0" aria-valuemax="100" aria-valuenow="85.5"><span class="ear-chart-fill" style="width:85.5%"></span></span><strong class="ear-chart-value">85,5%</strong></div><div class="ear-chart-row"><span class="ear-chart-label" title="Nordeste">Nordeste</span><span class="ear-chart-track" role="meter" aria-label="Nordeste" aria-valuemin="0" aria-valuemax="100" aria-valuenow="59.1"><span class="ear-chart-fill" style="width:59.1%"></span></span><strong class="ear-chart-value">59,1%</strong></div><div class="ear-chart-row"><span class="ear-chart-label" title="Norte">Norte</span><span class="ear-chart-track" role="meter" aria-label="Norte" aria-valuemin="0" aria-valuemax="100" aria-valuenow="49.3"><span class="ear-chart-fill" style="width:49.3%"></span></span><strong class="ear-chart-value">49,3%</strong></div><div class="ear-chart-scale" aria-hidden="true"><span>0%</span><span>50%</span><span>100%</span></div></div><div class="note">Percentual da capacidade máxima; arredondamento a uma casa decimal. <a class="source" href="https://dados.ons.org.br/dataset/ear-diario-por-subsistema" target="_blank" rel="noopener noreferrer">Fonte: ONS</a></div></div>
+  <div class="market"><div class="name">HENRY HUB · À VISTA <span class="market-source">EIA / SNL · ENTREGA 08/12/2026</span></div><div class="value">US$ 2,87/MMBtu</div><div class="note">Henry Hub (Louisiana), preço à vista para entrega no dia, SNL Energy republicado pela EIA em 08/12. <a class="source" href="https://www.eia.gov/todayinenergy/prices.php" target="_blank" rel="noopener noreferrer">Fonte: EIA</a></div></div>
+  <div class="market"><div class="name">NEWCASTLE · FUTUROS <span class="market-source">ICE FUTURES EUROPE · 07/12/2026</span></div><div class="value">dez/26 · US$ 156,10/t</div><div class="note">Último preço negociado em 07/12/2026. <a class="source" href="https://status.ice.com/products/1137/globalCOAL-Newcastle-Coal-Futures/data" target="_blank" rel="noopener noreferrer">Fonte: ICE</a></div></div>
+  <div class="market"><div class="name">BRENT · À VISTA <span class="market-source">EIA / REFINITIV · 07/12/2026</span></div><div class="value">US$ 95,19/bbl</div><div class="note">Fechamento à vista de 07/12, republicado pela EIA em 08/12. <a class="source" href="https://www.eia.gov/todayinenergy/prices.php" target="_blank" rel="noopener noreferrer">Fonte: EIA</a></div></div>
+  <div class="market"><div class="name">ÍNDICES A TERMO · SE/CO <span class="market-source">DCIDE · SEMANA 49 · BOLETIM 02/12</span></div><div class="value">Conv. trim. R$ 126,85/MWh</div><div class="note">Convencional longo prazo: R$ 223,74; incentivada 50% trimestre: R$ 154,21; incentivada 50% longo prazo: R$ 250,99/MWh. Data-base: 30/11/2026. <a class="source" href="https://www.dcide.com.br/wp-content/uploads/2026/12/Boletim-Semanal-Semana-49.pdf" target="_blank" rel="noopener noreferrer">Fonte: Dcide · boletim</a> · <a class="source" href="https://www.dcide.com.br/" target="_blank" rel="noopener noreferrer">Portal</a></div></div>
+ </div>
+ <div class="market-bottom"><div class="cvu-card" style="border-top:4px solid var(--orange)"><div class="name" style="font-size:12px;font-weight:800;color:var(--blue)">CVU DAS USINAS MONITORADAS · SEMANA OPERATIVA 05–11/12/2026 · R$/MWh <span class="market-source">ONS · PMO DEZEMBRO · RV1</span></div>
+  <table class="cvu-table"><thead><tr><th>Usina / parcela</th><th>Código ONS</th><th>CVU · R$/MWh</th></tr></thead><tbody>
+   <tr><td>Jorge Lacerda A1</td><td>26 · J.LAC. A1</td><td>522,87</td></tr><tr><td>Jorge Lacerda A2</td><td>27 · J.LAC. A2</td><td>419,92</td></tr><tr><td>Jorge Lacerda B</td><td>25 · J.LACER. B</td><td>410,40</td></tr><tr><td>Jorge Lacerda C</td><td>24 · J.LACER. C</td><td>350,34</td></tr><tr><td>UTE Porto do Pecém I</td><td>167 · P.PECEM1</td><td>431,92</td></tr><tr><td>UTE Porto do Pecém II</td><td>163 · P.PECEM2</td><td>437,32</td></tr><tr><td>Porto do Itaqui</td><td>176 · P. ITAQUI</td><td>428,30</td></tr>
+  </tbody></table><a class="source" href="https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-05_12_26%20a%2011_12_26.pdf#page=21" target="_blank" rel="noopener noreferrer">Fonte: ONS · PMO, seção 9</a>
+ </div></div>
+ <details class="tech"><summary>Fontes e metodologia</summary><div class="tech-inner">
+  <div class="tech-item"><strong>PLD</strong>CSV CCEE e portal: PLD diário; média simples de 28 observações (sete dias × quatro submercados), sem duplicidades.</div>
+  <div class="tech-item"><strong>CVU operacional</strong>PMO dezembro RV1, seção 9, pp. 21–22, e CSV ONS; identificação por código de usina.</div>
+  <div class="tech-item"><strong>CMO e reservatórios</strong>CMO: PMO RV1 e CSV ONS, semana operativa de 05 a 11/12. EAR: CSV diário ONS de 06/12, quatro subsistemas.</div>
+  <div class="tech-item"><strong>Preços a termo</strong>Dcide, boletim 49: trimestre dez/26–fev/27; longo prazo 2028–2031. Índices por produto, não curva BBCE.</div>
+  <div class="tech-item"><strong>Combustíveis</strong>EIA (preços diários): Henry Hub (SNL, entrega 08/12) e Brent (Refinitiv, fechamento 07/12). ICE: último preço negociado (Last) do contrato dez/26, distinto do preço oficial de ajuste diário (Settlement).</div>
+ </div></details>
+ <div style="font-size:10px;color:#7b8998;margin-top:10px">Fontes: CCEE, ONS, EIA, ICE e Dcide.</div>
+</section>
+
+<section id="monitor" class="section">
+ <div class="section-kicker">04 / MONITOR CORE</div><h2 class="section-title">Temas estratégicos em acompanhamento</h2>
+ <div class="monitor-grid"><div class="monitor">
+  <div class="monitor-item monitor-priority"><div class="level high">Prazo: 14/12/2026</div><h3>REN ANEEL nº 1.182/2026 | Contratos e CVU</h3><p>Declaração do regime tributário por contrato (CO 958/26). O regime misto exige memória de cálculo. <a class="source" href="https://www.ccee.org.br/web/guest/-/co-ccee-disponibiliza-solucao-para-declaracao-do-regime-tributario-de-vendedores-de-contratos-regulados" target="_blank" rel="noopener noreferrer">CCEE · procedimento</a></p></div>
+<div class="monitor-item monitor-strategic-pair">
+   <div class="monitor-strategic-part"><div class="level high">Contribuição enviada</div><h3>CP ANEEL nº 037/2026 | ERCAP-SAE</h3><p>Regulamentação do ERCAP-SAE. Aguardando análise das contribuições e resultado da consulta. ADI 8.050 em acompanhamento.</p><div class="monitor-strategic-links"><a class="source" href="https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/custeio-de-sistemas-de-armazenamento-de-energia-em-baterias-entra-em-consulta" target="_blank" rel="noopener noreferrer">ANEEL · CP 37</a> · <a class="source" href="https://portal.stf.jus.br/processos/detalhe.asp?incidente=7755427" target="_blank" rel="noopener noreferrer">STF · ADI 8.050</a></div></div>
+   <div class="monitor-strategic-part"><div class="level high">Pronto para pauta no Plenário · Urgência</div><h3>PL nº 3.716/2026 | Rateio do armazenamento</h3><p>Proposta de alteração do rateio dos custos de armazenamento. Previsão de apreciação em 08/12, segundo o Poder360. Sessão do Plenário convocada para 13h55, sem deliberação registrada na ficha da proposição.</p><div class="monitor-strategic-links"><a class="source" href="https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639692" target="_blank" rel="noopener noreferrer">Câmara · tramitação</a> · <a class="source" href="https://www.camara.leg.br/evento-legislativo/85671" target="_blank" rel="noopener noreferrer">Câmara · sessão de 08/12</a> · <a class="source" href="https://www.youtube.com/watch?v=DKIHJ9qhLX4" target="_blank" rel="noopener noreferrer">Poder360 · transmissão</a></div></div>
+  </div>
+  <div class="monitor-item"><div class="level high">Prazo: 11/01/2027</div><h3>CP MME nº 243/2026 | Flexibilidade operativa do SIN</h3><p>Contribuição pendente de envio. <a class="source" href="https://brasilparticipativo.presidencia.gov.br/processes/cpmme243" target="_blank" rel="noopener noreferrer">MME · consulta</a></p></div>
+  <div class="monitor-item"><div class="level high">Prazo no aviso: 20/12/2026 · 2ª fase</div><h3>TS ANEEL nº 022/2024 | Cálculo da TUST e TUSDg</h3><p>Substituição da ferramenta de cálculo da TUST e da TUSDg. Período publicado: 22/10 a 20/12/2026.</p><a class="source" href="https://juridicoempauta.com.br/materia/92426-aviso-superintendencia-de-mediacao-administrativa-e-das-relacoes-de-consumo" target="_blank" rel="noopener noreferrer">DOU 21/10/2026 · aviso (espelho)</a></div>
+    <div class="monitor-item"><div class="level med">Prazo: 14/12/2026</div><h3>CP ANEEL nº 040/2026 | Descontos de TUSD e TUST</h3><p>Consulta sobre a regulamentação do fim dos descontos nas tarifas de uso dos sistemas.</p><a class="source" href="https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/mercado-livre-de-energia-consulta-publica-propoe-regulamentacao-do-fim-do-desconto-nas-tarifas-de-uso-dos-sistemas" target="_blank" rel="noopener noreferrer">ANEEL · consulta</a></div>
+  <div class="monitor-item"><div class="level med">Prazo: 29/01/2027</div><h3>SBCE | Regulamentação do mercado de carbono</h3><p>Consultas sobre PB-MRV e PBCE, incluindo monitoramento e relato de emissões.</p><a class="source" href="https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/ministerio-da-fazenda-abrira-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono" target="_blank" rel="noopener noreferrer">Fazenda · consultas</a></div>
+ </div></div>
+ <h2 class="section-title" style="font-size:27px;margin-top:32px">Acompanhamento de Processos</h2>
+ <div class="processes">
+  <div class="process"><code>ABCS · ANEEL</code><h3>Consulta pública · contribuição enviada</h3><p>Contribuição enviada à <a class="source" href="https://www.gov.br/aneel/pt-br/acesso-a-informacao/participacao-social/consultas-publicas" target="_blank" rel="noopener">CP ANEEL 037/2026</a>.</p><div class="state">Status: aguardando análise e resultado.</div></div>
+  <div class="process"><code>ANEEL 48500.011033/2026-18</code><h3>Reequilíbrio econômico-financeiro do CER CTJL</h3><p>Despacho ANEEL nº 4.583/2026 (DOU 02/12) altera o nº 4.008/2026 e substitui seus Anexos I e II.</p><div class="state">Status: efeitos econômicos de 01/04 a 31/12/2026. A partir de 01/01/2027, restabelecimento dos valores originais de RF e CVU previstos no CER CTJL nº 478/25, observadas as demais regras aplicáveis. A CCEE deve contabilizar as diferenças do período.</div><div><a class="source" href="https://www.ccee.org.br/documents/80415/37727888/InfoPLD_Diario03122026.pdf/4dbe9b1c-5f3d-96cc-ca47-17f1e348812c#page=24" target="_blank" rel="noopener noreferrer">CCEE · InfoPLD 03/12</a> · <a class="source" href="https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional-de-energia" target="_blank" rel="noopener noreferrer">DOU · espelho</a></div></div>
+  <div class="process"><code>TCU 005.914/2026-4</code><h3>Contratação de energia gerada a carvão</h3><p>Representação sobre contratação de energia elétrica gerada a carvão pelo Governo Federal.</p><div class="state">Status: A Diamante foi notificada para manifestar-se no processo. TCU concedeu prazo adicional de 30 dias para manifestação. <strong>Prazo final: 11/12/2026.</strong></div><div><a class="source" href="https://pesquisa.apps.tcu.gov.br/" target="_blank" rel="noopener">Fonte: TCU · pesquisa</a></div></div>
+  <div class="process"><code>TCU 008.289/2025-5</code><h3>LRCAP 2026</h3><p>Processo de acompanhamento operacional, sob relatoria de Jorge Oliveira e unidade AudElétrica.</p><div class="state">Status: em acompanhamento.</div><div><a class="source" href="https://pesquisa.apps.tcu.gov.br/" target="_blank" rel="noopener">Fonte: TCU · pesquisa</a></div></div>
+ </div>
+</section>
+</main>
+</div>
+
+<script>
+/* Verifica uma vez por abertura se o HTML servido está na revisão vigente.
+   O parâmetro único evita reutilizar uma resposta HTML em cache. */
+(function(){
+  const current=document.querySelector('meta[name="radar-edition-revision"]')?.content;
+  if(!current || !window.fetch || !window.DOMParser || !window.AbortController || !/^https?:$/.test(location.protocol))return;
+  const url=new URL(window.location.href);
+  const fresh=Number(url.searchParams.get('radar_fresh'));
+  if(fresh>0 && Math.abs(Date.now()-fresh)<30000)return;
+  const controller=new AbortController();
+  const timeout=setTimeout(()=>controller.abort(),5000);
+  fetch(window.location.pathname+'?radar_probe='+Date.now(),{cache:'no-store',signal:controller.signal})
+    .then(r=>r.ok?r.text():null)
+    .then(html=>{
+      if(!html)return;
+      const doc=new DOMParser().parseFromString(html,'text/html');
+      const latest=doc.querySelector('meta[name="radar-edition-revision"]')?.content;
+      if(latest && latest!==current){
+        const next=new URL(window.location.href);
+        next.searchParams.delete('v');
+        next.searchParams.delete('radar_probe');
+        next.searchParams.set('radar_fresh',Date.now());
+        window.location.replace(next.href);
+      }
+    })
+    .catch(()=>{})
+    .finally(()=>clearTimeout(timeout));
+
+})();
+</script>
+<script>
+const links=[...document.querySelectorAll('.side-item')];
+const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+if('IntersectionObserver' in window){
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));
+    }
+  })
+},{rootMargin:'-20% 0px -65% 0px',threshold:0});
+sections.forEach(s=>obs.observe(s));
+}
+</script>
+
+<script>
+/* Classificação pelo assunto principal, sem criar etiquetas ou duplicar títulos. */
+(function(){
+ const classify=(text)=>{
+  const t=text.toLowerCase();
+  if(/consulta pública|tomada de subsídios|audiência pública|\bcp\s*(?:n[º°.]?\s*)?\d/.test(t))return 'consulta';
+  if(/despacho|resolução normativa|deliberação|decisão|homologação|revisão tarifária/.test(t))return 'decisao';
+  if(/\bpld\b|\bcmo\b|\bcvu\b|preço de liquidação|tarifa/.test(t))return 'mercado';
+  if(/\bons\b|\bsin\b|operação|operativa|reservatório|armazenada|\bear\b/.test(t))return 'operacao';
+  if(/prazo|vencimento|providência/.test(t))return 'prazo';
+  return 'noticia';
+ };
+ document.querySelectorAll('.decision,.monitor-item').forEach(el=>{
+  const title=el.querySelector('h3')?.textContent||'';
+  const heading=el.querySelector('.type,.level')?.textContent||'';
+  el.dataset.coreTopic=classify(heading+' '+title);
+ });
+})();
+</script>
+</body>
+</html>
