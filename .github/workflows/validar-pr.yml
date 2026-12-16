@@ -3,8 +3,6 @@ name: Validar alterações do Radar CORE
 on:
   pull_request:
     branches: ["main"]
-  push:
-    branches: ["core/evolucao-integral-2026-12-16"]
   workflow_dispatch:
 
 permissions:
