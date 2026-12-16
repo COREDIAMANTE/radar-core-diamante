@@ -51,6 +51,35 @@ label{color:#e5a767}
 #busca::placeholder{color:#b9cde0}
 :focus-visible{outline:3px solid #ffb666;outline-offset:3px}
 .item h3,.item p{overflow-wrap:anywhere}
+
+/* CORE editorial | Publicações em lista de leitura. */
+@media screen{
+ html,body{background:#0b2035}
+ body{font-family:Inter,"Segoe UI",Arial,sans-serif;background-attachment:scroll}
+ header{background:#102a43;border-bottom:1px solid #405c73;padding:12px max(24px,calc((100% - 1120px)/2));box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+ header::before{display:none}
+ .core-header-logo{height:48px}
+ header a{background:#1a3853;border:1px solid #47627a;color:#f1f6fb;border-radius:7px;font-size:13px}
+ main{max-width:1120px;margin:30px auto;padding:0 24px}
+ .atos-page-title{font-weight:720;font-size:clamp(30px,3.5vw,42px)}
+ .atos-page-subtitle{font-size:14px;color:#c1d1df}
+ .panel,.item,.empty{background:#142f49;border:1px solid #36536c;border-radius:11px;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+ .panel{padding:20px 24px;margin:20px 0 14px}
+ .controls{display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,2fr);gap:16px;align-items:end}
+ .search{max-width:none}
+ label{color:#d6e4ef;font-size:13px}
+ select,#busca{min-width:0;max-width:none;background:#0e273f;border:1px solid #476780;border-radius:7px}
+ .panel .status{margin-top:14px;padding-top:12px;font-size:13px}
+ .item{padding:20px 24px;margin:10px 0;border-left:3px solid #e5a767}
+ .item>.status{margin:0;font-size:11px}
+ .item h3{font-family:inherit;font-size:clamp(18px,2.1vw,23px);font-weight:670;line-height:1.35;letter-spacing:-.015em;margin:8px 0 10px}
+ .item p{font-size:14px;line-height:1.65;margin:10px 0}
+ .item .tag{font-size:11px;border-radius:5px}
+ .item>a{font-size:13px}
+ .foot{font-size:12px}
+ @media(max-width:640px){header{padding:10px 16px}main{padding:0 14px;margin:22px auto}.panel,.item{padding:16px}.controls{grid-template-columns:minmax(0,1fr);gap:12px}.item h3{font-size:19px}}
+}
+
 </style></head><body>
 <header><div class="top"><div class="core-header-brand"><img class="core-header-logo" src="https://corediamante.github.io/radar-core-diamante/assets/core-white.png" alt="CORE - Comercialização e Regulação" width="220" height="145" decoding="async"></div><a href="./index.html">Voltar ao Radar CORE</a></div></header>
 <main><h1 class="atos-page-title">Atos do Dia</h1><p class="atos-page-subtitle">Publicações oficiais relacionadas ao Grupo Diamante e seus ativos</p><div class="panel"><div class="controls"><div><label for="dia">Data da publicação</label><select id="dia" aria-label="Data da publicação"><option>Carregando...</option></select></div><div class="search"><label for="busca">Buscar em todas as datas</label><input id="busca" type="search" placeholder="Ato, assunto ou usina" disabled></div></div><div id="estado" class="status" role="status">Consultando o histórico...</div><div id="cobertura" class="status warn" hidden></div></div><div id="resultados" aria-live="polite"></div><div class="foot">Publicações organizadas pela data oficial. Consulte a íntegra na fonte indicada. Referências em sites de reprodução são identificadas como fontes secundárias.</div></main>
