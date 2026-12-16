@@ -88,3 +88,45 @@ html.core-portal-mode #core-portal{padding-top:clamp(65px,9vh,100px)}
  #core-portal .cp-arrow{right:13px;top:50%;bottom:auto;transform:translateY(-50%)}
  #core-portal .cp-card :is(strong,small){padding:0}
 }
+
+/* Portal institucional */
+html.core-portal-mode body{background:#081b30}
+html.core-portal-mode #core-portal{
+ box-sizing:border-box;display:grid!important;grid-template-columns:minmax(0, .9fr) minmax(0,1.1fr);
+ grid-template-rows:auto 1fr;align-content:center;align-items:center;gap:40px 7%;
+ max-width:1600px;margin:auto;padding:clamp(26px,5vw,84px) clamp(24px,7vw,112px);
+ background:linear-gradient(110deg,#091d33 0%,#102d47 64%,#183a53 100%);
+}
+#core-portal::before{width:50%;height:100%;max-width:none;max-height:none;left:auto;right:-18%;top:-12%;border-radius:0;transform:skew(-19deg);border:1px solid #34536a;background:#ffffff05}
+#core-portal::after{width:5px;height:88px;left:0;top:36px;bottom:auto;border:0;border-radius:0;background:#e19a50}
+#core-portal .cp-brand{grid-column:1/-1;grid-row:1;text-align:left;letter-spacing:.13em;font-size:12px;color:#b9cde0;border-bottom:1px solid #345169;padding-bottom:22px}
+#core-portal .cp-logo{position:absolute;right:clamp(24px,7vw,112px);top:clamp(26px,5vw,84px);width:62px;height:40px;object-fit:contain}
+#core-portal .portal-intro{grid-column:1;grid-row:2;align-self:center}
+#core-portal .portal-kicker,#core-portal .portal-label{color:#efad67;letter-spacing:.17em;font-size:11px;font-weight:700;text-transform:uppercase}
+#core-portal h1{font-family:Georgia,serif;font-weight:400;text-align:left;font-size:clamp(60px,7.8vw,122px);line-height:.96;letter-spacing:-.065em;margin:24px 0;color:#f4f7fa}
+#core-portal h1 span{color:#e49a50}
+#core-portal .cp-subtitle{text-align:left;font-size:clamp(13px,1.2vw,17px);line-height:1.6;color:#c3d5e3;margin:22px 0 0;max-width:360px}
+#core-portal .portal-modules{min-width:0;align-self:center}
+#core-portal .portal-label{color:#bacddd;margin-bottom:14px}
+#core-portal .cp-grid{width:100%;display:flex;flex-direction:column;gap:0;border-top:1px solid #466078}
+#core-portal .cp-grid .cp-card{
+ display:grid;grid-template-columns:40px minmax(0,1fr) 20px;grid-template-rows:auto auto;
+ align-content:center;align-items:center;column-gap:14px;min-height:82px;padding:15px 14px;
+ background:transparent;border:0;border-bottom:1px solid #466078;border-radius:0;box-shadow:none;
+}
+#core-portal .cp-grid .cp-card:hover,#core-portal .cp-grid .cp-card:focus-visible{background:#ffffff0b;border-bottom-color:#e49a50}
+#core-portal .cp-card svg{position:static;transform:none;width:32px;height:32px;grid-row:1/3;grid-column:1;margin:0;color:#e9aa65}
+#core-portal .cp-card strong{grid-column:2;grid-row:1;font-size:clamp(16px,1.5vw,23px);padding:0;color:#f3f7fa;line-height:1.25}
+#core-portal .cp-card small{grid-column:2;grid-row:2;font-size:12px;line-height:1.4;margin:3px 0 0;padding:0;color:#c0d1de}
+#core-portal .cp-arrow{position:static;transform:none;grid-column:3;grid-row:1/3;font-size:21px}
+@media(max-width:800px){
+ html.core-portal-mode #core-portal{display:flex!important;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:20px;padding:24px}
+ #core-portal .cp-brand{padding:8px 55px 18px 0;font-size:10px;text-align:left}
+ #core-portal .cp-logo{top:20px;right:24px;width:45px;height:30px}
+ #core-portal .portal-intro{align-self:stretch}
+ #core-portal h1{font-size:clamp(44px,10vw,75px);margin:12px 0;line-height:1}
+ #core-portal h1 br{display:none}
+ #core-portal .cp-subtitle{margin:8px 0}
+ #core-portal .cp-grid .cp-card{min-height:65px;padding:10px 6px;grid-template-columns:30px minmax(0,1fr) 18px;column-gap:10px}
+ #core-portal .cp-card svg{width:24px;height:24px}
+}
