@@ -157,3 +157,8 @@ body .sp-nav .btn{min-height:38px;display:inline-flex;align-items:center}
  }
  .sp-scroll .sp-table:has(th:nth-child(2):last-child):not(:has(th:nth-child(3))){min-width:0}
 }
+
+/* O link direto da capa inclui o cabeçalho e os atalhos da edição. */
+@media screen {
+ body main #capa{scroll-margin-top:100vh}
+}
