@@ -42,8 +42,9 @@ const pct=(numerator,denominator)=>denominator?(100*numerator/denominator).toLoc
 let cases=[],activeId=null,loaded=false;
 function prepareCase(c){
  const seen=new Set();
- if(!c.id||!Array.isArray(c.propostas))throw Error('Consulta inválida');
+ if(!c||typeof c.id!=='string'||!c.id.trim()||typeof c.consulta!=='string'||!c.consulta.trim()||typeof c.titulo!=='string'||!c.titulo.trim()||!Array.isArray(c.propostas))throw Error('Consulta inválida');
  const propostas=c.propostas.map(p=>{
+  if(!p||typeof p!=='object'||typeof p.item!=='string'||!p.item.trim())throw Error('Contribuição inválida');
   const n=p.numeroRac;
   if(n!=null&&seen.has(n))throw Error('Número RAC duplicado');
   seen.add(n);
@@ -107,7 +108,36 @@ function render(){
 $('cases').addEventListener('toggle',e=>{const item=e.target;if(item.tagName==='DETAILS'&&item.classList.contains('proposal')&&item.open){$('cases').querySelectorAll('details.proposal[open]').forEach(other=>{if(other!==item)other.open=false})}},true);
 window.addEventListener('hashchange',()=>route(true));
 $('result').addEventListener('change',render);
-fetch('dados/contribuicoes.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).then(data=>{if(!Array.isArray(data.consultas))throw Error('Formato inválido');cases=data.consultas.map(prepareCase);loaded=true;renderCatalog();route()}).catch(()=>{$('cp-list').innerHTML='<div class="hz-panel empty">Não foi possível carregar as consultas. Atualize a página para tentar novamente.</div>'});
+async function loadCases(){
+ const list=$('cp-list');
+ list.innerHTML='<div class="hz-panel empty">Carregando consultas…</div>';
+ list.setAttribute('aria-busy','true');
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),12000);
+ try{
+  const response=await fetch('dados/contribuicoes.json',{cache:'no-store',signal:controller.signal});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const data=await response.json();
+  if(!Array.isArray(data.consultas))throw Error('Formato inválido');
+  const next=data.consultas.map(prepareCase);
+  if(new Set(next.map(c=>c.id)).size!==next.length)throw Error('Consulta duplicada');
+  cases=next;
+  loaded=true;
+  renderCatalog();
+  route();
+ }catch{
+  loaded=false;
+  activeId=null;
+  $('catalog').hidden=false;
+  $('detail-view').hidden=true;
+  list.innerHTML='<div class="hz-panel empty"><p>Não foi possível carregar as consultas.</p><button class="hz-button" type="button" id="retry-cases">Tentar novamente</button></div>';
+  $('retry-cases').addEventListener('click',loadCases,{once:true});
+ }finally{
+  clearTimeout(timeout);
+  list.removeAttribute('aria-busy');
+ }
+}
+loadCases();
 </script>
 </body>
 </html>
