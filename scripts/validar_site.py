@@ -106,17 +106,15 @@ for page in PAGES:
         for section, body in re.findall(r'<section id="([^"]+)"[^>]*>(.*?)</section>', html, re.S):
             if section not in {"capa", "atos"} and re.search(r'class="[^"]*core-(?:critical|relevant)(?:-icon)?\b', body):
                 ERRORS.append(f"index.html: ícone de prioridade fora da capa e dos atos ({section})")
-        portal = re.search(r'<div id="core-portal">.*?</nav></div>', html, re.S)
-        if not portal or len(re.findall(r'class="cp-card(?: cp-auction| cp-contributions)?"', portal.group(0))) != 5:
-            ERRORS.append("index.html: capa deve conter cinco módulos")
-        if portal and portal.group(0).count('contribuicoes.html') != 1:
-            ERRORS.append("index.html: atalho Contribuições ausente ou duplicado")
-        if html.count('id="core-portal"') != 1 or 'core-portal-mode' not in html:
-            ERRORS.append("index.html: rota da capa ausente ou duplicada")
-        if not all(x in html for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "especial-leiloes.html", "contribuicoes.html")):
+        module_nav = re.search(r'<!-- CORE MODULE NAV -->.*?<!-- /CORE MODULE NAV -->', html, re.S)
+        if not module_nav or module_nav.group(0).count('class="core-module-link"') != 5:
+            ERRORS.append("index.html: navegação deve conter cinco módulos")
+        if 'id="core-portal"' in html or 'core-portal-mode' in html:
+            ERRORS.append("index.html: capa antiga não deve reaparecer")
+        if module_nav and not all(x in module_nav.group(0) for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "especial-leiloes.html", "contribuicoes.html")):
             ERRORS.append("index.html: destino de módulo ausente")
         if 'core-home-link' not in html:
-            ERRORS.append("index.html: retorno ao portal ausente")
+            ERRORS.append("index.html: retorno ao Radar ausente")
         if len(re.findall(r'<article class="highlight\b', html)) != 2:
             ERRORS.append("index.html: a capa deve ter exatamente dois destaques")
     if page.name == "index.html" or page in REGULAR_EDITIONS:

@@ -30,11 +30,14 @@ def normalize_shell(html, current, shell):
     html = PORTAL_HEAD.sub("", html)
     if 'id="core-portal"' in html or 'core-portal-mode' in html:
         raise ValueError("Estrutura de capa duplicada ou não reconhecida")
-    if current:
-        if "</head>" not in html or not re.search(r"<body\b[^>]*>", html):
-            raise ValueError("Edição sem head/body")
-        html = html.replace("</head>", shell["head"] + "\n</head>", 1)
-        html = re.sub(r"<body\b[^>]*>", lambda m: m[0] + "\n" + shell["body"] + "\n", html, count=1)
+    html = re.sub(r'<!-- CORE MODULE NAV -->[\s\S]*?<!-- /CORE MODULE NAV -->\s*', "", html)
+    html = re.sub(r'<link rel="stylesheet" href="[^"]*core-modules\.css(?:\?[^"]*)?">\s*<script defer src="[^"]*core-modules\.js(?:\?[^"]*)?"></script>\s*', "", html)
+    if current and "core-portal.css" not in html:
+        html = html.replace("</head>", '<link rel="stylesheet" href="' + BASE + 'assets/core-portal.css?v=9">\n</head>', 1)
+    if "</head>" not in html or not re.search(r"<body\b[^>]*>", html):
+        raise ValueError("Edição sem head/body")
+    html = html.replace("</head>", shell["head"] + "\n</head>", 1)
+    html = re.sub(r"<body\b[^>]*>", lambda m: m[0] + "\n" + shell["body"] + "\n", html, count=1)
     if 'core-home-link' not in html:
         html, count = re.subn(r'<div class="actions">', lambda m: m[0] + HOME, html, count=1)
         if count != 1:
