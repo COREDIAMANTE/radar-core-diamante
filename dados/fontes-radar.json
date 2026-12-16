@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "atualizado_em": "2026-12-15",
+  "atualizado_em": "2026-12-16",
   "repositorio": "COREDIAMANTE/radar-core-diamante",
   "descricao": "Cadastro canônico de fontes, metodologia e histórico de evidências do Radar CORE. Cadastro não equivale a validação dos valores publicados.",
   "fontes": [
@@ -368,6 +368,7 @@
     },
     {
       "id": "F038",
+      "consulta_pafg": {"url": "https://brasilparticipativo.presidencia.gov.br/processes/PAFG?locale=pt-BR", "encerramento": "2026-12-16", "verificado_em": "2026-12-16"},
       "orgao": "Ministério da Fazenda",
       "assunto": "Regulamentação do SBCE",
       "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono",

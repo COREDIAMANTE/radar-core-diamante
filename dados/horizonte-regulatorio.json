@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10",
+  "atualizado_em": "2026-12-16",
   "eventos": [
     {
       "data": "2026-12-14",
@@ -20,15 +20,25 @@
       "validacao": "fonte_institucional"
     },
     {
+      "data": "2026-12-16",
+      "orgao": "Fazenda",
+      "tipo": "Consulta pública",
+      "titulo": "SBCE | Atividades, fontes e gases regulados na etapa 1 do MRV",
+      "url": "https://brasilparticipativo.presidencia.gov.br/processes/PAFG?locale=pt-BR",
+      "id": "fazenda-sbce-pafg",
+      "validacao": "fonte_institucional"
+    },
+    {
       "data": "2026-12-21",
       "orgao": "ANEEL",
       "tipo": "Tomada de subsídios",
       "titulo": "TS 022/2024 (2ª fase) | TUST e TUSDg",
-      "nota": "Prazo prorrogado para 21/12 às 23h59, segundo reprodução da página ANEEL. Aviso original: 20/12. Por cautela, confirmar diretamente no portal antes de protocolar.",
+      "nota": "Aviso original de 20/12. A prorrogação para 21/12 consta em fonte secundária e exige confirmação na ANEEL antes do protocolo.",
       "url": "https://proctracker.app/blog/aneel-tomada-subsidios-22-2024-segunda-fase-ferramenta-calculo-tust-tusdg-nodal-siase-t-codigo-aberto",
       "id": "aneel-ts-022-2024-f2",
       "validacao": "fonte_secundaria",
-      "data_aviso": "2026-12-20"
+      "data_aviso": "2026-12-20",
+      "situacao": "a_confirmar"
     },
     {
       "id": "aneel-ts-043-2026",
@@ -45,7 +55,7 @@
       "orgao": "ANEEL",
       "tipo": "Contrato",
       "titulo": "Encerramento do período de efeitos econômicos do reequilíbrio do CER CTJL",
-      "url": "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional",
+      "url": "https://juridicoempauta.com.br/materia/1396099-despacho-n-4-583-de-1-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional-de-energia",
       "id": "ctjl-cer-reequilibrio-2026",
       "validacao": "fonte_secundaria",
       "nota": "Prazo conforme Despacho ANEEL 4.583/2026 reproduzido em espelho do DOU; consultar íntegra e anexos."

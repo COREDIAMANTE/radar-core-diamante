@@ -7,7 +7,7 @@
       "titulo": "Regras de Comercialização de Energia Elétrica | versão 2027",
       "processo": "48500.017724/2026-25 · Carta CE-DGE-CORE-00027/2026 · 02/10/2026",
       "dataResposta": "08/12/2026",
-      "nota": "RAC (Anexo II da NT 187/2026-SGM/ANEEL), contribuições 107 a 121, e síntese oficial na p. 9 da Nota Técnica. Desdobramento relevante: o Despacho nº 4.740/2026 preserva o tratamento provisório da compensação de exportação dos CERs de carvão com repartição do benefício até a conclusão da CP MME 221/2026; determina apuração pela CCEE e relatórios de acompanhamento. Isso não constitui aceitação definitiva da contribuição 107 nem altera os números formais do RAC.",
+      "nota": "RAC da CP 030/2026, Anexo II da NT 187/2026-SGM/ANEEL, páginas 31 a 33. Sínteses das contribuições 107 a 121 e das justificativas da ANEEL.",
       "documentos": [
         {
           "titulo": "Pesquisa pública ANEEL · processo 48500.017724/2026-25",
@@ -24,122 +24,139 @@
           "proposta": "Excluir a compensação genérica VC_CONER_EXP/VM_CCONER_EXP quando o CER já prevê repartição específica do benefício da exportação (Módulo 18, Anexo IX, itens 354 e 356).",
           "resposta": "A Portaria MME nº 86/2024 não prevê a isenção; eventual alteração deverá refletir novo comando ministerial.",
           "status": "rejected",
-          "fundamento": "O voto e o Despacho 4.740/2026 preservam as regras provisórias até a conclusão da CP MME 221/2026, sem acolhimento definitivo da isenção.",
-          "referencia": "RAC, Anexo II, p. 31; contribuição 107"
+          "referencia": "RAC · Anexo II, p. 31; contribuição 107",
+          "numeroRac": 107,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 108 | Benefício líquido da exportação",
           "proposta": "Uniformizar bases de receita, tributos, custos e CCENEX, aplicar piso zero e vedar compensação intermensal de resultado negativo.",
           "resposta": "A regra já contém máximo de zero em REP_BF_EXP. Eventual aprimoramento pode ser tratado em revisão dos Procedimentos de Comercialização.",
           "status": "rejected",
-          "fundamento": "A solução algébrica adicional não foi incorporada.",
-          "referencia": "RAC, Anexo II, p. 31; contribuição 108"
+          "referencia": "RAC · Anexo II, p. 31; contribuição 108",
+          "numeroRac": 108,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 109 | CRCAP / compensação CONCAP",
           "proposta": "Limitar compensação à potência contratada efetivamente exportada e à receita fixa horária, excluindo causas sistêmicas e programações canceladas.",
           "resposta": "A CCEE informou que a regra já relaciona potência de exportação e disponibilidade comprometida com CRCAP; sem geração verificada não há compensação.",
           "status": "rejected",
-          "fundamento": "A regra já atende, segundo a CCEE, à solicitação, embora por outra álgebra.",
-          "referencia": "RAC, Anexo II, p. 31; contribuição 109"
+          "referencia": "RAC · Anexo II, p. 31; contribuição 109",
+          "numeroRac": 109,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 110 | CRCAP / não cumulação",
           "proposta": "Impedir que o mesmo fato gere compensação CONCAP e penalidade por despacho, indisponibilidade ou outra sanção, salvo fato autônomo.",
           "resposta": "O ONS exclui exportação do TOT_DESP_ONS; a ANEEL não identificou impacto em TEIF/TEIP ou penalidade CRCAP além da compensação prevista na Portaria 86.",
           "status": "rejected",
-          "fundamento": "Não foi introduzida a regra de precedência proposta.",
-          "referencia": "RAC, Anexo II, p. 31; contribuição 110"
+          "referencia": "RAC · Anexo II, p. 31; contribuição 110",
+          "numeroRac": 110,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 111 | Exportação / sanção de 5%",
           "proposta": "Excluir a sanção adicional de 5% do PLD Máximo Estrutural por não entrega, ou submeter fórmula completa a nova participação social.",
           "resposta": "O art. 2º, § 7º, da Portaria 86/2024 permite sanções; a metodologia já era utilizada sob a Portaria 418/2019.",
           "status": "rejected",
-          "fundamento": "Mantida a possibilidade de sanção adicional.",
-          "referencia": "RAC, Anexo II, p. 31; contribuição 111"
+          "referencia": "RAC · Anexo II, p. 31; contribuição 111",
+          "numeroRac": 111,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 112 | Operação Diferenciada / FAT_SAN_G_OD",
           "proposta": "Manter o fator 0,15 e excluir causas sistêmicas na apuração do déficit sancionável.",
           "resposta": "O fator 1,15 reúne a parcela não entregue (1,0) e a sanção (0,15); o motivo de não atendimento é dado já filtrado pelo ONS.",
           "status": "rejected",
-          "fundamento": "Mantido o fator 1,15, conforme art. 7º da Portaria 88/2024.",
-          "referencia": "RAC, Anexo II, p. 32; contribuição 112"
+          "referencia": "RAC · Anexo II, p. 32; contribuição 112",
+          "numeroRac": 112,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 113 | Operação Diferenciada / classificação",
           "proposta": "Criar indicador exclusivo de classificação operativa e financeira por parcela, com precedência e recálculo de rubricas correlatas.",
           "resposta": "A Agência informou que não compreendeu a contribuição e que a classificação de despacho se refere a procedimentos operativos do ONS.",
           "status": "rejected",
-          "fundamento": "Não incorporado comando de exclusividade.",
-          "referencia": "RAC, Anexo II, p. 32; contribuição 113"
+          "referencia": "RAC · Anexo II, p. 32; contribuição 113",
+          "numeroRac": 113,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 114 | CCENEX / quantidade contabilizada",
           "proposta": "Renomear CEE para CCENEX, distinguir indicação declarada e quantidade contabilizada, preservar efeitos contratuais privados e excluir redução por garantia não imputável do déficit físico.",
           "resposta": "A ANEEL informou que não foi possível compreender a contribuição.",
           "status": "rejected",
-          "fundamento": "O despacho determina relatório mensal dos cortes de CCENEX por insuficiência de garantias, mas isso não altera a classificação do RAC.",
-          "referencia": "RAC, Anexo II, p. 32; contribuição 114"
+          "referencia": "RAC · Anexo II, p. 32; contribuição 114",
+          "numeroRac": 114,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 115 | Lastro / garantia física na exportação",
           "proposta": "Restringir eventual exclusão de garantia física ao montante comprometido com exportação, preservando o lastro da parcela não exportada.",
           "resposta": "Segundo a CCEE, a regra já preserva o lastro: TGFIS_PNL_USI não deduz o montante exportado e TCV_PNL_ACL não considera contratos de exportação. Identificada necessidade de aprimorar a descrição da LC 9.1.",
           "status": "partial",
-          "fundamento": "Acolhimento parcial de natureza textual para esclarecer a metodologia existente, sem adoção da álgebra alternativa proposta.",
-          "referencia": "RAC, Anexo II, p. 32; contribuição 115"
+          "referencia": "RAC · Anexo II, p. 32; contribuição 115",
+          "numeroRac": 115,
+          "classificacao": "Parcialmente Aceita"
         },
         {
           "item": "RAC 116 | CER / recurso de lastro",
           "proposta": "Neutralizar exportação autorizada no cálculo do recurso CER quando já submetida à repartição ou compensação específica.",
           "resposta": "A ANEEL apontou inexistência de previsão regulatória para o tratamento.",
           "status": "rejected",
-          "fundamento": "Não adotada neutralização algébrica do RECURSO_CER.",
-          "referencia": "RAC, Anexo II, p. 33; contribuição 116"
+          "referencia": "RAC · Anexo II, p. 33; contribuição 116",
+          "numeroRac": 116,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 117 | Recontabilização / rateio de inadimplência",
           "proposta": "Recalcular simetricamente rubricas relacionadas a dados retificados e proteger créditos de exportação no rateio V_RAT_INAD quando previsto na regulamentação.",
           "resposta": "A isenção de rateio de inadimplência se refere à Operação Diferenciada; exportação termelétrica não possui essa isenção.",
           "status": "rejected",
-          "fundamento": "Não incluída a exclusão de crédito de exportação proposta.",
-          "referencia": "RAC, Anexo II, p. 33; contribuição 117"
+          "referencia": "RAC · Anexo II, p. 33; contribuição 117",
+          "numeroRac": 117,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 118 | Reajuste / equivalência temporal IPCA",
           "proposta": "Adotar defasagem simétrica dos índices ou ajuste posterior automático para preservar o período contratual mínimo de reajuste.",
           "resposta": "ML é a data-base contratual; a defasagem no numerador decorre da indisponibilidade do IPCA do próprio mês de atualização.",
           "status": "out",
-          "fundamento": "Classificação oficial: Fora do Escopo; não equivale a rejeição de mérito.",
-          "referencia": "RAC, Anexo II, p. 33; contribuição 118"
+          "referencia": "RAC · Anexo II, p. 33; contribuição 118",
+          "numeroRac": 118,
+          "classificacao": "Fora do Escopo"
         },
         {
           "item": "RAC 119 | Exportação / validação antes da liquidação",
           "proposta": "Disponibilizar dados preliminares, memória e prazo para manifestação, correção e reprocessamento coordenado antes da liquidação.",
           "resposta": "A contabilização é ex post, com dados dos agentes e do ONS; cabe ao gerador controlar medição e acompanhar dados divulgados na pós-operação.",
           "status": "rejected",
-          "fundamento": "Não introduzido o procedimento preliminar solicitado.",
-          "referencia": "RAC, Anexo II, p. 33; contribuição 119"
+          "referencia": "RAC · Anexo II, p. 33; contribuição 119",
+          "numeroRac": 119,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 120 | OCD / empilhamento de ofertas",
           "proposta": "Disponibilizar memória da compensação estimada antes do empilhamento, permitindo correção de erro material e distinguindo estimativa de valor liquidado.",
           "resposta": "A compensação é acionada após confirmação do ONS com dados do mês anterior; o gerador deve acompanhar dados de pós-operação e sua medição.",
           "status": "rejected",
-          "fundamento": "Não adotado o procedimento de transparência prévia.",
-          "referencia": "RAC, Anexo II, p. 33; contribuição 120"
+          "referencia": "RAC · Anexo II, p. 33; contribuição 120",
+          "numeroRac": 120,
+          "classificacao": "Não Aceita"
         },
         {
           "item": "RAC 121 | Reajuste anual / Módulo 18, LC 319",
           "proposta": "Explicitar números-índice do IPCA correspondentes a pelo menos 12 meses completos do ciclo anual contratual, sem alterar a metodologia.",
           "resposta": "A redação do caderno nº 18 já remete à referência contratual e, segundo a ANEEL, atinge o objetivo da contribuição.",
           "status": "rejected",
-          "fundamento": "Não incorporado o ajuste textual.",
-          "referencia": "RAC, Anexo II, p. 33; contribuição 121"
+          "referencia": "RAC · Anexo II, p. 33; contribuição 121",
+          "numeroRac": 121,
+          "classificacao": "Não Aceita"
         }
-      ]
+      ],
+      "agente": "Diamante Geração de Energia S.A. - DGE",
+      "fonteAnalise": "RAC"
     },
     {
       "id": "aneel-013-2026",
@@ -147,7 +164,7 @@
       "titulo": "Submódulo 1.4 | Cadastro de Agentes e Representantes do ONS",
       "processo": "48500.026110/2025-53 · Carta CE-DGE-CORE-00022/2026, 22/06/2026 · NT 153/2026-STD/ANEEL (SEI 0456414) · RAC (SEI 0456464)",
       "dataResposta": "06/10/2026",
-      "nota": "A NT 153/2026, Tabela 01 (p. 3), registra sete contribuições da Diamante: duas de Responsabilidades, duas de Operacional e três genéricas. O RAC individualiza as manifestações 14 a 20, sem marcação de repetição nessas linhas. Seis foram classificadas fora do escopo e uma não aceita; nenhuma foi aceita integral ou parcialmente. A REN 1.169/2026, publicada em 14/10/2026, aprova o Submódulo 1.4 com vigência em 01/01/2027. O pedido central de exclusividade no endereçamento de comunicações não foi incorporado. A sugestão sobre grupos econômicos foi registrada para avaliação futura, sem aceitação formal. A classificação fora do escopo não equivale a rejeição de mérito.",
+      "nota": "RAC da CP 013/2026, Anexo I da NT 153/2026, SEI 0456464. Linhas 16 a 22 da aba Contribuições CP 013-2026. Nos itens 18 a 20, o texto consta na coluna de justificativa do agente.",
       "documentos": [
         {
           "titulo": "ANEEL · resultado da CP 013/2026",
@@ -165,61 +182,70 @@
       "propostas": [
         {
           "item": "RAC 14 | Portal como fonte oficial de comunicações (genérica)",
-          "proposta": "Reconhecer expressamente o Portal de Relacionamento como fonte oficial de endereçamento das comunicações aos agentes; a Diamante apoia a formalização das regras cadastrais.",
+          "proposta": "2. A Diamante apoia integralmente a iniciativa e reconhece a relevância da formalização das regras de cadastro e manutenção de representantes no Portal de Relacionamento do ONS. Ao mesmo tempo, entende que a proposta apresenta lacuna normativa relevante, cuja superação é necessária para assegurar a plena efetividade do modelo proposto. Isso porque a minuta não estabelece, de forma expressa, a obrigação de o ONS utilizar o Portal de Relacionamento como fonte oficial para o endereçamento de suas comunicações aos agentes.",
           "resposta": "A proposta extrapola o escopo do Submódulo 1.4, cujo objetivo é definir responsabilidades e procedimentos para gestão cadastral dos representantes.",
           "status": "out",
-          "fundamento": "O pedido de disciplinar as comunicações oficiais não foi abrangido pela revisão cadastral.",
-          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 14 (linha 16); Carta, § 2."
+          "referencia": "RAC CP 013/2026, Anexo I, linha 16 · K16, M16 e N16",
+          "numeroRac": 14,
+          "classificacao": "Fora do escopo"
         },
         {
           "item": "RAC 15 | Fonte exclusiva de endereçamento (Responsabilidades, item 2.1, alínea g proposta)",
-          "proposta": "Obrigar o ONS a usar os dados cadastrais do Portal como fonte primária e exclusiva de todas as correspondências, convocações e comunicações oficiais, vedando outras bases ou dados desatualizados.",
-          "resposta": "A definição das fontes de comunicações oficiais envolve processos institucionais, operacionais e regulatórios mais amplos, não abrangidos pela revisão.",
+          "proposta": "Novo subitem no item 2.1.\n\n“g) Utilizar as informações cadastrais dos representantes dos agentes registrados no Portal de Relacionamento como fonte primária e exclusiva para o endereçamento de todas as correspondências, convocações, comunicados e demais comunicações oficiais dirigidas aos agentes, empresas e instituições do setor, vedando a utilização de bases de dados externas ou informações não atualizadas no Portal para tal finalidade.”",
+          "resposta": "A proposta extrapola o escopo do Submódulo 1.4, que trata da gestão cadastral no Portal de Relacionamento. A definição das fontes utilizadas para comunicações oficiais do ONS envolve processos institucionais, operacionais e regulatórios mais amplos, não sendo objeto desta revisão",
           "status": "out",
-          "fundamento": "Não incluída a obrigação de exclusividade. O item 2.1 aprovado não contém a alínea proposta.",
-          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 15 (linha 17); Carta, §§ 4–5; REN 1.169/2026, Anexo II, item 2.1."
+          "referencia": "RAC CP 013/2026, Anexo I, linha 17 · K17, M17 e N17",
+          "numeroRac": 15,
+          "classificacao": "Fora do escopo"
         },
         {
           "item": "RAC 16 | Unicidade e integração cadastral (Responsabilidades, item 2.1, alínea h proposta)",
-          "proposta": "Definir o Portal como fonte cadastral primária e assegurar sincronização automática e periódica dos demais sistemas institucionais do ONS.",
-          "resposta": "O Portal já é o canal corporativo de gestão cadastral e referência para outros processos de relacionamento. Mecanismos de sincronização, replicação e integração são aspectos tecnológicos e operacionais fora do objeto do submódulo.",
+          "proposta": "Novo subitem no item 2.1.\n\n“h) Garantir a unicidade das informações cadastrais dos representantes dos agentes em todos os sistemas e plataformas institucionais do ONS, assegurando que o Portal de Relacionamento seja a fonte de dados primária e que eventuais outros sistemas operacionais referenciem ou repliquem, de forma automática e periódica, as informações nele registradas.”",
+          "resposta": "A contribuição não será acolhida, pois o Portal de Relacionamento já é o canal corporativo de gestão das informações cadastrais dos representantes e serve de referência para os demais processos de relacionamento. A definição de mecanismos de sincronização, replicação e integração entre sistemas constitui aspecto tecnológico e operacional, não sendo objeto do Submódulo 1.4",
           "status": "out",
-          "fundamento": "A classificação oficial não é de acolhimento; a obrigação específica de sincronização não foi incorporada.",
-          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 16 (linha 18); Carta, § 6; REN 1.169/2026, Anexo II, item 2.1."
+          "referencia": "RAC CP 013/2026, Anexo I, linha 18 · K18, M18 e N18",
+          "numeroRac": 16,
+          "classificacao": "Fora do escopo"
         },
         {
           "item": "RAC 17 | Prazo de cinco dias úteis (Operacional, item 2.1, alínea c proposta)",
-          "proposta": "Fixar prazo máximo de cinco dias úteis após confirmação da atualização no Portal para utilização dos dados nas comunicações oficiais do ONS.",
-          "resposta": "A definição das fontes de comunicações oficiais envolve processos mais amplos, não sendo objeto da revisão de gestão cadastral.",
+          "proposta": "Novo subitem no item 2.1.\n\n“c) O ONS deverá garantir que as atualizações cadastrais confirmadas no Portal de Relacionamento passem a ser utilizadas no endereçamento de correspondências e comunicações oficiais no prazo máximo de 5 (cinco) dias úteis após a confirmação da atualização.”",
+          "resposta": "A proposta extrapola o escopo do Submódulo 1.4, que trata da gestão cadastral no Portal de Relacionamento. A definição das fontes utilizadas para comunicações oficiais do ONS envolve processos institucionais, operacionais e regulatórios mais amplos, não sendo objeto desta revisão",
           "status": "out",
-          "fundamento": "Não foi instituído o prazo de cinco dias úteis na redação aprovada.",
-          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 17 (linha 19); Carta, § 7; REN 1.169/2026, Anexo III, item 2.1."
+          "referencia": "RAC CP 013/2026, Anexo I, linha 19 · K19, M19 e N19",
+          "numeroRac": 17,
+          "classificacao": "Fora do escopo"
         },
         {
           "item": "RAC 18 | Confirmação de recebimento e reenvio (Operacional)",
-          "proposta": "Instituir confirmação de recebimento das correspondências e procedimento formal de reenvio, utilizando os dados cadastrais oficiais do Portal.",
-          "resposta": "A proposta extrapola o objetivo do Submódulo 1.4, voltado às responsabilidades e procedimentos de gestão cadastral dos representantes.",
+          "proposta": "8. Sugere-se ainda que o Submódulo 1.4 — Operacional preveja mecanismo de confirmação de recebimento das correspondências enviadas pelo ONS, bem como procedimento formal de reenvio quando o recebimento não for confirmado em prazo razoável, utilizando obrigatoriamente os dados cadastrais oficiais registrados no Portal de Relacionamento. Tal medida contribuiria para ampliar a rastreabilidade das comunicações institucionais e reforçar a confiabilidade do relacionamento operacional entre o ONS e os agentes.",
+          "resposta": "A proposta extrapola o escopo do Submódulo 1.4, cujo objetivo é definir responsabilidades e procedimentos para gestão cadastral dos representantes.",
           "status": "out",
-          "fundamento": "Não foi incluído o mecanismo específico de confirmação e reenvio.",
-          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 18 (linha 20); Carta, § 8; REN 1.169/2026, Anexo III."
+          "referencia": "RAC CP 013/2026, Anexo I, linha 20 · L20, M20 e N20",
+          "numeroRac": 18,
+          "classificacao": "Fora do escopo"
         },
         {
           "item": "RAC 19 | Grupos econômicos e múltiplos empreendimentos (genérica)",
-          "proposta": "Permitir a vinculação clara entre representantes, pessoas jurídicas e ativos de um mesmo grupo econômico, mantendo a individualização das responsabilidades.",
-          "resposta": "O Portal não realiza atualmente segmentação por grupos econômicos; a funcionalidade sistêmica não está contemplada no Submódulo 1.4. A sugestão será registrada para avaliação em futuras evoluções da plataforma.",
+          "proposta": "9. Por fim, a Diamante sugere que a versão final do Submódulo 1.4 contemple tratamento adequado para grupos econômicos com múltiplas sociedades e empreendimentos, permitindo a vinculação clara entre representantes, pessoas jurídicas e ativos, sem prejuízo da individualização das responsabilidades de cada agente. Esse ajuste pode facilitar a governança cadastral e tornar o modelo mais aderente à estrutura societária frequentemente observada no setor elétrico.",
+          "resposta": "A contribuição não será acolhida, por tratar de funcionalidade sistêmica não contemplada no escopo do Submódulo 1.4, que se limita à gestão cadastral de agentes e representantes. O Portal de Relacionamento não realiza atualmente segmentação por grupos econômicos. A sugestão será registrada para avaliação em futuras evoluções da plataforma.",
           "status": "rejected",
-          "fundamento": "A ANEEL classificou expressamente como não aceita, embora tenha previsto registro da sugestão para avaliação futura. Não houve compromisso de implementação.",
-          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 19 (linha 21); Carta, § 9."
+          "referencia": "RAC CP 013/2026, Anexo I, linha 21 · L21, M21 e N21",
+          "numeroRac": 19,
+          "classificacao": "Não aceita"
         },
         {
           "item": "RAC 20 | Canal único e oficial (genérica)",
-          "proposta": "Reconhecer expressamente o Portal do ONS como canal único e oficial para cadastro e endereçamento das comunicações institucionais aos agentes.",
-          "resposta": "A definição das fontes utilizadas nas comunicações oficiais do ONS envolve processos institucionais, operacionais e regulatórios mais amplos, fora do escopo da revisão.",
+          "proposta": "10. Diante do exposto, a Diamante reitera seu apoio à criação do Submódulo 1.4 e propõe o aperfeiçoamento da minuta para que o Portal de Relacionamento do ONS seja reconhecido, de forma expressa, como canal único e oficial para cadastro e endereçamento das comunicações institucionais aos agentes. Com isso, a regulação passará a assegurar não apenas a obrigação dos agentes de manter dados corretos e atualizados, mas também a obrigação correlata de o ONS utilizá-los como referência oficial, reforçando a coerência e a efetividade do modelo proposto.",
+          "resposta": "A proposta extrapola o escopo do Submódulo 1.4, que trata da gestão cadastral no Portal de Relacionamento. A definição das fontes utilizadas para comunicações oficiais do ONS envolve processos institucionais, operacionais e regulatórios mais amplos, não sendo objeto desta revisão",
           "status": "out",
-          "fundamento": "A regra aprovada disciplina cadastro e manutenção dos mecanismos de comunicação, mas não determina exclusividade de endereçamento.",
-          "referencia": "RAC CP 013/2026, Anexo I, aba Contribuições CP 013-2026, nº 20 (linha 22); Carta, § 10; REN 1.169/2026, Anexo III, item 3(d)."
+          "referencia": "RAC CP 013/2026, Anexo I, linha 22 · L22, M22 e N22",
+          "numeroRac": 20,
+          "classificacao": "Fora do escopo"
         }
-      ]
+      ],
+      "agente": "Diamante Geração de Energia LTDA",
+      "fonteAnalise": "RAC"
     }
   ]
 }
