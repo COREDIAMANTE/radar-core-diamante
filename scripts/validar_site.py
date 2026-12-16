@@ -10,7 +10,10 @@ import ast
 import shutil
 import subprocess
 
+from integridade import conferir_rac, conferir_documentos, https
+
 ROOT = Path(__file__).resolve().parents[1]
+
 PAGES = [ROOT / "index.html", ROOT / "atos.html", ROOT / "contribuicoes.html", ROOT / "assets/horizonte.html", *sorted((ROOT / "edicoes").glob("*.html"))]
 ERRORS = []
 WARNINGS = []
@@ -73,7 +76,10 @@ for page in PAGES:
     if "<html" not in html.lower() or "</html>" not in html.lower():
         ERRORS.append(f"{page.name}: estrutura HTML incompleta")
     for tag, raw in parser.links:
-        if raw.startswith(("#", "mailto:", "tel:", "data:", "javascript:")):
+        if raw.strip().lower().startswith("javascript:"):
+            ERRORS.append(f"{page.name}: link executável")
+            continue
+        if raw.startswith(("#", "mailto:", "tel:", "data:")):
             if raw.startswith("#") and raw[1:] and unquote(raw[1:]) not in parser.ids:
                 WARNINGS.append(f"{page.relative_to(ROOT)}: âncora inexistente {raw}")
             continue
@@ -158,6 +164,15 @@ for data in (ROOT / "dados").glob("*.json"):
                     raise ValueError("Proveniência de fonte inválida")
                 if event["validacao"] == "fonte_secundaria" and not event.get("nota"):
                     raise ValueError("Fonte secundária sem ressalva")
+                if event.get("situacao") not in (None, "prorrogado", "cancelado", "suspenso", "a_confirmar"):
+                    raise ValueError("Situação de evento inválida")
+                if event.get("situacao") and not event.get("nota"):
+                    raise ValueError("Alteração sem nota explicativa")
+                if event.get("situacao") in ("prorrogado", "a_confirmar"):
+                    if date.fromisoformat(event["data_aviso"]) >= date.fromisoformat(event["data"]):
+                        raise ValueError("Prorrogação sem data anterior válida")
+                    if event["situacao"] == "prorrogado" and event["validacao"] != "fonte_institucional":
+                        raise ValueError("Prorrogação sem confirmação institucional")
                 identity = (event["orgao"], event["titulo"], event["data"])
                 if event["id"] in seen_ids or identity in seen_events:
                     raise ValueError("Compromisso duplicado")
@@ -168,6 +183,11 @@ for data in (ROOT / "dados").glob("*.json"):
                         url = urlsplit(event[field])
                         if url.scheme != "https" or not url.netloc or url.username or url.password:
                             raise ValueError("Link de referência inválido")
+            dates = {event["data"] for event in parsed["eventos"]}
+            main_html = (ROOT / "index.html").read_text(encoding="utf-8")
+            for day in re.findall(r'horizonte\.html\?data=([0-9-]+)', main_html):
+                if day not in dates:
+                    raise ValueError(f"Atalho do Radar sem evento no Horizonte em {day}")
         if data.name == "contribuicoes.json":
             if parsed.get("versao") != 1 or not isinstance(parsed.get("consultas"), list):
                 raise ValueError("Base de contribuições inválida")
@@ -176,13 +196,8 @@ for data in (ROOT / "dados").glob("*.json"):
                 if not consulta.get("id") or consulta["id"] in ids or not consulta.get("consulta") or not consulta.get("titulo"):
                     raise ValueError("Consulta inválida ou duplicada")
                 ids.add(consulta["id"])
-                itens = set()
-                for proposta in consulta["propostas"]:
-                    if proposta.get("status") not in {"accepted", "partial", "rejected", "out", "pending"}:
-                        raise ValueError("Classificação de contribuição inválida")
-                    if not all(proposta.get(k) for k in ("item", "proposta", "resposta", "fundamento", "referencia")) or proposta["item"] in itens:
-                        raise ValueError("Contribuição incompleta ou duplicada")
-                    itens.add(proposta["item"])
+                conferir_rac(consulta)
+                conferir_documentos(consulta, ROOT)
         if data.name == "atos-aneel.json":
             if not isinstance(parsed.get("dias"), dict):
                 raise ValueError("Histórico sem mapa de datas")
@@ -196,9 +211,9 @@ for data in (ROOT / "dados").glob("*.json"):
                     raise ValueError(f"Data sem atos: {day}")
                 for act in acts:
                     url = act.get("url", "")
-                    if not act.get("titulo") or not act.get("resumo") or urlsplit(url).scheme != "https" or not urlsplit(url).netloc:
+                    if not act.get("titulo") or not act.get("resumo") or not https(url) or ("fonte_complementar" in act and not https(act["fonte_complementar"])):
                         raise ValueError(f"Ato sem título, resumo ou fonte HTTPS: {day}")
-                    identity = (day, act["titulo"].strip(), url)
+                    identity = (" ".join(act["titulo"].casefold().split()), url.split("#")[0])
                     if identity in seen:
                         raise ValueError(f"Ato duplicado: {act['titulo']}")
                     seen.add(identity)

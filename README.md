@@ -16,7 +16,7 @@ Painel executivo de Comercialização e Regulação (CORE), com edição semanal
 Exibir somente edições oficiais existentes no repositório. A edição atual é sempre `index.html`; as anteriores ficam em `edicoes/`, com datas históricas preservadas. Não criar edições TESTE, datas fictícias ou links inexistentes. Nas páginas históricas, o link de retorno à edição atual não deve exibir uma data antiga; cada edição arquivada deve apontar para o seu arquivo específico e identificar apenas a página visualizada. O botão de atos abre `atos.html`. O visual das edições usa `assets/core-theme.css`, sem substituir os fatos publicados em cada data.
 
 ## Verificação e publicação
-A cada push na `main`, `.github/workflows/pages.yml` executa `scripts/validar_site.py` antes de publicar. A validação confere HTML básico, IDs, links internos (inclusive URLs absolutas do próprio Pages), menu de edições, CSS compartilhado, JSON local e consistência do histórico de atos. O pacote do GitHub Pages inclui apenas `index.html`, `atos.html`, `assets/`, `edicoes/` e `dados/`; scripts, documentação e workflows ficam fora do site público. A publicação também executa análise de sintaxe Python/JavaScript e testes locais de regressão dos indicadores e da triagem. A validação não substitui checagem de fontes, acessibilidade, links externos nem conferência visual após o deploy.
+A cada push na `main`, `.github/workflows/pages.yml` executa `scripts/validar_site.py` antes de publicar. A validação confere HTML básico, IDs, links internos (inclusive URLs absolutas do próprio Pages), menu de edições, CSS compartilhado, JSON local e consistência do histórico de atos. O pacote do GitHub Pages inclui apenas `index.html`, `atos.html`, `contribuicoes.html`, `assets/`, `edicoes/` e `dados/`; scripts, documentação e workflows ficam fora do site público. A publicação também executa análise de sintaxe Python/JavaScript e testes locais de regressão dos indicadores e da triagem. A validação não substitui checagem de fontes, acessibilidade, links externos nem conferência visual após o deploy.
 
 ## Atualizações futuras
 Consultar primeiro o cadastro canônico, validar fontes e indicadores, preservar as evidências e registrar pendências. Arquivar a edição anterior antes de substituir o `index.html`. Verificar o deploy e o HTML público antes de declarar publicação concluída. Para novas edições, respeitar a política editorial vigente e atualizar conscientemente a lista de edições visíveis.
@@ -33,3 +33,17 @@ Consultar primeiro o cadastro canônico, validar fontes e indicadores, preservar
 
 ## Revisão de manutenção
 O manifesto `assets/radar-revision.json` é gerado na publicação e validado contra o HTML. A edição vigente consulta esse arquivo pequeno em vez de baixar novamente a página inteira. A navegação inclui a revisão editorial. O cadastro de fontes é validado contra IDs duplicados e referências órfãs.
+
+## Conferência antes de publicar
+
+Execute em uma cópia de trabalho descartável, como no Pages. A primeira etapa gera os menus e a capa em arquivos locais. Confira o resultado da segunda etapa antes de publicar.
+
+```sh
+python3 scripts/sincronizar_edicoes.py
+python3 scripts/validar_site.py
+```
+
+- Use `?view=radar#capa`, `?view=radar#monitor`, `contribuicoes.html#aneel-030-2026` ou `assets/horizonte.html?data=AAAA-MM-DD`. Em `atos.html?data=AAAA-MM-DD`, uma data sem registros não deve abrir outro dia. A pesquisa de atos percorre o histórico inteiro.
+- Para registrar resultado, confira o agente e a linha na tabela oficial. Preencha `fonteAnalise` com RAC, `agente` conforme a tabela e, por item, `numeroRac`, `classificacao`, `status`, `proposta`, `resposta` (inclui a fundamentação) e `referencia` com página ou linha. Sem confirmação use `pending` e omita a classificação. A conferência automática detecta inconsistências internas. A leitura da tabela oficial continua indispensável.
+- No Horizonte, use `situacao` opcional com `cancelado`, `suspenso`, `prorrogado` ou `a_confirmar` e explique a alteração em `nota`. Para prorrogações, informe `data_aviso` original e a nova `data`. Reserve `prorrogado` para confirmação institucional.
+- O repositório e os dados no Pages são públicos. Não inclua cartas internas, credenciais, dados pessoais ou documentos restritos. Os fluxos diário e semanal permanecem separados.
