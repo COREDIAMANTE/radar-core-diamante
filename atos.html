@@ -65,12 +65,13 @@ label{color:#e5a767}
  let dias={},records=[];
  function update(){
   const query=normalize(busca.value.trim());
-  if(!query){if(!select.value)select.selectedIndex=0;render(select.value);return}
+  if(!query){if(!select.value){area.replaceChildren();estado.textContent='Nenhum registro para a data solicitada. Selecione outra data.';return}render(select.value);return}
   const terms=query.split(/\s+/);
   const hits=records.filter(r=>terms.every(t=>r.text.includes(t)));
   area.replaceChildren();
   estado.textContent=hits.length+' resultado(s) em todas as datas';
   for(const {day,ato} of hits)cardFor(day,ato);
+  if(!hits.length)area.append(node('p','status','Nenhum ato corresponde à busca. Tente outro termo.'));
  }
  busca.addEventListener('input',update);
 
@@ -91,7 +92,7 @@ label{color:#e5a767}
    area.append(card);
  }
  async function load(){
-  select.disabled=true;area.replaceChildren();estado.textContent='Consultando o histórico...';cobertura.hidden=true;
+  select.disabled=busca.disabled=true;area.replaceChildren();estado.textContent='Consultando o histórico...';cobertura.hidden=true;
   const controller=typeof AbortController==='function'?new AbortController():null;
   const timer=controller?setTimeout(()=>controller.abort(),12000):null;
   try{
@@ -111,7 +112,7 @@ label{color:#e5a767}
    if(!dates.length){estado.textContent='Nenhum ato cadastrado.';select.append(node('option','','Sem registros'));return}
    for(const d of dates){const opt=node('option','',formatDate(d));opt.value=d;select.append(opt)}
    records=dates.flatMap(day=>dias[day].atos.map(ato=>({day,ato,
-    text:normalize([formatDate(day),ato.titulo,ato.resumo,...(ato.ativos||[])].join(' '))})));
+    text:normalize([formatDate(day),ato.titulo,ato.resumo,...(Array.isArray(ato.ativos)?ato.ativos:[])].join(' '))})));
    const wanted=new URLSearchParams(location.search).get('data');
    select.disabled=busca.disabled=false;
    if(wanted&&!dates.includes(wanted)){
