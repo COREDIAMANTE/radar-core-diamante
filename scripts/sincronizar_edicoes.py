@@ -99,10 +99,10 @@ def sync(root=ROOT):
     if revision:
         manifest = root / "assets" / "radar-revision.json"
         manifest.write_text(json.dumps({"revision": revision.group(0)}) + "\n", encoding="utf-8")
-    from gerar_banco_de_dados import generate
-    generate(root)
     print(f"Seletor sincronizado: {len(pages)} edições em cada página regular.")
 
 
 if __name__ == "__main__":
+    from gerar_banco_de_dados import generate
     sync()
+    generate(ROOT)
