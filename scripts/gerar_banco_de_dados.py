@@ -78,9 +78,9 @@ def generate(root=ROOT):
             return
         if p.scheme != "https" or not p.hostname or p.username or p.password or any(ch.isspace() for ch in p.netloc) or chr(92) in url:
             return
-        url = urlunsplit((p.scheme, p.netloc, quote(p.path, safe="/%:@!        if p.scheme != "https" or not p.hostname or p.username or p.password:
-            return
-'()*+,;=-._~"), quote(p.query, safe="%/?&=:+,;@!        local = p.hostname == "corediamante.github.io" and p.path.startswith("/radar-core-diamante/")
+        url = urlunsplit((p.scheme, p.netloc, quote(p.path, safe="/%:@!$&'()*+,;=-._~"), quote(p.query, safe="%/?&=:+,;@!$'()*-._~"), quote(p.fragment, safe="%/?&=:+,;@!$'()*-._~")))
+        p = urlsplit(url)
+        local = p.hostname == "corediamante.github.io" and p.path.startswith("/radar-core-diamante/")
         match = FORMATS.search(unquote(p.path))
         fmt = match.group(1).upper() if match else "LINK"
         if local:
