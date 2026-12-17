@@ -44,6 +44,11 @@ def normalize_shell(html, current, shell):
         html, count = BRAND.subn(lambda _: BRAND_HTML, html, count=1)
         if count != 1:
             raise ValueError("Identidade visual do cabeçalho ausente")
+    # Assinatura institucional NEXUS preservada nas próximas edições.
+    if 'class="core-nexus-brand"' not in html:
+        html, count = re.subn(r'<img\b[^>]*class="core-header-logo"[^>]*>', lambda m: m[0] + '<span class="core-nexus-brand"><span class="core-nexus-name">NEXUS</span><span class="core-nexus-subtitle">Plataforma Integrada de Inteligência Regulatória</span></span>', html, count=1)
+        if count != 1:
+            raise ValueError("Logo CORE ausente para assinatura NEXUS")
     if current:
         html = ATOS_HEADER.sub("", html)
         html, count = re.subn(r"(</nav></details>)", lambda m: m[0] + ATOS_HTML, html, count=1)

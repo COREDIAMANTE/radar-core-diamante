@@ -40,3 +40,14 @@ html body:has(>#core-module-nav) .layout main section[id]{overflow-wrap:anywhere
 
 /* Leilões permanece apenas como edição especial, fora da navegação global. */
 #core-module-nav .core-module-link[data-module="2"]{display:none!important}
+
+/* Assinatura institucional CORE | NEXUS */
+header .core-header-brand{display:flex;align-items:center;gap:clamp(10px,1.5vw,20px);min-width:0;max-width:100%;flex-shrink:1;text-decoration:none!important}
+header .core-header-logo{flex-shrink:0}
+header .core-nexus-brand{display:flex;flex-direction:column;justify-content:center;min-width:0;gap:4px;border-left:1px solid #d78b43;padding-left:clamp(12px,1.6vw,20px);color:#fff}
+header .core-nexus-name{display:block;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(19px,2.5vw,29px);font-weight:750;line-height:1.02;letter-spacing:.15em;color:#f0a45c}
+header .core-nexus-subtitle{display:block;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(9px,1.15vw,12px);font-weight:500;line-height:1.35;color:#dbe8f4;letter-spacing:.015em;max-width:340px}
+header.core-nexus-light .core-nexus-name{color:#a65c21}
+header.core-nexus-light .core-nexus-subtitle{color:#34536e}
+@media(max-width:620px){header .core-nexus-name{font-size:19px;letter-spacing:.11em}header .core-nexus-subtitle{font-size:10px;max-width:185px}header .core-header-brand{gap:10px}header .core-nexus-brand{padding-left:12px}}
+@media(max-width:370px){header .core-header-logo{max-width:69px;height:auto!important}header .core-nexus-subtitle{font-size:9px}}
