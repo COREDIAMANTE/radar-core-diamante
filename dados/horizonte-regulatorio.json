@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16",
+  "atualizado_em": "2026-12-17",
   "eventos": [
     {
       "data": "2026-12-14",
@@ -71,6 +71,16 @@
       "nota": "Acompanhamento indireto; confirmar prazo no portal ANEEL."
     },
     {
+      "data": "2027-01-04",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Início do cadastramento",
+      "url": "https://epe.gov.br/pt/imprensa/noticias/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1-temporada-de-acesso-de-2027",
+      "id": "ons-temporada-acesso-2027-1-inicio",
+      "validacao": "fonte_institucional",
+      "nota": "Abertura da janela de cadastramento no SGAcesso, de 04 a 18/01/2027."
+    },
+    {
       "data": "2027-01-11",
       "orgao": "MME",
       "tipo": "Consulta pública",
@@ -78,6 +88,16 @@
       "url": "https://brasilparticipativo.presidencia.gov.br/processes/cpmme243",
       "id": "mme-cp-243-2026",
       "validacao": "fonte_institucional"
+    },
+    {
+      "data": "2027-01-18",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Prazo final de cadastramento",
+      "url": "https://epe.gov.br/pt/imprensa/noticias/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1-temporada-de-acesso-de-2027",
+      "id": "ons-temporada-acesso-2027-1-fim",
+      "validacao": "fonte_institucional",
+      "nota": "Último dia da janela de cadastramento no SGAcesso."
     },
     {
       "id": "aneel-cp-048-2026",
