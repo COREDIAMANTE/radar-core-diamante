@@ -14,7 +14,7 @@ from integridade import conferir_rac, conferir_documentos, https
 
 ROOT = Path(__file__).resolve().parents[1]
 
-PAGES = [ROOT / "index.html", ROOT / "atos.html", ROOT / "contribuicoes.html", ROOT / "assets/horizonte.html", *sorted((ROOT / "edicoes").glob("*.html"))]
+PAGES = [ROOT / "index.html", ROOT / "atos.html", ROOT / "contribuicoes.html", ROOT / "assets/horizonte.html", ROOT / "assets/banco-de-dados.html", *sorted((ROOT / "edicoes").glob("*.html"))]
 ERRORS = []
 WARNINGS = []
 REGULAR_EDITIONS = sorted((p for p in (ROOT / "edicoes").glob("*.html") if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.html", p.name)), reverse=True)
@@ -107,11 +107,11 @@ for page in PAGES:
             if section not in {"capa", "atos"} and re.search(r'class="[^"]*core-(?:critical|relevant)(?:-icon)?\b', body):
                 ERRORS.append(f"index.html: ícone de prioridade fora da capa e dos atos ({section})")
         module_nav = re.search(r'<!-- CORE MODULE NAV -->.*?<!-- /CORE MODULE NAV -->', html, re.S)
-        if not module_nav or module_nav.group(0).count('class="core-module-link"') != 4:
-            ERRORS.append("index.html: navegação deve conter quatro módulos")
+        if not module_nav or module_nav.group(0).count('class="core-module-link"') != 5:
+            ERRORS.append("index.html: navegação deve conter cinco módulos")
         if 'id="core-portal"' in html or 'core-portal-mode' in html:
             ERRORS.append("index.html: capa antiga não deve reaparecer")
-        if module_nav and not all(x in module_nav.group(0) for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "contribuicoes.html")):
+        if module_nav and not all(x in module_nav.group(0) for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "contribuicoes.html", "assets/banco-de-dados.html")):
             ERRORS.append("index.html: destino de módulo ausente")
         if 'class="btn core-home-link"' in html:
             ERRORS.append("index.html: botão redundante de retorno ao Radar")
@@ -135,6 +135,19 @@ for page in PAGES:
             destinations = [urlsplit(url).path for url in re.findall(r'<a href="([^"]+)"', menu.group(1))]
             if destinations != EXPECTED_MENU:
                 ERRORS.append(f"{page.name}: menu incompleto, duplicado ou fora da ordem cronológica")
+
+# A geração do acervo deve preceder a validação e a publicação.
+try:
+    library = json.loads((ROOT / "dados" / "banco-de-dados.json").read_text(encoding="utf-8"))
+    if library.get("versao") != 1 or not isinstance(library.get("documentos"), list) or not library["documentos"]:
+        raise ValueError("Acervo ausente ou inválido")
+    seen_urls = set()
+    for doc in library["documentos"]:
+        if not doc.get("titulo") or not https(doc["url"]) or doc["url"] in seen_urls or doc["categoria"] not in library["categorias"]:
+            raise ValueError("Documento inválido ou duplicado")
+        seen_urls.add(doc["url"])
+except (OSError, ValueError, KeyError) as exc:
+    ERRORS.append(f"Banco de Dados inválido: {exc}")
 
 for data in (ROOT / "dados").glob("*.json"):
     try:
