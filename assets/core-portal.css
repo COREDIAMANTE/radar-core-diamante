@@ -88,3 +88,6 @@ html.core-portal-mode #core-portal{padding-top:clamp(65px,9vh,100px)}
  #core-portal .cp-arrow{right:13px;top:50%;bottom:auto;transform:translateY(-50%)}
  #core-portal .cp-card :is(strong,small){padding:0}
 }
+
+/* Edição especial de leilões não é um módulo do portal. */
+#core-portal .cp-card.cp-auction,#core-portal .cp-card[href*="especial-leiloes.html"]{display:none!important}
