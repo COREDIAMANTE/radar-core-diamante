@@ -18,7 +18,7 @@ REGULAR = re.compile(r"\d{4}-\d{2}-\d{2}\.html\Z")
 # a partir do componente canônico, inclusive quando uma edição nova é gerada.
 PORTAL_BODY = re.compile(r'<!-- CORE PORTAL:[\s\S]*?</nav></div>\s*')
 PORTAL_HEAD = re.compile(r'<link rel="stylesheet" href="[^"]*core-portal\.css(?:\?[^"]*)?">\s*<script>[\s\S]*?</script>\s*')
-HOME = '<a class="btn core-home-link" href="' + BASE + '" style="text-decoration:none;white-space:nowrap;display:inline-flex">← Início</a>'
+HOME_LINK = re.compile(r'<a\b[^>]*class="[^"]*\bcore-home-link\b[^"]*"[^>]*>.*?</a>', re.S)
 ATOS_HEADER = re.compile(r'<a\b[^>]*href="[^"]*atos\.html"[^>]*>\s*Atos do dia\s*</a>', re.I)
 ATOS_HTML = '<a class="btn core-atos-link" href="' + BASE + 'atos.html" style="text-decoration:none;white-space:nowrap">Atos do dia</a>'
 
@@ -38,10 +38,8 @@ def normalize_shell(html, current, shell):
         raise ValueError("Edição sem head/body")
     html = html.replace("</head>", shell["head"] + "\n</head>", 1)
     html = re.sub(r"<body\b[^>]*>", lambda m: m[0] + "\n" + shell["body"] + "\n", html, count=1)
-    if 'core-home-link' not in html:
-        html, count = re.subn(r'<div class="actions">', lambda m: m[0] + HOME, html, count=1)
-        if count != 1:
-            raise ValueError("Cabeçalho de navegação ausente")
+    # O menu lateral é a navegação principal; não recriar o botão de retorno.
+    html = HOME_LINK.sub("", html)
     if 'class="core-header-brand"' not in html:
         html, count = BRAND.subn(lambda _: BRAND_HTML, html, count=1)
         if count != 1:

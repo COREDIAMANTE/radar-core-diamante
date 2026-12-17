@@ -113,13 +113,16 @@ for page in PAGES:
             ERRORS.append("index.html: capa antiga não deve reaparecer")
         if module_nav and not all(x in module_nav.group(0) for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "contribuicoes.html")):
             ERRORS.append("index.html: destino de módulo ausente")
-        if 'core-home-link' not in html:
-            ERRORS.append("index.html: retorno ao Radar ausente")
+        if 'class="btn core-home-link"' in html:
+            ERRORS.append("index.html: botão redundante de retorno ao Radar")
         if len(re.findall(r'<article class="highlight\b', html)) != 2:
             ERRORS.append("index.html: a capa deve ter exatamente dois destaques")
     for nav in re.findall(r'<!-- CORE MODULE NAV -->.*?<!-- /CORE MODULE NAV -->', html, re.S):
         if 'especial-leiloes.html' in nav or 'data-module="2"' in nav:
             ERRORS.append(f"{page.name}: Leilões não pode reaparecer na navegação global")
+    for header in re.findall(r'<header\b[^>]*>.*?</header>', html, re.S | re.I):
+        if re.search(r'<a\b[^>]*class="[^"]*\b(?:core-home-link|radar-return)\b[^"]*"', header, re.I) or re.search(r'>\s*(?:←\s*(?:Início|Radar)|Voltar ao Radar CORE)\s*</a>', header, re.I):
+            ERRORS.append(f"{page.name}: botão de retorno redundante no cabeçalho")
     if page.name == "index.html" or page in REGULAR_EDITIONS:
         menu = re.search(r'<nav class="edition-menu"[^>]*>(.*?)</nav>', html, re.S)
         if not menu:
