@@ -41,13 +41,18 @@ html body:has(>#core-module-nav) .layout main section[id]{overflow-wrap:anywhere
 /* Leilões permanece apenas como edição especial, fora da navegação global. */
 #core-module-nav .core-module-link[data-module="2"]{display:none!important}
 
-/* Assinatura institucional CORE | NEXUS */
-header .core-header-brand{display:flex;align-items:center;gap:clamp(10px,1.5vw,20px);min-width:0;max-width:100%;flex-shrink:1;text-decoration:none!important}
-header .core-header-logo{flex-shrink:0}
-header .core-nexus-brand{display:flex;flex-direction:column;justify-content:center;min-width:0;gap:4px;border-left:1px solid #d78b43;padding-left:clamp(12px,1.6vw,20px);color:#fff}
-header .core-nexus-name{display:block;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(19px,2.5vw,29px);font-weight:750;line-height:1.02;letter-spacing:.15em;color:#f0a45c}
-header .core-nexus-subtitle{display:block;font-family:Inter,"Segoe UI",Arial,sans-serif;font-size:clamp(9px,1.15vw,12px);font-weight:500;line-height:1.35;color:#dbe8f4;letter-spacing:.015em;max-width:340px}
-header.core-nexus-light .core-nexus-name{color:#a65c21}
-header.core-nexus-light .core-nexus-subtitle{color:#34536e}
-@media(max-width:620px){header .core-nexus-name{font-size:19px;letter-spacing:.11em}header .core-nexus-subtitle{font-size:10px;max-width:185px}header .core-header-brand{gap:10px}header .core-nexus-brand{padding-left:12px}}
-@media(max-width:370px){header .core-header-logo{max-width:69px;height:auto!important}header .core-nexus-subtitle{font-size:9px}}
+/* Cabeçalho institucional único: CORE NEXUS */
+html body:has(>#core-module-nav)>header{position:sticky!important;top:0!important;z-index:20!important;display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:nowrap!important;box-sizing:border-box!important;width:100%!important;max-width:100%!important;min-width:0!important;height:60px!important;min-height:60px!important;padding:5px 24px!important;gap:12px!important;background:#102a44!important;color:#fff!important;border:0!important;box-shadow:0 1px 0 #ffffff14!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+html body:has(>#core-module-nav)>header>.top{display:flex!important;align-items:center!important;justify-content:space-between!important;width:100%!important;min-width:0!important;gap:12px!important;flex-wrap:nowrap!important;margin:0!important;padding:0!important}
+html body:has(>#core-module-nav)>header .core-header-brand{display:flex!important;align-items:center!important;gap:12px!important;min-width:0!important;max-width:100%;flex-shrink:1;margin:0!important;padding:0!important;text-decoration:none!important}
+html body:has(>#core-module-nav)>header .core-header-logo{display:block!important;width:auto!important;height:42px!important;max-width:68px!important;object-fit:contain!important;flex-shrink:0!important;filter:none!important;margin:0!important;padding:0!important;background:transparent!important}
+html body:has(>#core-module-nav)>header .core-nexus-brand{display:flex!important;flex-direction:column!important;justify-content:center!important;min-width:0!important;gap:3px!important;border:0!important;padding:0!important;margin:0!important;color:#fff!important}
+html body:has(>#core-module-nav)>header .core-nexus-name{display:block!important;font-family:Inter,"Segoe UI",Arial,sans-serif!important;font-size:19px!important;font-weight:750!important;line-height:1!important;letter-spacing:.13em!important;color:#f0a45c!important}
+html body:has(>#core-module-nav)>header .core-nexus-subtitle{display:block!important;font-family:Inter,"Segoe UI",Arial,sans-serif!important;font-size:10px!important;font-weight:500!important;line-height:1.3!important;color:#dbe8f4!important;letter-spacing:.005em!important;max-width:320px!important}
+html body:has(>#core-module-nav)>header .actions{display:flex!important;align-items:center!important;gap:6px!important;flex-shrink:0!important;min-width:0!important;max-width:100%!important}
+html body:has(>#core-module-nav)>header .actions>.btn,html body:has(>#core-module-nav)>header .actions>.edition-picker>summary{box-sizing:border-box!important;min-height:30px!important;padding:6px 9px!important;border:1px solid #ffffff24!important;border-radius:6px!important;background:#ffffff0a!important;color:#e8f0f7!important;font:600 11px/1.25 Inter,"Segoe UI",Arial,sans-serif!important;box-shadow:none!important;white-space:nowrap!important}
+html body:has(>#core-module-nav)>header .actions>.btn:hover,html body:has(>#core-module-nav)>header .actions>.edition-picker>summary:hover{background:#ffffff13!important;border-color:#ffffff45!important}
+html body:has(>#core-module-nav)>header .actions>.use{display:none!important}
+@media(max-width:760px){html body:has(>#core-module-nav)>header{padding:5px 12px!important;gap:8px!important}html body:has(>#core-module-nav)>header .core-header-brand{gap:8px!important}html body:has(>#core-module-nav)>header .core-header-logo{height:36px!important;max-width:57px!important}html body:has(>#core-module-nav)>header .core-nexus-name{font-size:16px!important}html body:has(>#core-module-nav)>header .core-nexus-subtitle{font-size:9px!important;max-width:220px!important}}
+@media(max-width:620px){html body:has(>#core-module-nav)>header:has(>.actions){height:auto!important;min-height:60px!important;flex-wrap:wrap!important}html body:has(>#core-module-nav)>header .actions{flex-wrap:wrap!important;justify-content:flex-start!important}}
+@media print{html body:has(>#core-module-nav)>header{display:none!important}}
