@@ -37,3 +37,6 @@ html body:has(>#core-module-nav) .layout main section[id]{overflow-wrap:anywhere
 @media(max-width:1000px){html body:has(>#core-module-nav) .layout .decision{grid-template-columns:minmax(0,1fr)!important}}
 @media(max-width:760px){:root{--core-rail:52px;--core-rail-open:260px}html body:has(>#core-module-nav)>.layout{padding:16px 12px 40px!important}html body:has(>#core-module-nav) .layout :is(.highlights,.market-grid,.market-bottom,.monitor-grid,.processes,.metrics,.tech-inner){grid-template-columns:minmax(0,1fr)!important}html body:has(>#core-module-nav) .hz-layout{grid-template-columns:minmax(0,1fr)!important}#core-module-nav .core-module-toggle{min-height:60px}html body:has(>#core-module-nav) .hero-title{font-size:clamp(26px,5.5vw,40px)}}
 @media print{#core-module-nav{display:none!important}html body:has(>#core-module-nav){margin:0!important;padding:0!important;width:100%!important;max-width:100%!important}html body:has(>#core-module-nav)>.layout>.sidebar{display:none!important}}
+
+/* Leilões permanece apenas como edição especial, fora da navegação global. */
+#core-module-nav .core-module-link[data-module="2"]{display:none!important}
