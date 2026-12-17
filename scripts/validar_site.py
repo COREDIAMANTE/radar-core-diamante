@@ -107,16 +107,19 @@ for page in PAGES:
             if section not in {"capa", "atos"} and re.search(r'class="[^"]*core-(?:critical|relevant)(?:-icon)?\b', body):
                 ERRORS.append(f"index.html: ícone de prioridade fora da capa e dos atos ({section})")
         module_nav = re.search(r'<!-- CORE MODULE NAV -->.*?<!-- /CORE MODULE NAV -->', html, re.S)
-        if not module_nav or module_nav.group(0).count('class="core-module-link"') != 5:
-            ERRORS.append("index.html: navegação deve conter cinco módulos")
+        if not module_nav or module_nav.group(0).count('class="core-module-link"') != 4:
+            ERRORS.append("index.html: navegação deve conter quatro módulos")
         if 'id="core-portal"' in html or 'core-portal-mode' in html:
             ERRORS.append("index.html: capa antiga não deve reaparecer")
-        if module_nav and not all(x in module_nav.group(0) for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "especial-leiloes.html", "contribuicoes.html")):
+        if module_nav and not all(x in module_nav.group(0) for x in ("assets/horizonte.html", "atos.html", "?view=radar#capa", "contribuicoes.html")):
             ERRORS.append("index.html: destino de módulo ausente")
         if 'core-home-link' not in html:
             ERRORS.append("index.html: retorno ao Radar ausente")
         if len(re.findall(r'<article class="highlight\b', html)) != 2:
             ERRORS.append("index.html: a capa deve ter exatamente dois destaques")
+    for nav in re.findall(r'<!-- CORE MODULE NAV -->.*?<!-- /CORE MODULE NAV -->', html, re.S):
+        if 'especial-leiloes.html' in nav or 'data-module="2"' in nav:
+            ERRORS.append(f"{page.name}: Leilões não pode reaparecer na navegação global")
     if page.name == "index.html" or page in REGULAR_EDITIONS:
         menu = re.search(r'<nav class="edition-menu"[^>]*>(.*?)</nav>', html, re.S)
         if not menu:
