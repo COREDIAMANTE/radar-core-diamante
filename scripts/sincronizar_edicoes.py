@@ -103,6 +103,4 @@ def sync(root=ROOT):
 
 
 if __name__ == "__main__":
-    from gerar_banco_de_dados import generate
     sync()
-    generate(ROOT)
