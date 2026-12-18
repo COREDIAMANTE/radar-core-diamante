@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-17",
+  "atualizado_em": "2026-12-18",
   "eventos": [
     {
       "data": "2026-12-14",
@@ -78,7 +78,8 @@
       "url": "https://epe.gov.br/pt/imprensa/noticias/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1-temporada-de-acesso-de-2027",
       "id": "ons-temporada-acesso-2027-1-inicio",
       "validacao": "fonte_institucional",
-      "nota": "Abertura da janela de cadastramento no SGAcesso, de 04 a 18/01/2027."
+      "nota": "Abertura às 12h da janela de cadastramento no SGAcesso, de 04 a 18/01/2027. Horário conforme a Sistemática disponibilizada para consulta externa; sujeito à confirmação na versão final.",
+      "url_oficial": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Sistematica_TA-01-27%20-%20CE.pdf"
     },
     {
       "data": "2027-01-11",
@@ -97,7 +98,8 @@
       "url": "https://epe.gov.br/pt/imprensa/noticias/epe-e-ons-publicam-documentos-com-metodologia-criterios-e-instrucoes-para-a-1-temporada-de-acesso-de-2027",
       "id": "ons-temporada-acesso-2027-1-fim",
       "validacao": "fonte_institucional",
-      "nota": "Último dia da janela de cadastramento no SGAcesso."
+      "nota": "Encerramento às 18h da janela de cadastramento no SGAcesso. Horário conforme a Sistemática disponibilizada para consulta externa; sujeito à confirmação na versão final.",
+      "url_oficial": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Sistematica_TA-01-27%20-%20CE.pdf"
     },
     {
       "id": "aneel-cp-048-2026",
@@ -141,6 +143,26 @@
       "nota": "Prazo reproduzido do aviso do DOU; confirmar no portal ANEEL."
     },
     {
+      "data": "2027-02-02",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Resultado da admissão",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-admissao",
+      "validacao": "fonte_institucional",
+      "nota": "Data limite para divulgação da admissão dos cadastros pelo ONS."
+    },
+    {
+      "data": "2027-03-02",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Habilitação dos vencedores de leilão",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-habilitacao-vencedores",
+      "validacao": "fonte_institucional",
+      "nota": "Resultado da habilitação dos empreendimentos enquadrados na rota específica de vencedores de leilão."
+    },
+    {
       "data": "2027-03-03",
       "orgao": "ANEEL",
       "tipo": "Consulta pública",
@@ -148,6 +170,88 @@
       "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-abre-consulta-publica-para-tratar-das-regras-de-experimentacao-regulatoria-no-setor-eletrico",
       "id": "aneel-cp-047-2026",
       "validacao": "fonte_institucional"
+    },
+    {
+      "data": "2027-04-02",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Nota Técnica de Quantitativos",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-nt-quantitativos",
+      "validacao": "fonte_institucional",
+      "nota": "Divulgação dos quantitativos de capacidade remanescente do SIN para a rota regular."
+    },
+    {
+      "data": "2027-04-07",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Resultado inicial da habilitação (rota regular)",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-habilitacao-regular",
+      "validacao": "fonte_institucional",
+      "nota": "Prazo de divulgação do resultado da habilitação dos demais empreendimentos."
+    },
+    {
+      "data": "2027-04-12",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Abertura das manifestações pós-habilitação",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-manifestacoes-inicio",
+      "validacao": "fonte_institucional",
+      "nota": "Início às 00h. Período de 12 a 16/04 para manifestação sobre MUST mínimo, compartilhamento ou desistência. Horário conforme a Sistemática disponibilizada para consulta externa; sujeito à confirmação na versão final.",
+      "url_oficial": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Sistematica_TA-01-27%20-%20CE.pdf"
+    },
+    {
+      "data": "2027-04-16",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Prazo final das manifestações pós-habilitação",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-manifestacoes-fim",
+      "validacao": "fonte_institucional",
+      "nota": "Encerramento às 18h das manifestações. Horário conforme a Sistemática disponibilizada para consulta externa; sujeito à confirmação na versão final.",
+      "url_oficial": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Sistematica_TA-01-27%20-%20CE.pdf"
+    },
+    {
+      "data": "2027-04-26",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Classificação AD/PC",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-classificacao",
+      "validacao": "fonte_institucional",
+      "nota": "Limite para indicação de atendimento direto (AD) ou necessidade de processo competitivo (PC)."
+    },
+    {
+      "data": "2027-05-04",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Início do processo competitivo",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-processo-competitivo-inicio",
+      "validacao": "fonte_institucional",
+      "nota": "Janela prevista de 04 a 06/05, se aplicável."
+    },
+    {
+      "data": "2027-05-06",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Encerramento do processo competitivo",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Cronograma_TA%2001-2027.pdf",
+      "id": "ons-temporada-acesso-2027-1-processo-competitivo-fim",
+      "validacao": "fonte_institucional",
+      "nota": "Último dia previsto para a realização do processo competitivo, se aplicável."
+    },
+    {
+      "data": "2027-05-13",
+      "orgao": "ONS",
+      "tipo": "Obrigação",
+      "titulo": "1ª Temporada de Acesso 2027 | Prazo para opção de não reclassificação",
+      "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/Sistematica_TA-01-27%20-%20CE.pdf",
+      "id": "ons-temporada-acesso-2027-1-nao-reclassificacao",
+      "validacao": "fonte_institucional",
+      "nota": "Se aplicável, prazo para não participar de eventual reclassificação, conforme o Anexo II da Sistemática disponibilizada para consulta externa; confirmar na versão final."
     }
   ],
   "schema_version": 2
