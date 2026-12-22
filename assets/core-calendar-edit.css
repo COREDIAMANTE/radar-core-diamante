@@ -9,3 +9,13 @@
 
 /* Exclusão reversível de compromissos */
 .hz-danger{color:#f6aaa5!important;border-color:#a26868!important}.hz-danger:hover{background:#9c42452e!important}.hz-removed[hidden]{display:none!important}.hz-removed summary{cursor:pointer;font-weight:700;color:#eaf5ff}.hz-removed p{margin:8px 0}.hz-removed-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--portal-line)}.hz-removed-row strong,.hz-removed-row small{display:block;overflow-wrap:anywhere}.hz-calendar-message{font-size:12px;color:var(--portal-muted);margin:12px 0}.hz-calendar-message:empty{display:none}@media print{.hz-removed,.hz-calendar-message{display:none!important}}
+
+/* Áreas do calendário integrado: seleção múltipla e legenda cromática. */
+.hz-area-filters{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 16px;padding:12px 14px;border:1px solid var(--portal-line);border-radius:11px;background:rgba(188,218,240,.07)}
+.hz-area-label{font-size:12px;font-weight:650;color:var(--portal-muted);margin-right:6px}
+[data-area="regulacao"]{--area-color:#f2ae68}[data-area="comercializacao"]{--area-color:#8ed6ff}[data-area="planejamento"]{--area-color:#a1dfad}
+.hz-area-toggle{display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border:1px solid var(--portal-line);border-radius:8px;background:rgba(7,24,43,.2);color:var(--portal-muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer;transition:background .15s,border-color .15s}
+.hz-area-toggle[aria-pressed="true"]{color:#eaf5ff;border-color:var(--area-color);background:rgba(188,218,240,.12)}.hz-area-toggle[aria-pressed="false"] .hz-area-dot{opacity:.45}.hz-area-toggle[aria-disabled="true"]{cursor:default}.hz-area-toggle:hover{border-color:var(--area-color)}.hz-area-toggle:focus-visible{outline:2px solid #e5a767;outline-offset:3px}
+.hz-area-dot{display:inline-block;width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:var(--area-color,#f2ae68)}.hz-area-badge{display:inline-block;border:1px solid var(--area-color);border-radius:20px;padding:3px 8px;font-size:10px;line-height:1.4;color:var(--area-color);font-weight:650}.hz-removed-row .hz-area-badge{margin:4px 0}
+@media(max-width:520px){.hz-area-label{flex-basis:100%}.hz-area-filters{padding:10px;gap:6px}.hz-area-toggle{padding:8px;font-size:12px}}
+@media print{.hz-area-filters{display:none!important}.hz-area-badge{color:#345675!important;border-color:#345675!important}}
