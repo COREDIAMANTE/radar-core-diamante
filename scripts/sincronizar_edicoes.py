@@ -48,8 +48,12 @@ def normalize_shell(html, current, shell):
         html, count = re.subn(r'<img\b[^>]*class="core-header-logo"[^>]*>', lambda m: m[0] + '<span class="core-nexus-brand"><span class="core-nexus-name">NEXUS</span><span class="core-nexus-subtitle">Plataforma Integrada de Inteligência Regulatória</span></span>', html, count=1)
         if count != 1:
             raise ValueError("Logo CORE ausente para assinatura NEXUS")
-    # Atos do Dia permanece exclusivamente no menu lateral, inclusive no histórico.
+    # Mantém um único atalho de Atos do Dia ao lado do seletor de Edições.
     html = ATOS_HEADER.sub("", html)
+    atos_link = '<a class="btn core-atos-link" href="' + BASE + 'atos.html">Atos do dia</a>'
+    html, count = re.subn(r'(</details>)(?=\s*<(?:button|a)\b)', lambda m: m.group(1) + atos_link, html, count=1)
+    if count != 1:
+        raise ValueError("Seletor de Edições ausente para inserir Atos do Dia")
     if current:
         html = re.sub(r'<span class="use">\s*Uso interno\s*</span>', "", html, flags=re.I)
     return html
