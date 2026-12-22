@@ -121,12 +121,8 @@ for page in PAGES:
         if 'especial-leiloes.html' in nav or 'data-module="2"' in nav:
             ERRORS.append(f"{page.name}: Leilões não pode reaparecer na navegação global")
     for header in re.findall(r'<header\b[^>]*>.*?</header>', html, re.S | re.I):
-        if page.name == "index.html" or page in REGULAR_EDITIONS:
-            atos_links = re.findall(r'<a\b[^>]*class="[^"]*\bcore-atos-link\b[^"]*"[^>]*href="[^"]*atos\.html(?:[?#][^"]*)?"[^>]*>', header, re.I)
-            if len(atos_links) != 1:
-                ERRORS.append(f"{page.name}: deve haver um único botão Atos do dia no cabeçalho")
-            if not re.search(r'</details>\s*<a\b[^>]*class="[^"]*\bcore-atos-link\b', header, re.I):
-                ERRORS.append(f"{page.name}: Atos do dia deve ficar ao lado de Edições")
+        if re.search(r'<a\b[^>]*href="[^"]*atos\.html(?:[?#][^"]*)?"[^>]*>', header, re.I):
+            ERRORS.append(f"{page.name}: Atos do Dia deve permanecer exclusivamente no menu lateral")
         if re.search(r'<a\b[^>]*class="[^"]*\b(?:core-home-link|radar-return)\b[^"]*"', header, re.I) or re.search(r'>\s*(?:←\s*(?:Início|Radar)|Voltar ao Radar CORE)\s*</a>', header, re.I):
             ERRORS.append(f"{page.name}: botão de retorno redundante no cabeçalho")
     if page.name == "index.html" or page in REGULAR_EDITIONS:
