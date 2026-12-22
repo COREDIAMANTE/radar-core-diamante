@@ -535,7 +535,8 @@
     "especial_edicao": "Preservar a página de leilões vinculada exclusivamente à edição 08/12/2026, com cartão branco translúcido na capa e retorno azul/laranja. Ao arquivar a edição, preservar link; não copiar cartão nas próximas edições nem incluir a página no seletor de edições regulares.",
     "especial_leiloes_neutralidade": "O especial LRCAP 08/12/2026 deve ser estritamente factual e impessoal, sem referências ao CORE ou à Diamante no conteúdo visível, análises prospectivas, opiniões, sugestões ou impactos empresariais. Manter resultados, regras, explicações técnicas, cronograma, fontes e situação jurídica documentada.",
     "especial_publico_tecnico": "Público profissional do setor elétrico: escrever para especialistas. Priorizar dados inéditos, números, requisitos específicos, regras contratuais, atos e prazos. Eliminar definições elementares (MW/MWh, atribuições ordinárias de órgãos), perguntas introdutórias, exemplos didáticos, comentários óbvios, ressalvas redundantes e repetição de tabelas. Preservar qualificações materiais dos dados, como resultado provisório, data-base e natureza de estimativas.",
-    "navegacao_edicoes": "Seletor sincronizado automaticamente por scripts/sincronizar_edicoes.py antes da publicação Pages. Todas as páginas regulares devem listar a edição atual e todos os arquivos edicoes/YYYY-MM-DD.html em ordem decrescente, com aria-current=page exclusivo da edição aberta. O validador bloqueia listas incompletas ou duplicadas. Não incluir a página dos leilões no seletor regular."
+    "navegacao_edicoes": "Seletor sincronizado automaticamente por scripts/sincronizar_edicoes.py antes da publicação Pages. Todas as páginas regulares devem listar a edição atual e todos os arquivos edicoes/YYYY-MM-DD.html em ordem decrescente, com aria-current=page exclusivo da edição aberta. O validador bloqueia listas incompletas ou duplicadas. Não incluir a página dos leilões no seletor regular.",
+    "exclusoes_monitor_22_12": "Por orientação expressa do CORE em 22/12/2026, retirar as CPs ANEEL 048/2026 e 050/2026 do acompanhamento ativo e do Horizonte Regulatório; preservar edições e evidências históricas. Notícias e notas laterais devem permanecer neutras, sem recomendações ou referências à Diamante, ressalvados registros próprios dos processos acompanhados."
   },
   "historico_evidencias": [
     {
@@ -5092,6 +5093,142 @@
       "edicao": "2026-12-22",
       "substitui_id": "EVID-20261222-FORWARD51",
       "fonte_url_na_coleta": "https://denergia.com.br/"
+    },
+    {
+      "id": "EVID-20261222-CO2-R3",
+      "fonte_id": "F003",
+      "url_documento": "https://consultas-publicas.mme.gov.br/",
+      "titulo": "Consulta pública MME nº 10243/2026",
+      "data_publicacao": "2026-12-16",
+      "data_referencia_inicio": "2026-12-16",
+      "data_referencia_fim": "2027-01-04",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Consulta de fatores de emissão do SIN e Sistemas Isolados, prazo 04/01; identificação 10243/2026 conforme portal MME.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Portal de consultas e notícia oficial MME; portaria SNTEP/MME 3.271/2026.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-CO2",
+      "fonte_url_na_coleta": "https://www.gov.br/mme/pt-br/servicos/consultas-publicas"
+    },
+    {
+      "id": "EVID-20261222-PNAST-FINAL",
+      "fonte_id": "F010",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/ACS-ONS%20DTA%200005-2026%20-%20SISTEM%C3%81TICA%20DA%201%C2%AA%20TEMPORADA%20DE%20ACESSO%20DE%202027%201.pdf#page=56",
+      "titulo": "1ª Temporada de Acesso 2027 — sistemática final",
+      "data_publicacao": "2026-12-18",
+      "data_referencia_inicio": "2027-01-04",
+      "data_referencia_fim": "2027-05-31",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Cadastramento de 04/01 12h a 18/01 18h; ratificação FMCG 02/02 às 18h; classificação 26/04; processo competitivo até 06/05; prazo não reclassificação 13/05.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Documento ACS-ONS DTA 0005-2026, anexo de cronograma; notícia oficial de publicação.",
+      "edicao": "2026-12-22",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ons.org.br/paginas/imprensa/sala-de-imprensa"
+    },
+    {
+      "id": "EVID-20261222-TCU-LRCAP",
+      "fonte_id": "F020",
+      "url_documento": "https://btcu.apps.tcu.gov.br/api/obterDocumentoPdf/81612785#page=59",
+      "titulo": "Acórdão 3.284/2026-Plenário — TC 008.289/2025-5",
+      "data_publicacao": "2026-12-16",
+      "data_referencia_inicio": "2026-12-02",
+      "data_referencia_fim": "2026-12-02",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Item 9.6 determina arquivamento do acompanhamento LRCAP; recomendações ao MME, EPE e ANEEL.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "BTCU de 16/12, acórdão da sessão de 02/12, dispositivo.",
+      "edicao": "2026-12-22",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://pesquisa.apps.tcu.gov.br/"
+    },
+    {
+      "id": "EVID-20261222-CCEE-1013",
+      "fonte_id": "F032",
+      "url_documento": "https://www.ccee.org.br/-/co-ccee-automatiza-etapas-da-operacionalizacao-de-usinas-com-novo-processo-de-declaracao-de-operacao-em-teste-e-comercial",
+      "titulo": "CO 1013/26 — declaração de operação em teste e comercial",
+      "data_publicacao": "2026-12-21",
+      "data_referencia_inicio": "2026-12-19",
+      "data_referencia_fim": "2026-12-19",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Declaração pelo ONS conforme REN 1.067/2023, integração SGIntegração/SigaCCEE; cinco dias úteis para aceite sem emolumento; Certificado de Adimplemento válido como requisito.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Comunicado oficial da CCEE.",
+      "edicao": "2026-12-22",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ccee.org.br/web/guest/noticias"
+    },
+    {
+      "id": "EVID-20261222-SBCE-PRAZO",
+      "fonte_id": "F038",
+      "url_documento": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-abre-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono",
+      "titulo": "Consultas PB-MRV e PBCE — prazos oficiais",
+      "data_publicacao": "2026-12-07",
+      "data_referencia_inicio": "2026-12-07",
+      "data_referencia_fim": "2027-02-05",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Consultas abertas em 07/12, encerramento em 05/02/2027.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Notícia oficial do Ministério da Fazenda, atualizada em 09/12.",
+      "edicao": "2026-12-22",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/mercado-de-carbono"
+    },
+    {
+      "id": "EVID-20261222-CCEE-RESERVA-R3",
+      "fonte_id": "F032",
+      "url_documento": "https://www.ccee.org.br/-/co-divulgacao-de-resultados-da-apuracao-da-reserva-de-capacidade-nov-26",
+      "titulo": "COs 1007, 1009 e 1011/26 — reserva de capacidade e energia de reserva",
+      "data_publicacao": "2026-12-21",
+      "data_referencia_inicio": "2026-11-01",
+      "data_referencia_fim": "2026-11-30",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Resultados de apuração de reserva de capacidade, pós-liquidação e relatório de receita de energia de reserva de novembro.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Comunicados oficiais vinculados: https://www.ccee.org.br/web/guest/-/co-divulgacao-da-pos-liquidacao-de-energia-de-reserva-nov-26 e https://www.ccee.org.br/web/guest/-/co-esta-disponivel-o-relatorio-de-receita-de-energia-de-reserva-nov-26. O conteúdo dos relatórios individualizados não foi acessado.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-CCEE-RESERVA",
+      "fonte_url_na_coleta": "https://www.ccee.org.br/web/guest/noticias"
+    },
+    {
+      "id": "EVID-20261222-CCEE-CALENDARIO-R3",
+      "fonte_id": "F032",
+      "url_documento": "https://www.ccee.org.br/-/co-calendario-geral-de-operacoes-e-contas-setoriais-2027",
+      "titulo": "CO 1012/26 — calendário geral de operações e contas setoriais de 2027",
+      "data_publicacao": "2026-12-21",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": "2027-12-31",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Calendário geral de operações e contas setoriais de 2027 disponibilizado.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Comunicado oficial da CCEE.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-CCEE-CALENDARIO",
+      "fonte_url_na_coleta": "https://www.ccee.org.br/web/guest/noticias"
+    },
+    {
+      "id": "EVID-20261222-CP243",
+      "fonte_id": "F003",
+      "url_documento": "https://brasilparticipativo.presidencia.gov.br/processes/cpmme243",
+      "titulo": "CP MME 243/2026 — flexibilidade operativa",
+      "data_publicacao": null,
+      "data_referencia_inicio": null,
+      "data_referencia_fim": "2027-01-11",
+      "coletado_em": "2026-12-22",
+      "unidade": null,
+      "valor_ou_resumo": "Prazo para contribuições 11/01/2027.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Portal oficial Brasil Participativo e MME.",
+      "edicao": "2026-12-22",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/mme/pt-br/servicos/consultas-publicas"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -5960,7 +6097,7 @@
   "fechamento_2026_12_22": {
     "edicao": "2026-12-22",
     "janela_editorial": "16–22/12/2026 (corte da manhã)",
-    "status": "validado_csv_ccee_ons_e_fontes_documentais_com_ressalvas",
+    "status": "revisao_editorial_e_documental_com_ressalvas",
     "evidencias": [
       "EVID-20261222-PLD-R2",
       "EVID-20261222-PLD7-R2",
@@ -5975,20 +6112,25 @@
       "EVID-20261222-PL3716",
       "EVID-20261222-PRUDENCIAL",
       "EVID-20261222-PSM",
-      "EVID-20261222-CO2",
+      "EVID-20261222-CO2-R3",
       "EVID-20261222-PLD2027",
       "EVID-20261222-RD",
-      "EVID-20261222-CCEE-RESERVA",
+      "EVID-20261222-CCEE-RESERVA-R3",
       "EVID-20261222-ANP",
       "EVID-20261222-CCEE-FERIADOS",
-      "EVID-20261222-CCEE-CALENDARIO",
-      "EVID-20261222-PAUTA"
+      "EVID-20261222-CCEE-CALENDARIO-R3",
+      "EVID-20261222-PAUTA",
+      "EVID-20261222-PNAST-FINAL",
+      "EVID-20261222-TCU-LRCAP",
+      "EVID-20261222-CCEE-1013",
+      "EVID-20261222-SBCE-PRAZO",
+      "EVID-20261222-CP243"
     ],
     "lacunas": [
       "Ajuste oficial ICE não confirmado; Newcastle referência complementar de 21/12. Boletim Dcide semana 51 localizado; valores longos não reproduzidos em razão da restrição de divulgação e ausência de autorização verificada. Curva completa BBCE não confirmada.",
-      "Pauta, íntegra dos avisos de consultas e andamentos individuais ANEEL/TCU não integralmente revalidados.",
-      "Datas finais da consulta ANP e número CP MME CO₂ não confirmados; não inventar.",
-      "Relatórios CCEE individuais de reserva não acessados."
+      "Varredura integral do DOU e andamentos individuais de processos ANEEL/TCU não confirmados. Arquivamento do LRCAP determinado por acórdão; demais processos preservados conforme registros datados.",
+      "Aviso de abertura e prazo final da consulta ANP não localizados; aprovada em 21/12.",
+      "Relatórios CCEE individualizados de reserva não acessados."
     ],
     "revisao_2": {
       "data": "2026-12-22",
@@ -6021,6 +6163,11 @@
         }
       },
       "resultado": "Nenhuma divergência nos quatro indicadores já publicados. Dados brutos não incluídos no repositório."
+    },
+    "revisao_3": {
+      "data": "2026-12-22",
+      "escopo": "Revisão das fontes documentais, prazos, neutralidade editorial, duplicidades, links específicos, calendário e processos.",
+      "resultado": "Sistemática final PNAST; acórdão TCU LRCAP; CO 1013; prazo SBCE corrigido; número da consulta MME; exclusão expressa das CPs 48 e 50; nenhum novo cálculo ou mudança nos dados de mercado."
     }
   }
 }
