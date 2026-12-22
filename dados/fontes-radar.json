@@ -11,7 +11,7 @@
       "url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "CSV 2026 localizado, extração indisponível nesta consulta; EAR 20/12 via F040, com atribuição."
+      "validacao": "CSV anual ONS recebido em 22/12: EAR observado de 20/12, SE 61,7562%, S 86,3229%, NE 58,7844%, N 43,1994%."
     },
     {
       "id": "F002",
@@ -69,7 +69,7 @@
       "url": "https://dados.ons.org.br/dataset/cvu-usitermica",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "PMO RV3 19–25/12, seção 9, valores das sete unidades conferidos visualmente; CSV não extraído."
+      "validacao": "PMO RV3 19–25/12 e CSV ONS conferidos: sete códigos e valores coincidentes."
     },
     {
       "id": "F008",
@@ -78,7 +78,7 @@
       "url": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "InfoPLD 21/12, p. 10: médias diárias 15–21/12, 28 observações, média 87,38 R$/MWh."
+      "validacao": "CSV CCEE recebido: PLD diário 22/12 = 60,15 nos quatro submercados; média simples 15–21/12 = 87,38, 28 registros."
     },
     {
       "id": "F009",
@@ -123,7 +123,7 @@
       "url": "https://br.investing.com/commodities/newcastle-coal-futures-historical-data",
       "tipo": "complementar",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "Histórico NCFMc1 Dec26, 16/12 US$ 159,65/t, ajuste ICE não confirmado."
+      "validacao": "Histórico Investing.com AU, contrato NCFMc1 dez/26: fechamento 21/12 US$160,70/t; ajuste oficial ICE não confirmado."
     },
     {
       "id": "F014",
@@ -216,7 +216,7 @@
       "tipo": "primaria",
       "acesso": "público sem login; GET retornou HTTP 200 e JSON success=true em 16/10/2026",
       "metodo": "GET endpoint_publico. Ler data.indices_curva_forward_por_data: data_base, data_publicacao, descricao_semana e tabela. Tabela possui convencional_trimestre, convencional_longo_prazo, incentivada_50_trimestre e incentivada_50_longo_prazo. Converter indice para decimal. SE; Trimestre M+1 a M+3 e Longo Prazo A+1 a A+4. Não chamar de preço médio geral nem de curva completa BBCE.",
-      "validacao": "Semana 51 atribuída ao GESEL/Broadcast, índices trimestrais 140,23 e 167,46; boletim primário não extraído.",
+      "validacao": "Boletim oficial Dcide semana 51, 16/12, localizado; índices trimestrais coincidem com divulgação GESEL/Broadcast. Longo prazo não reproduzido sem autorização; curva completa BBCE não confirmada.",
       "endpoint_publico": "https://widget-api.denergia.com.br/indices-curva-forward"
     },
     {
@@ -285,7 +285,7 @@
       "tipo": "primaria",
       "acesso": "público; CSV anual",
       "metodo": "Extrair CMO_SEMANAL_2026.csv; usar val_cmomediasemanal por subsistema e referência din_instante. Não confundir com PLD ou CMO por patamar.",
-      "validacao": "PMO RV3 19–25/12 tabela 7, CMO 0,00 SE/CO S NE; 289,25 N."
+      "validacao": "CMO_SEMANAL_2026.csv e PMO RV3 19–25/12 coincidentes; CMO 0,00 SE/CO S NE; 289,25 N."
     },
     {
       "id": "F030",
@@ -4934,6 +4934,164 @@
       "edicao": "2026-12-22",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://dadosabertos.aneel.gov.br/dataset/pautas-e-atas-das-reunioes-publicas-da-diretoria"
+    },
+    {
+      "id": "EVID-20261222-PLD-R2",
+      "fonte_id": "F008",
+      "url_documento": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
+      "titulo": "PLD médio diário 22/12 — CCEE",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-22",
+      "data_referencia_fim": "2026-12-22",
+      "coletado_em": "2026-12-22",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "SE_CO": 60.15,
+        "S": 60.15,
+        "NE": 60.15,
+        "N": 60.15
+      },
+      "status_validacao": "validado_csv_fornecido",
+      "metodo": "pld_media_diaria_2026.csv recebido em 22/12: quatro registros, um por submercado, todos 60,15; concorda com médias horárias arredondadas.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-PLD",
+      "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria"
+    },
+    {
+      "id": "EVID-20261222-PLD7-R2",
+      "fonte_id": "F008",
+      "url_documento": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
+      "titulo": "PLD médio diário 15–21/12 — CCEE",
+      "data_publicacao": "2026-12-22",
+      "data_referencia_inicio": "2026-12-15",
+      "data_referencia_fim": "2026-12-21",
+      "coletado_em": "2026-12-22",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "media": 87.38,
+        "media_nao_arredondada": 87.38428571428571,
+        "dias": [
+          144.88,
+          145.36,
+          92.21,
+          57.31,
+          57.31,
+          57.31,
+          57.31
+        ],
+        "observacoes": 28
+      },
+      "status_validacao": "validado_csv_fornecido",
+      "metodo": "pld_media_diaria_2026.csv: 28 registros únicos (7 dias × 4 submercados); média aritmética simples, não ponderada pela carga. Concorda com InfoPLD.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-PLD7",
+      "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria"
+    },
+    {
+      "id": "EVID-20261222-CMO-R2",
+      "fonte_id": "F029",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-19_12_26%20a%2025_12_26.pdf#page=15",
+      "titulo": "PMO dezembro RV3 — CMO",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-19",
+      "data_referencia_fim": "2026-12-25",
+      "coletado_em": "2026-12-22",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "SE_CO": 0,
+        "S": 0,
+        "NE": 0,
+        "N": 289.25
+      },
+      "status_validacao": "validado_pmo_e_csv_fornecido",
+      "metodo": "CMO_SEMANAL_2026.csv, din_instante=2026-12-25; quatro registros, campo val_cmomediasemanal. Valores coincidem com PMO RV3, tabela 7.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-CMO",
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cmo-semanal"
+    },
+    {
+      "id": "EVID-20261222-CVU-R2",
+      "fonte_id": "F007",
+      "url_documento": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/RELATORIO-PMO-19_12_26%20a%2025_12_26.pdf#page=21",
+      "titulo": "PMO dezembro RV3 — sete CVUs",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-19",
+      "data_referencia_fim": "2026-12-25",
+      "coletado_em": "2026-12-22",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "24": 350.34,
+        "25": 410.4,
+        "26": 522.87,
+        "27": 419.92,
+        "163": 439.61,
+        "167": 434.33,
+        "176": 430.58
+      },
+      "status_validacao": "validado_pmo_e_csv_fornecido",
+      "metodo": "CVU_USINA_TERMICA_2026.csv; sete registros únicos, códigos 24,25,26,27,163,167,176; revisão 3; 19–25/12/2026. Todos coincidem com PMO RV3, seção 9.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-CVU",
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cvu-usitermica"
+    },
+    {
+      "id": "EVID-20261222-EAR-R2",
+      "fonte_id": "F001",
+      "url_documento": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+      "titulo": "EAR observado de 20/12 — ONS",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-20",
+      "data_referencia_fim": "2026-12-20",
+      "coletado_em": "2026-12-22",
+      "unidade": "% EARmax",
+      "valor_ou_resumo": {
+        "SE_CO": 61.7562,
+        "S": 86.3229,
+        "NE": 58.7844,
+        "N": 43.1994
+      },
+      "status_validacao": "validado_csv_fornecido",
+      "metodo": "EAR_DIARIO_SUBSISTEMA_2026.csv: data máxima 2026-12-20, quatro registros; ear_verif_subsistema_percentual; arredondamento a uma casa decimal confirma os valores publicados.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-EAR",
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema"
+    },
+    {
+      "id": "EVID-20261222-NEWCASTLE-R2",
+      "fonte_id": "F013",
+      "url_documento": "https://au.investing.com/commodities/newcastle-coal-futures-historical-data",
+      "titulo": "Newcastle Dec26, fechamento de 21/12",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-21",
+      "data_referencia_fim": "2026-12-21",
+      "coletado_em": "2026-12-22",
+      "unidade": "USD/t",
+      "valor_ou_resumo": 160.7,
+      "status_validacao": "fonte_complementar_atribuida_ajuste_ice_nao_confirmado",
+      "metodo": "Histórico NCFMc1 do Investing.com AU, linha 21/12; não é confirmação de settlement oficial ICE.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-NEWCASTLE",
+      "fonte_url_na_coleta": "https://br.investing.com/commodities/newcastle-coal-futures-historical-data"
+    },
+    {
+      "id": "EVID-20261222-FORWARD51-R2",
+      "fonte_id": "F022",
+      "url_documento": "https://gesel.ie.ufrj.br/busca-ife2/?pg=4",
+      "titulo": "Índices trimestrais Dcide semana 51",
+      "data_publicacao": "2026-12-16",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": "2027-03-31",
+      "coletado_em": "2026-12-22",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "convencional": 140.23,
+        "incentivada50": 167.46
+      },
+      "status_validacao": "boletim_primario_conferido_divulgacao_complementar",
+      "metodo": "Índices trimestrais da Broadcast Energia (GESEL) coincidem com boletim oficial Dcide semana 51 publicado em 16/12, data-base 14/12. Boletim consultável no portal Dcide; observar restrição expressa de redistribuição; valores de longo prazo não reproduzidos sem autorização. Curva BBCE não confirmada.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-FORWARD51",
+      "fonte_url_na_coleta": "https://denergia.com.br/"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -5802,18 +5960,18 @@
   "fechamento_2026_12_22": {
     "edicao": "2026-12-22",
     "janela_editorial": "16–22/12/2026 (corte da manhã)",
-    "status": "fontes_primarias_documentais_e_complementares_com_ressalvas",
+    "status": "validado_csv_ccee_ons_e_fontes_documentais_com_ressalvas",
     "evidencias": [
-      "EVID-20261222-PLD",
-      "EVID-20261222-PLD7",
-      "EVID-20261222-CMO",
-      "EVID-20261222-CVU",
-      "EVID-20261222-EAR",
+      "EVID-20261222-PLD-R2",
+      "EVID-20261222-PLD7-R2",
+      "EVID-20261222-CMO-R2",
+      "EVID-20261222-CVU-R2",
+      "EVID-20261222-EAR-R2",
       "EVID-20261222-ENA",
       "EVID-20261222-HH",
       "EVID-20261222-BRENT",
-      "EVID-20261222-NEWCASTLE",
-      "EVID-20261222-FORWARD51",
+      "EVID-20261222-NEWCASTLE-R2",
+      "EVID-20261222-FORWARD51-R2",
       "EVID-20261222-PL3716",
       "EVID-20261222-PRUDENCIAL",
       "EVID-20261222-PSM",
@@ -5827,12 +5985,42 @@
       "EVID-20261222-PAUTA"
     ],
     "lacunas": [
-      "CSV ONS de EAR e CVU não extraídos: EAR via fonte complementar identificada e CVUs por PMO RV3; códigos preservados do cadastro anterior.",
-      "CSV CCEE não extraído: PLD diário da tabela horária oficial e média semanal pelo InfoPLD.",
-      "Ajuste oficial ICE e boletim primário Dcide/índices longos não extraídos.",
+      "Ajuste oficial ICE não confirmado; Newcastle referência complementar de 21/12. Boletim Dcide semana 51 localizado; valores longos não reproduzidos em razão da restrição de divulgação e ausência de autorização verificada. Curva completa BBCE não confirmada.",
       "Pauta, íntegra dos avisos de consultas e andamentos individuais ANEEL/TCU não integralmente revalidados.",
       "Datas finais da consulta ANP e número CP MME CO₂ não confirmados; não inventar.",
       "Relatórios CCEE individuais de reserva não acessados."
-    ]
+    ],
+    "revisao_2": {
+      "data": "2026-12-22",
+      "escopo": "Revisão dos quatro CSVs anuais fornecidos; valores do painel confirmados; atualização da referência Newcastle; sem mudança editorial, arquivamento ou alterações nos módulos.",
+      "csv_validacao": {
+        "PLD": {
+          "arquivo": "pld_media_diaria_2026.csv",
+          "sha256": "00921cd28fbcc9066274121a9c776bcf8024706894f684652e3e62b587056d89",
+          "linhas": 1424,
+          "registros_diarios": 4,
+          "registros_7_dias": 28
+        },
+        "EAR": {
+          "arquivo": "EAR_DIARIO_SUBSISTEMA_2026.csv",
+          "sha256": "37fd9dd54a419c30071de2bbeee7285eb007bbeb4744f12950661ee973113a09",
+          "linhas": 1416,
+          "registros_ultima_data": 4
+        },
+        "CMO": {
+          "arquivo": "CMO_SEMANAL_2026.csv",
+          "sha256": "c4c5e7f71217f6dd533b239481239bbd429f2f12eff35682f5847913e467d013",
+          "linhas": 208,
+          "registros_semana": 4
+        },
+        "CVU": {
+          "arquivo": "CVU_USINA_TERMICA_2026.csv",
+          "sha256": "ccc00db2aa3448951fadd36855b96ee393aa938c5ecc45b3160c2b02d4086836",
+          "linhas": 5290,
+          "registros_monitorados": 7
+        }
+      },
+      "resultado": "Nenhuma divergência nos quatro indicadores já publicados. Dados brutos não incluídos no repositório."
+    }
   }
 }
