@@ -216,7 +216,7 @@
       "tipo": "primaria",
       "acesso": "público sem login; GET retornou HTTP 200 e JSON success=true em 16/10/2026",
       "metodo": "GET endpoint_publico. Ler data.indices_curva_forward_por_data: data_base, data_publicacao, descricao_semana e tabela. Tabela possui convencional_trimestre, convencional_longo_prazo, incentivada_50_trimestre e incentivada_50_longo_prazo. Converter indice para decimal. SE; Trimestre M+1 a M+3 e Longo Prazo A+1 a A+4. Não chamar de preço médio geral nem de curva completa BBCE.",
-      "validacao": "Boletim oficial Dcide semana 51, 16/12, localizado; índices trimestrais coincidem com divulgação GESEL/Broadcast. Longo prazo não reproduzido sem autorização; curva completa BBCE não confirmada.",
+      "validacao": "Endpoint público Dcide/Denergia consultado em 22/12/2026: success=true, semana 51, data-base 14/12 e publicação 15/12; convencional trimestre 140,23, convencional longo prazo 221,72, incentivada 50% trimestre 167,46 e longo prazo 248,40 R$/MWh. Produtos e horizontes separados; não equivalem a preço médio universal nem à curva completa BBCE.",
       "endpoint_publico": "https://widget-api.denergia.com.br/indices-curva-forward"
     },
     {
@@ -5420,6 +5420,68 @@
       "edicao": "atos-2026-12-22",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas"
+    },
+    {
+      "id": "EVID-20261222-FORWARD51-R5",
+      "fonte_id": "F022",
+      "url_documento": "https://widget-api.denergia.com.br/indices-curva-forward",
+      "titulo": "Índices públicos Dcide/Denergia — semana 51",
+      "data_publicacao": "2026-12-15",
+      "data_referencia_inicio": "2026-12-14",
+      "data_referencia_fim": "2026-12-14",
+      "coletado_em": "2026-12-22",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "submercado": "SE/CO",
+        "semana": 51,
+        "data_base": "2026-12-14",
+        "data_publicacao": "2026-12-15",
+        "convencional_trimestre": {
+          "horizonte": "M+1 a M+3 (jan–mar/2027)",
+          "indice": 140.23
+        },
+        "convencional_longo_prazo": {
+          "horizonte": "A+1 a A+4",
+          "indice": 221.72
+        },
+        "incentivada_50_trimestre": {
+          "horizonte": "M+1 a M+3 (jan–mar/2027)",
+          "indice": 167.46
+        },
+        "incentivada_50_longo_prazo": {
+          "horizonte": "A+1 a A+4",
+          "indice": 248.4
+        }
+      },
+      "status_validacao": "fonte_primaria_endpoint_publico",
+      "metodo": "GET no endpoint_publico cadastrado em F022; resposta JSON success=true. Índices separados por tipo de energia, submercado e horizonte; não tratados como preço médio universal nem como curva completa BBCE.",
+      "edicao": "2026-12-22",
+      "substitui_id": "EVID-20261222-FORWARD51-R2",
+      "fonte_url_na_coleta": "https://widget-api.denergia.com.br/indices-curva-forward"
+    },
+    {
+      "id": "EVID-20261222-CDE2027",
+      "fonte_id": "F015",
+      "url_documento": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/orcamento-da-cde-2027-de-r-56-4-bilhoes-e-aprovado-pela-aneel",
+      "titulo": "Orçamento CDE 2027 e fatores do ECR",
+      "data_publicacao": "2026-12-16",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": "2027-12-31",
+      "coletado_em": "2026-12-22",
+      "unidade": "R$ bilhões e %",
+      "valor_ou_resumo": {
+        "orcamento_CDE_bilhoes": 56.4,
+        "quota_CDE_Uso_bilhoes": 47.8,
+        "ECR_bilhoes": 7.63,
+        "fator_ECR_fontes_incentivadas_pct": 15.7,
+        "fator_ECR_MMGD_pct": 52.9,
+        "impacto_CORE": "Comercializadora deve refletir fatores do ECR na economia e precificação de produtos incentivados; sem mudança direta nos CVUs de CTJL, Pecém I, Pecém II ou Itaqui."
+      },
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Notícia oficial ANEEL publicada em 16/12/2026 com valores do orçamento aprovado e fatores do Encargo Complementar de Recursos.",
+      "edicao": "2026-12-22",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/assuntos/noticias/"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -6313,7 +6375,7 @@
       "EVID-20261222-HH",
       "EVID-20261222-BRENT",
       "EVID-20261222-NEWCASTLE-R2",
-      "EVID-20261222-FORWARD51-R2",
+      "EVID-20261222-FORWARD51-R5",
       "EVID-20261222-PL3716",
       "EVID-20261222-PRUDENCIAL",
       "EVID-20261222-PSM",
@@ -6329,10 +6391,11 @@
       "EVID-20261222-TCU-LRCAP",
       "EVID-20261222-CCEE-1013",
       "EVID-20261222-SBCE-PRAZO",
-      "EVID-20261222-CP243"
+      "EVID-20261222-CP243",
+      "EVID-20261222-CDE2027"
     ],
     "lacunas": [
-      "Ajuste oficial ICE não confirmado; Newcastle referência complementar de 21/12. Boletim Dcide semana 51 localizado; valores longos não reproduzidos em razão da restrição de divulgação e ausência de autorização verificada. Curva completa BBCE não confirmada.",
+      "Ajuste oficial ICE não confirmado; Newcastle permanece referência complementar de 21/12. Índices públicos Dcide/Denergia da semana 51 validados no endpoint cadastrado; curva completa BBCE permanece não confirmada.",
       "Varredura integral do DOU e andamentos individuais de processos ANEEL/TCU não confirmados. Arquivamento do LRCAP determinado por acórdão; demais processos preservados conforme registros datados.",
       "Aviso de abertura e prazo final da consulta ANP não localizados; aprovada em 21/12.",
       "Relatórios CCEE individualizados de reserva não acessados."
@@ -6373,6 +6436,11 @@
       "data": "2026-12-22",
       "escopo": "Revisão das fontes documentais, prazos, neutralidade editorial, duplicidades, links específicos, calendário e processos.",
       "resultado": "Sistemática final PNAST; acórdão TCU LRCAP; CO 1013; prazo SBCE corrigido; número da consulta MME; exclusão expressa das CPs 48 e 50; nenhum novo cálculo ou mudança nos dados de mercado."
+    },
+    "revisao_4": {
+      "data": "2026-12-22",
+      "escopo": "Validação direta do endpoint público F022; inclusão dos quatro índices por produto e horizonte; inclusão da decisão CDE 2027; redução de notícias operacionais de menor impacto; explicitação dos efeitos para CTJL, Pecém I, Pecém II, Itaqui e Comercializadora; restauração do atalho Atos do dia ao lado de Edições.",
+      "resultado": "Valores de mercado anteriores preservados. Curva forward pública completada; CDE 2027 incorporada; lacunas ICE/BBCE e demais ressalvas mantidas."
     }
   }
 }
