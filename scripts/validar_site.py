@@ -121,7 +121,7 @@ for page in PAGES:
         if 'especial-leiloes.html' in nav or 'data-module="2"' in nav:
             ERRORS.append(f"{page.name}: Leilões não pode reaparecer na navegação global")
     for header in re.findall(r'<header\b[^>]*>.*?</header>', html, re.S | re.I):
-        if page.name == "index.html" or page.parent.name == "edicoes":
+        if page.name == "index.html" or page in REGULAR_EDITIONS:
             atos_links = re.findall(r'<a\b[^>]*class="[^"]*\bcore-atos-link\b[^"]*"[^>]*href="[^"]*atos\.html(?:[?#][^"]*)?"[^>]*>', header, re.I)
             if len(atos_links) != 1:
                 ERRORS.append(f"{page.name}: deve haver um único botão Atos do dia no cabeçalho")
