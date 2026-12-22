@@ -34,7 +34,7 @@ function fail(error){if(error)throw Error(error.message||"Falha na conexão com 
 async function access(){const c=await client(),{data,error}=await c.auth.getSession();fail(error);if(!data.session)return null;const user=data.session.user;
   const res=await c.from("nexus_membros").select("papel").eq("user_id",user.id).maybeSingle();fail(res.error);
   if(!["editor","leitor"].includes(res.data?.papel))throw Error("Conta sem permissão para a agenda compartilhada.");
-  return {id:user.id,papel:res.data.papel};
+  return {id:user.id,email:user.email,papel:res.data.papel};
 }
 async function login(email,password,remember=false){
   const next=remember?"persistent":"session",previous=mode,c=await client(next);
