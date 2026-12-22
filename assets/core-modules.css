@@ -28,7 +28,7 @@ html body:has(>#core-module-nav)>.layout>.sidebar .side-item.active{border-color
 html body:has(>#core-module-nav)>.layout>.sidebar .side-num{display:none}
 html body:has(>#core-module-nav)>.topbar{box-sizing:border-box!important;width:100%!important;max-width:100%!important;min-width:0!important;left:auto!important;right:auto!important;height:auto!important;min-height:76px;padding:12px clamp(14px,3vw,38px)!important;gap:12px;flex-wrap:wrap}
 html body:has(>#core-module-nav)>.topbar .actions{min-width:0;max-width:100%;flex-wrap:wrap;gap:7px}
-html body:has(>#core-module-nav)>.topbar .actions .core-home-link,html body:has(>#core-module-nav)>.topbar .actions .core-atos-link,html body:has(>#core-module-nav)>.topbar .actions>a[href$="atos.html"]{display:none!important}
+html body:has(>#core-module-nav)>.topbar .actions .core-home-link{display:none!important}
 html body:has(>#core-module-nav)>main{box-sizing:border-box!important;width:100%!important;min-width:0!important}
 html body:has(>#core-module-nav)>header{box-sizing:border-box!important;max-width:100%;min-width:0}
 html body:has(>#core-module-nav) .layout main #capa{scroll-margin-top:100px!important}
