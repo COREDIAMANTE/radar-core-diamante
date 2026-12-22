@@ -1,5 +1,5 @@
 {
-  "fonte": "Publicações oficiais (ANEEL, DOU, MME, IBAMA, INPI); fontes secundárias identificadas por registro",
+  "fonte": "Publicações oficiais (ANEEL, DOU, MME, IBAMA, INPI, TCU, ONS, ANP e Fazenda); fontes secundárias identificadas por registro",
   "timezone": "America/Sao_Paulo",
   "ultima_execucao": "2026-11-05T11:04:58.356338-03:00",
   "dias": {
@@ -225,6 +225,254 @@
           "publicado_leis_org": null
         }
       ]
+    },
+    "2026-12-07": {
+      "data": "2026-12-07",
+      "executado_em": null,
+      "status": "registro_editorial_retroativo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Ministério da Fazenda · Abertura das consultas PB-MRV e PBCE",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-abre-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono",
+          "data_publicacao": "2026-12-07",
+          "veiculo_publicacao": "portal oficial",
+          "ativos": [
+            "Geração termelétrica",
+            "SBCE",
+            "MRV"
+          ],
+          "status": "abertura_consultas_confirmada_portal_oficial",
+          "resumo": "Abertura de duas consultas independentes sobre as minutas de decreto que instituem o Programa Brasileiro de Mensuração, Relato e Verificação (PB-MRV) e o Programa Brasileiro de Compensação de Emissões (PBCE). O PB-MRV contempla critérios de enquadramento, plano de monitoramento, relatórios de emissões e verificação. A versão atualizada do comunicado oficial confirma o prazo de contribuições até 05/02/2027.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        }
+      ]
+    },
+    "2026-12-14": {
+      "data": "2026-12-14",
+      "executado_em": null,
+      "status": "registro_editorial_retroativo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Despacho ANEEL nº 4.740/2026 · Compensação da exportação de energia das usinas a carvão",
+          "url": "https://juridicoempauta.com.br/materia/1432180-despacho-n-4-740-de-8-de-dezembro-de-2026-diretoria-colegiada-agencia-nacional-de-energia",
+          "fonte_complementar": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aprovadas-as-regras-de-comercializacao-para-2027",
+          "data_dou": "2026-12-14",
+          "data_ato": "2026-12-08",
+          "veiculo_publicacao": "DOU",
+          "ativos": [
+            "CTJL",
+            "Carvão mineral nacional",
+            "CER",
+            "CONER",
+            "Exportação de energia"
+          ],
+          "status": "publicacao_dou_espelho_integra_localizada",
+          "resumo": "Processo nº 48500.017724/2026-25. Determina à CCEE apresentar à ANEEL e ao MME, em até 30 dias da publicação, os valores individualizados da compensação que teria incidido desde o início do suprimento das usinas a carvão mineral nacional convertidas em CER, quando o contrato prevê repartição do benefício financeiro da exportação com a CONER. A apuração deverá separar a parcela da receita fixa associada ao combustível da geração inflexível dos demais custos. A compensação permanece submetida às regras provisórias até a conclusão da CP MME nº 221/2026; o ato não determina recontabilização de valores não cobrados sob essas regras. DOU 14/12, Seção 1, p. 106.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        }
+      ]
+    },
+    "2026-12-15": {
+      "data": "2026-12-15",
+      "executado_em": null,
+      "status": "registro_editorial_retroativo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Resolução Normativa ANEEL nº 1.187/2026 · Monitoramento Prudencial e PSM",
+          "url": "https://atlaspublico.com.br/regulacao/dou/resolucao-normativa-da-aneel-n-1-187-de-8-de-dezembro-de-2026-1043429",
+          "fonte_complementar": "https://www.ccee.org.br/pt/web/guest/-/co-monitoramento-prudencial-novas-regras-e-prazos-de-implementacao",
+          "data_dou": "2026-12-15",
+          "data_ato": "2026-12-08",
+          "veiculo_publicacao": "DOU",
+          "ativos": [
+            "Comercialização",
+            "Geração",
+            "CCEE",
+            "Monitoramento prudencial"
+          ],
+          "status": "publicacao_dou_espelho_confirmada_ccee",
+          "resumo": "Institui o monitoramento prudencial definitivo e o Processo Sancionador de Monitoramento (PSM). As medidas independentes de alterações sistêmicas têm vigência imediata; as demais seguem prazos escalonados de 7, 11 e 18 meses. O CO CCEE 1004/26 esclarece que a parcela de estresse passa a integrar o cálculo do fator de alavancagem com peso de 0,2 e são aplicados novos critérios de deduções do patrimônio líquido ajustado, desde os eventos iniciados em 17/12. Aplicação do PSM a partir de janeiro de 2027.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        }
+      ]
+    },
+    "2026-12-16": {
+      "data": "2026-12-16",
+      "executado_em": null,
+      "status": "registro_editorial_retroativo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Despacho ANEEL nº 4.815/2026 · PLD e tarifas de 2027",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-define-pld-e-tarifas-de-energia-de-otimizacao-e-de-servicos-ancilares-para-2027",
+          "fonte_complementar": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=16%2F12%2F2026&jornal=515&pagina=96",
+          "data_dou": "2026-12-16",
+          "veiculo_publicacao": "DOU",
+          "ativos": [
+            "Comercialização",
+            "Mercado de curto prazo",
+            "PLD",
+            "Serviços ancilares"
+          ],
+          "status": "publicacao_dou_confirmada_aneel",
+          "resumo": "Define os limites do PLD para 2027: mínimo de R$ 46,32/MWh, máximo estrutural de R$ 823,09/MWh e máximo horário de R$ 1.688,63/MWh. A Tarifa de Serviços Ancilares (TSA) foi fixada em R$ 10,89/Mvar-h; a TEO em R$ 19,10/MWh e a TEO Itaipu em R$ 46,32/MWh. Publicação confirmada pela ANEEL em 16/12. DOU, Seção 1, p. 96.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "Portaria SNTEP/MME nº 3.271/2026 · Consulta pública sobre fatores de emissão de CO₂",
+          "url": "https://atlaspublico.com.br/regulacao/dou/portaria-sntep-mme-n-3-271-de-11-de-dezembro-de-2026-1043728",
+          "fonte_complementar": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-abre-consulta-publica-para-padronizar-coleta-calculo-e-publicacao-dos-fatores-de-emissao-de-co2-no-setor-eletrico/",
+          "data_dou": "2026-12-16",
+          "data_ato": "2026-12-11",
+          "veiculo_publicacao": "DOU",
+          "ativos": [
+            "Geração termelétrica",
+            "Emissões",
+            "MME",
+            "MCTI"
+          ],
+          "status": "publicacao_dou_espelho_confirmada_mme",
+          "resumo": "Processo nº 48360.000037/2025-31. Submete à consulta pública a minuta de portaria interministerial sobre coleta, sistematização, cálculo e divulgação de fatores de emissão de CO₂ das margens de operação e construção do SIN, além da coleta de dados dos sistemas isolados. Contribuições até 04/01/2027, conforme portal MME (identificação 10243/2026). DOU, Seção 1, p. 94.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "Acórdão TCU nº 3.284/2026–Plenário · Acompanhamento do LRCAP 2026",
+          "url": "https://btcu.apps.tcu.gov.br/api/obterDocumentoPdf/81612785#page=60",
+          "data_publicacao": "2026-12-16",
+          "data_ato": "2026-12-02",
+          "veiculo_publicacao": "BTCU",
+          "ativos": [
+            "LRCAP",
+            "Reserva de capacidade",
+            "TCU"
+          ],
+          "status": "publicacao_btcu_documento_oficial",
+          "resumo": "Processo TC 008.289/2025-5. O TCU determinou o arquivamento do acompanhamento e recomendou ao MME avaliar estratégias para ampliar a concorrência em futuros leilões, à EPE aperfeiçoar a estimativa dos custos fixos e à ANEEL aprimorar a comprovação da capacidade econômico-financeira dos vencedores. Acórdão proferido em 02/12 e publicado no BTCU de 16/12; item 9.6 determina o arquivamento.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        }
+      ]
+    },
+    "2026-12-17": {
+      "data": "2026-12-17",
+      "executado_em": null,
+      "status": "registro_editorial_retroativo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Decisão ANEEL · Prorrogação do sandbox de Resposta da Demanda",
+          "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/agencia-prorroga-projeto-experimental-do-programa-resposta-da-demanda",
+          "data_publicacao": "2026-12-17",
+          "data_ato": "2026-12-15",
+          "veiculo_publicacao": "portal oficial",
+          "ativos": [
+            "Operação do SIN",
+            "Geração termelétrica",
+            "Resposta da demanda"
+          ],
+          "status": "decisao_colegiada_divulgada_fonte_oficial",
+          "resumo": "Em circuito deliberativo extraordinário de 15/12, a Diretoria autorizou a etapa final do ambiente regulatório experimental de contratação e operação da resposta da demanda até 31/12/2028. O mecanismo prevê redução voluntária de consumo como alternativa ao despacho termelétrico fora da ordem de mérito. Decisão divulgada oficialmente em 17/12; número do ato formal e publicação no DOU não localizados.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        }
+      ]
+    },
+    "2026-12-18": {
+      "data": "2026-12-18",
+      "executado_em": null,
+      "status": "registro_editorial_retroativo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Resolução Normativa ANEEL nº 1.188/2026 · Regras de Comercialização 2027",
+          "url": "https://atlaspublico.com.br/regulacao/dou/resolucao-normativa-aneel-n-1-188-de-8-de-dezembro-de-2026-1051548",
+          "fonte_complementar": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aprovadas-as-regras-de-comercializacao-para-2027",
+          "data_dou": "2026-12-18",
+          "data_ato": "2026-12-08",
+          "veiculo_publicacao": "DOU",
+          "ativos": [
+            "Comercialização",
+            "CER",
+            "CRCAP",
+            "CCEAR",
+            "CCEE"
+          ],
+          "status": "publicacao_dou_espelho_confirmada_aneel",
+          "resumo": "Processo nº 48500.017724/2026-25. Aprova módulos das Regras de Comercialização para janeiro de 2027, inclusive contratação de energia de reserva, contratação de reserva de capacidade, reajuste e receita de CCEAR, encargos e penalidades. O art. 8º mantém a compensação devida à CONER pela exportação sob regras provisórias até o encerramento da CP MME nº 221/2026 e prevê proposta de regra definitiva pela CCEE em até 30 dias do ato ministerial conclusivo. Revisão dos Procedimentos de Comercialização deverá ser encaminhada à ANEEL até 31/07/2027. DOU de 18/12, Seção 1, p. 335.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "ACS-ONS DTA 0005/2026 · Sistemática final da 1ª Temporada de Acesso 2027",
+          "url": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/ACS-ONS%20DTA%200005-2026%20-%20SISTEM%C3%81TICA%20DA%201%C2%AA%20TEMPORADA%20DE%20ACESSO%20DE%202027%201.pdf#page=56",
+          "fonte_complementar": "https://www.ons.org.br/Paginas/energia-no-futuro/transmissao-pnast-temporada12027.aspx",
+          "data_publicacao": "2026-12-18",
+          "data_ato": "2026-12-18",
+          "veiculo_publicacao": "ONS",
+          "ativos": [
+            "PNAST",
+            "Acesso à transmissão",
+            "Projetos de geração"
+          ],
+          "status": "documento_procedimental_oficial_ons",
+          "resumo": "Publicação inicial da sistemática final da 1ª Temporada de Acesso de 2027. O documento disciplina garantias, cadastramento, admissão, habilitação e processos competitivos de acesso à Rede Básica. Cadastramento de 04/01/2027 às 12h a 18/01/2027 às 18h; prazo para aprovação do FMCG e ratificação do ponto de conexão em 02/02/2027 às 18h. Cronograma consta do Anexo II.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        }
+      ]
+    },
+    "2026-12-21": {
+      "data": "2026-12-21",
+      "executado_em": null,
+      "status": "registro_editorial_retroativo",
+      "candidatos_verificados": null,
+      "avisos": [
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+      ],
+      "atos": [
+        {
+          "titulo": "Deliberação ANP · Consulta sobre entidade administradora do mercado de gás natural",
+          "url": "https://www.gov.br/anp/pt-br/canais_atendimento/imprensa/noticias-comunicados/gas-natural-anp-fara-consulta-publica-sobre-minuta-de-acordo-de-cooperacao-para-entidade-administradora/",
+          "data_publicacao": "2026-12-21",
+          "data_ato": "2026-12-21",
+          "veiculo_publicacao": "portal oficial",
+          "ativos": [
+            "Comercialização de gás natural",
+            "Mercado organizado",
+            "ANP"
+          ],
+          "status": "consulta_aprovada_divulgacao_oficial_aviso_pendente",
+          "resumo": "A Diretoria da ANP aprovou a realização de consulta pública por 15 dias sobre minuta de acordo de cooperação para habilitação provisória da entidade administradora de mercado organizado de gás natural, nos termos do art. 32 da Lei nº 14.134/2021. A entidade atuará no registro de contratos e na administração da plataforma de negociação. A aprovação não equivale à abertura da consulta; o aviso com datas de início e encerramento ainda não foi localizado.",
+          "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        }
+      ]
     }
   },
   "ultimo_status": "inconclusivo",
@@ -256,5 +504,19 @@
       ],
       "atos": []
     }
+  },
+  "ultima_revisao_editorial": {
+    "data": "2026-12-22",
+    "inicio": "2026-12-02",
+    "fim": "2026-12-22",
+    "status": "revisao_parcial_fontes_oficiais_e_espelhos",
+    "novos_registros": 10,
+    "candidatos_despachos_integras_lidas": 36,
+    "observacoes": [
+      "Foram consultadas listagens e textos de atos ANEEL em espelhos do DOU, notícias e documentos oficiais das instituições; páginas de 02 a 18/12 disponíveis no espelho consultado, buscas dirigidas para 21 e 22/12. O DOU oficial não permitiu leitura integral de todos os dias; cobertura não exaustiva.",
+      "Não foi validado novo ato nominal de Pecém I, Pecém II ou Porto do Itaqui, nem nova retificação individual do Despacho nº 4.583. Despacho 4.729/2026 refere-se a UTE Camil Cambaí, no município de Itaqui/RS, sem nexo com a UTE Porto do Itaqui.",
+      "Despacho nº 4.886/2026 sobre Procedimentos de Rede foi localizado em notícia setorial; íntegra e data de publicação oficial não validadas nesta consulta, por isso não cadastrado como ato.",
+      "CPs ANEEL 48 e 50 excluídas por orientação expressa. Os registros de coleta automática permanecem intactos."
+    ]
   }
 }

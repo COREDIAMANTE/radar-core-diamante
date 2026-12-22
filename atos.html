@@ -115,8 +115,9 @@ label{color:#e5a767}
    const quando=validDate?ultima.toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}):'não registrada';
    const st=String(data.ultimo_status||'não informado');
    if(!['sucesso','validado','coleta_validada'].includes(st)||!validDate||Date.now()-ultima.getTime()>48*3600*1000||ultima.getTime()>Date.now()+300000){
-    cobertura.hidden=false;cobertura.textContent='Cobertura automática não confirmada · Última execução registrada: '+quando+'. Os registros editoriais podem ser mais recentes; a lista não comprova ausência de outras publicações.';
+    cobertura.hidden=false;cobertura.textContent='Cobertura automática não confirmada · Última execução registrada: '+quando+'. A última revisão editorial pode ser mais recente; a lista não comprova ausência de outras publicações.';
    }
+   if(data.ultima_revisao_editorial&&datePattern.test(data.ultima_revisao_editorial.data||'')){const r=data.ultima_revisao_editorial;const periodo=datePattern.test(r.inicio||'')&&datePattern.test(r.fim||'')?' ('+formatDate(r.inicio)+' a '+formatDate(r.fim)+')':'';cobertura.hidden=false;cobertura.textContent=(cobertura.textContent?cobertura.textContent+' ':'')+'Revisão editorial: '+formatDate(r.data)+periodo+'.';}
    const dates=Object.keys(dias).sort().reverse();select.replaceChildren();
    if(!dates.length){estado.textContent='Nenhum ato cadastrado.';select.append(node('option','','Sem registros'));return}
    for(const d of dates){const opt=node('option','',formatDate(d));opt.value=d;select.append(opt)}
