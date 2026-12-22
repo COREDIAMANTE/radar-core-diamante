@@ -6441,6 +6441,11 @@
       "data": "2026-12-22",
       "escopo": "Validação direta do endpoint público F022; inclusão dos quatro índices por produto e horizonte; inclusão da decisão CDE 2027; redução de notícias operacionais de menor impacto; explicitação dos efeitos para CTJL, Pecém I, Pecém II, Itaqui e Comercializadora; restauração do atalho Atos do dia ao lado de Edições.",
       "resultado": "Valores de mercado anteriores preservados. Curva forward pública completada; CDE 2027 incorporada; lacunas ICE/BBCE e demais ressalvas mantidas."
+    },
+    "revisao_5": {
+      "data": "2026-12-22",
+      "escopo": "Correção visual do atalho Atos do dia no cabeçalho da edição principal e das edições regulares.",
+      "resultado": "Atalho preservado ao lado de Edições; módulo lateral e workflow diário de Atos do Dia mantidos sem alteração de cadência ou conteúdo."
     }
   }
 }
