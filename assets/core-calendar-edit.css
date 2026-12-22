@@ -4,3 +4,5 @@
 
 /* Agenda compartilhada */
 .hz-cloud-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}.hz-cloud-actions [hidden]{display:none!important}.hz-cloud-status{font-size:12px;margin:-14px 0 18px;padding:0 4px;overflow-wrap:anywhere}.hz-cloud-actions button{white-space:normal}.hz-editor input:disabled{opacity:.55;cursor:not-allowed}@media(max-width:560px){.hz-cloud-actions{justify-content:flex-start}.hz-cloud-status{margin-top:-10px}}@media print{.hz-cloud-status,#cloud-dialog{display:none!important}}
+
+.hz-editor .hz-remember{display:flex;align-items:center;gap:9px;cursor:pointer;width:max-content;max-width:100%;font-weight:550}.hz-editor .hz-remember input{appearance:auto;accent-color:#d78b43;width:16px;height:16px;margin:0;padding:0;flex:0 0 auto;cursor:pointer}

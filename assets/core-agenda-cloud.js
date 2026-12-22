@@ -4,16 +4,31 @@
 const URL="https://dzowpbrllezualukgjle.supabase.co";
 const KEY="sb_publishable_1AVnTk6UWWX2ZDEDdv-f0w_x8D0YIrG";
 const TABLE="nexus_horizonte_edicoes",COLS="id,operacao,dados,atualizado_em,atualizado_por";
-let pending;
-function client(){
-  if(!pending)pending=new Promise((resolve,reject)=>{
-    const init=()=>{try{resolve(window.supabase.createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storageKey:"nexus-agenda-auth-v1"}}));}catch(e){reject(e);}};
+// Use a different session key for each persistence mode. The legacy key
+// is retained to preserve previously signed-in users.
+const AUTH_KEYS={persistent:"nexus-agenda-auth-v1",session:"nexus-agenda-auth-session-v1"};
+const storageFor=m=>m==="session"?window.sessionStorage:window.localStorage;
+function hasStoredSession(m){try{return !!storageFor(m).getItem(AUTH_KEYS[m]);}catch{return false;}}
+let mode=hasStoredSession("session")?"session":"persistent",sdkPending;
+const clients=new Map();
+function sdk(){
+  if(!sdkPending)sdkPending=new Promise((resolve,reject)=>{
+    const init=()=>{if(window.supabase?.createClient)resolve(window.supabase);else reject(Error("Biblioteca de conexão indisponível."));};
     if(window.supabase?.createClient){init();return;}
     const script=document.createElement("script");script.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0";script.async=true;
     const fail=()=>{clearTimeout(timer);script.remove();reject(Error("Biblioteca de conexão indisponível. Tente novamente."));};
     const timer=setTimeout(fail,12000);script.onload=()=>{clearTimeout(timer);init();};script.onerror=fail;document.head.append(script);
-  }).catch(e=>{pending=null;throw e;});
-  return pending;
+  }).catch(e=>{sdkPending=null;throw e;});
+  return sdkPending;
+}
+function client(m=mode){
+  if(!clients.has(m))clients.set(m,sdk().then(lib=>lib.createClient(URL,KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:false,storage:storageFor(m),storageKey:AUTH_KEYS[m]}})).catch(e=>{clients.delete(m);throw e;}));
+  return clients.get(m);
+}
+async function clearMode(m){
+  const exists=clients.has(m)||hasStoredSession(m);
+  if(exists){try{const c=await client(m);await c.auth.signOut({scope:"local"});await c.auth.stopAutoRefresh();}catch{}}
+  try{storageFor(m).removeItem(AUTH_KEYS[m]);}catch{}
 }
 function fail(error){if(error)throw Error(error.message||"Falha na conexão com o banco.");}
 async function access(){const c=await client(),{data,error}=await c.auth.getSession();fail(error);if(!data.session)return null;const user=data.session.user;
@@ -21,8 +36,21 @@ async function access(){const c=await client(),{data,error}=await c.auth.getSess
   if(!["editor","leitor"].includes(res.data?.papel))throw Error("Conta sem permissão para a agenda compartilhada.");
   return {id:user.id,papel:res.data.papel};
 }
-async function login(email,password){const c=await client();const {error}=await c.auth.signInWithPassword({email,password});fail(error);try{const a=await access();if(!a)throw Error("Sessão não iniciada.");return a;}catch(e){await c.auth.signOut({scope:"local"}).catch(()=>{});throw e;}}
-async function logout(){const c=await client();const {error}=await c.auth.signOut({scope:"local"});fail(error);}
+async function login(email,password,remember=false){
+  const next=remember?"persistent":"session",previous=mode,c=await client(next);
+  // A previously used client may have had token refresh stopped on logout.
+  await c.auth.startAutoRefresh();
+  const {error}=await c.auth.signInWithPassword({email,password});fail(error);
+  mode=next;
+  try{
+    const a=await access();if(!a)throw Error("Sessão não iniciada.");
+    if(previous!==next)await clearMode(previous);
+    // Session-only login must not leave a remembered session behind.
+    if(next==="session"&&previous!=="persistent")await clearMode("persistent");
+    return a;
+  }catch(e){await clearMode(next);mode=previous;throw e;}
+}
+async function logout(){const c=await client();const {error}=await c.auth.signOut({scope:"local"});fail(error);await c.auth.stopAutoRefresh();await clearMode(mode==="session"?"persistent":"session");}
 async function rows(){const c=await client(),all=[];for(let start=0;;start+=250){const res=await c.from(TABLE).select(COLS).order("id").range(start,start+249);fail(res.error);all.push(...res.data);if(res.data.length<250)return all;}}
 async function write(id,record,expected,user){const c=await client();let request;
   if(expected){
