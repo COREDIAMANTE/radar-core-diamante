@@ -121,6 +121,8 @@ for page in PAGES:
         if 'especial-leiloes.html' in nav or 'data-module="2"' in nav:
             ERRORS.append(f"{page.name}: Leilões não pode reaparecer na navegação global")
     for header in re.findall(r'<header\b[^>]*>.*?</header>', html, re.S | re.I):
+        if (page.name == "index.html" or page.parent.name == "edicoes") and re.search(r'<a\b[^>]*href="[^"]*atos\.html(?:[?#][^"]*)?"', header, re.I):
+            ERRORS.append(f"{page.name}: Atos do Dia deve permanecer exclusivamente no menu lateral")
         if re.search(r'<a\b[^>]*class="[^"]*\b(?:core-home-link|radar-return)\b[^"]*"', header, re.I) or re.search(r'>\s*(?:←\s*(?:Início|Radar)|Voltar ao Radar CORE)\s*</a>', header, re.I):
             ERRORS.append(f"{page.name}: botão de retorno redundante no cabeçalho")
     if page.name == "index.html" or page in REGULAR_EDITIONS:
@@ -225,14 +227,6 @@ for data in (ROOT / "dados").glob("*.json"):
                         raise ValueError(f"Data do DOU divergente: {day}")
     except Exception as exc:
         ERRORS.append(f"{data.name}: JSON inválido: {exc}")
-
-# O atalho para a área diária deve permanecer ao lado do seletor de edições.
-try:
-    index_html = (ROOT / "index.html").read_text(encoding="utf-8")
-    if 'class="btn core-atos-link"' not in index_html or not re.search(r'href="[^"]*atos\.html"', index_html):
-        ERRORS.append("Atalho Atos do dia ausente do cabeçalho da edição principal")
-except OSError as exc:
-    ERRORS.append(f"Não foi possível validar Atos do dia no cabeçalho: {exc}")
 
 # Conferir manifesto contra a edição efetivamente empacotada.
 try:
