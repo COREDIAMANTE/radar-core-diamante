@@ -43,11 +43,13 @@ def normalize_shell(html, current, shell):
         html, count = BRAND.subn(lambda _: BRAND_HTML, html, count=1)
         if count != 1:
             raise ValueError("Identidade visual do cabeçalho ausente")
-    # Assinatura institucional NEXUS preservada nas próximas edições.
-    if 'class="core-nexus-brand"' not in html:
-        html, count = re.subn(r'<img\b[^>]*class="core-header-logo"[^>]*>', lambda m: m[0] + '<span class="core-nexus-brand"><span class="core-nexus-name">NEXUS</span><span class="core-nexus-subtitle">Plataforma Integrada de Inteligência Regulatória</span></span>', html, count=1)
+    # Assinatura institucional IRIS preservada nas próximas edições.
+    if 'class="core-iris-brand"' not in html:
+        html, count = re.subn(r'<img\b[^>]*class="core-header-logo"[^>]*>', lambda m: m[0] + '<span class="core-iris-brand"><span class="core-iris-name">IRIS</span><span class="core-iris-subtitle">Inteligência Regulatória e Informação Setorial</span></span>', html, count=1)
         if count != 1:
-            raise ValueError("Logo CORE ausente para assinatura NEXUS")
+            raise ValueError("Logo CORE ausente para assinatura IRIS")
+    # Normaliza também o título da aba para novas edições.
+    html = re.sub(r'<title>(?!CORE \| IRIS — )([^<]+)</title>', r'<title>CORE | IRIS — \1</title>', html, count=1)
     # Atos do Dia permanece exclusivamente no menu lateral.
     html = ATOS_HEADER.sub("", html)
     if current:

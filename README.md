@@ -1,4 +1,6 @@
-# Radar CORE | Diamante Geração de Energia
+# CORE | IRIS — Diamante Geração de Energia
+
+**Inteligência Regulatória e Informação Setorial**
 
 Painel executivo de Comercialização e Regulação (CORE), com edição semanal e arquivo histórico.
 
@@ -19,6 +21,7 @@ Exibir somente edições oficiais existentes no repositório. A edição atual �
 A cada push na `main`, `.github/workflows/pages.yml` executa `scripts/validar_site.py` antes de publicar. A validação confere HTML básico, IDs, links internos (inclusive URLs absolutas do próprio Pages), menu de edições, CSS compartilhado, JSON local e consistência do histórico de atos. O pacote do GitHub Pages inclui apenas `index.html`, `atos.html`, `contribuicoes.html`, `assets/`, `edicoes/` e `dados/`; scripts, documentação e workflows ficam fora do site público. A publicação também executa análise de sintaxe Python/JavaScript e testes locais de regressão dos indicadores e da triagem. A validação não substitui checagem de fontes, acessibilidade, links externos nem conferência visual após o deploy.
 
 ## Atualizações futuras
+A identidade institucional de todas as páginas e edições é **CORE | IRIS — Inteligência Regulatória e Informação Setorial**. Preserve a assinatura no cabeçalho e a navegação canônica nas novas edições.
 Consultar primeiro o cadastro canônico, validar fontes e indicadores, preservar as evidências e registrar pendências. Arquivar a edição anterior antes de substituir o `index.html`. Verificar o deploy e o HTML público antes de declarar publicação concluída. Para novas edições, respeitar a política editorial vigente e atualizar conscientemente a lista de edições visíveis.
 
 ## Atos do Dia (monitoramento de publicações diretas)

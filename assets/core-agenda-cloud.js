@@ -1,8 +1,9 @@
-/* NEXUS | Agenda compartilhada. A chave publicável não confere autorização;
+/* IRIS | Agenda compartilhada. A chave publicável não confere autorização;
    autenticação e políticas RLS do Supabase controlam todas as operações. */
 (()=>{"use strict";
 const URL="https://dzowpbrllezualukgjle.supabase.co";
 const KEY="sb_publishable_1AVnTk6UWWX2ZDEDdv-f0w_x8D0YIrG";
+// Nomes persistentes do Supabase e das sessões existentes: conservar para não perder dados nem logins.
 const TABLE="nexus_horizonte_edicoes",COLS="id,operacao,dados,atualizado_em,atualizado_por";
 // Use a different session key for each persistence mode. The legacy key
 // is retained to preserve previously signed-in users.
@@ -64,5 +65,5 @@ async function write(id,record,expected,user){const c=await client();let request
   if(res.error?.code==="23505"||(!res.error&&!res.data))throw Error("Outro colaborador alterou este compromisso. Feche o editor, atualize a agenda e tente novamente.");
   fail(res.error);return record?res.data:null;
 }
-window.NexusAgenda={access,login,logout,rows,write};
+window.IrisAgenda={access,login,logout,rows,write};
 })();
