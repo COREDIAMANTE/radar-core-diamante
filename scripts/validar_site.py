@@ -67,6 +67,8 @@ for page in PAGES:
     html = page.read_text(encoding="utf-8")
     if not re.search(r'<span class="core-iris-name">IRIS</span>\s*<span class="core-iris-subtitle">Inteligência Regulatória e Informação Setorial</span>', html) or 'CORE | IRIS — ' not in html:
         ERRORS.append(f"{page.name}: assinatura institucional IRIS ausente")
+    if "Horizonte Regulatório" in html or 'aria-label="Horizonte de Atividades"' not in html:
+        ERRORS.append(f"{page.name}: nome do módulo Horizonte de Atividades divergente")
     parser = Scan()
     try:
         parser.feed(html)
@@ -195,7 +197,7 @@ for data in (ROOT / "dados").glob("*.json"):
             main_html = (ROOT / "index.html").read_text(encoding="utf-8")
             for day in re.findall(r'horizonte\.html\?data=([0-9-]+)', main_html):
                 if day not in dates:
-                    raise ValueError(f"Atalho do Radar sem evento no Horizonte em {day}")
+                    raise ValueError(f"Atalho do Radar sem evento no Horizonte de Atividades em {day}")
         if data.name == "contribuicoes.json":
             if parsed.get("versao") != 1 or not isinstance(parsed.get("consultas"), list):
                 raise ValueError("Base de contribuições inválida")
