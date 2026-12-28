@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-28",
   "repositorio": "COREDIAMANTE/radar-core-diamante",
   "descricao": "Cadastro canônico de fontes, metodologia e histórico de evidências do Radar CORE. Cadastro não equivale a validação dos valores publicados.",
   "fontes": [
@@ -51,7 +51,7 @@
       "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "21/12: ANP aprova consulta de 15 dias sobre entidade administradora de mercado organizado de gás; aguardar aviso."
+      "validacao": "28/12: CP ANP 35/2026 aberta, contribuições 24/12/2026 a 07/01/2027; página oficial específica e aviso localizado."
     },
     {
       "id": "F006",
@@ -315,7 +315,7 @@
       "tipo": "primaria",
       "acesso": "público",
       "metodo": "Registrar a notícia específica, data de divulgação e data da agenda. Separar estudo, consulta, agenda e decisão vigente.",
-      "validacao": "COs 1003/26, 1004/26, 1005/26, 1007/26, 1009/26, 1011/26 e 1012/26, confirmados na CCEE."
+      "validacao": "COs 1003/26, 1004/26, 1005/26, 1007/26, 1009/26, 1011/26 e 1012/26, confirmados na CCEE. Em 28/12: CO 1024/26 de 23/12, cadernos de regras de janeiro/2027."
     },
     {
       "id": "F033",
@@ -5482,6 +5482,142 @@
       "edicao": "2026-12-22",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/assuntos/noticias/"
+    },
+    {
+      "id": "EVID-ATOS-20261228-01",
+      "fonte_id": "F005",
+      "url_documento": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-publica-no-35-2026",
+      "titulo": "Aviso de Consulta Pública ANP nº 35/2026 · Entidade administradora do mercado organizado de gás",
+      "data_publicacao": "2026-12-23",
+      "data_referencia_inicio": "2026-12-24",
+      "data_referencia_fim": "2027-01-07",
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Formaliza a abertura da CP nº 35/2026 (processo nº 48610.215344/2026-15) sobre a minuta de acordo de cooperação para habilitar provisoriamente entidade administradora do mercado organizado de gás natural, nos termos do art. 32 da Lei nº 14.134/2021. Contribuições exclusivamente escritas, de 24/12/2026 a 07/01/2027, por formulário eletrônico. Não há audiência pública prevista. DOU de 23/12, Seção 3, p. 140.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Aviso localizado em espelho do DOU de 23/12, Seção 3, p. 140; datas e objeto conferidos na página oficial específica da ANP.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas"
+    },
+    {
+      "id": "EVID-ATOS-20261228-02",
+      "fonte_id": "F032",
+      "url_documento": "https://www.ccee.org.br/web/guest/-/co-publicacao-das-regras-de-comercializacao-versao-jan-2027",
+      "titulo": "CO CCEE nº 1024/2026 · Publicação dos cadernos de Regras de Comercialização de 2027",
+      "data_publicacao": "2026-12-23",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "A CCEE disponibilizou os cadernos aprovados pela REN ANEEL nº 1.188/2026, com vigência geral em janeiro de 2027. Entre as alterações estão equacionamento de débitos no MCP quando há suspensão contratual, tratamento da receita de leilões de parcela única, pagamento e recebimento de encargos de perfis com carga e usina, exportação de térmicas (Portaria nº 86/2024) e operação diferenciada (Portaria nº 88/2024). O comunicado também identifica hipóteses de vigência retroativa, sem estendê-las indistintamente aos demais módulos.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Comunicado oficial CCEE 1024/26, publicação 23/12 às 15h56; desdobramento da REN 1.188 e CP ANEEL 30/2026.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.ccee.org.br/web/guest/noticias"
+    },
+    {
+      "id": "EVID-ATOS-20261228-03",
+      "fonte_id": "F023",
+      "url_documento": "https://www.in.gov.br/web/dou/-/despacho-n-4.942-de-22-de-dezembro-de-2026-752633603",
+      "titulo": "Despacho ANEEL nº 4.942/2026 · Suspensão parcial da reforma tributária no setor elétrico",
+      "data_publicacao": "2026-12-24",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": "2027-02-28",
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Em cumprimento às decisões nas ADIs 8.053/DF e 8.071/DF, a ANEEL suspende de 01/01 a 28/02/2027 as disposições das RENs nº 1.181 e 1.182/2026 incompatíveis com a decisão do STF. As disposições suspensas passam a observar 01/03/2027, ressalvadas decisões supervenientes. A medida não revoga as resoluções nem impede providências preparatórias compatíveis. A REN 1.182 prevê ajustes nos preços e receitas de contratos regulados e exclusão do PIS/Cofins dos CVUs; as unidades competentes devem identificar os atos afetados. Não há novos CVUs individuais homologados neste despacho. Processos nº 48500.028921/2026-70 e 48500.028922/2026-14. DOU, Seção 1, p. 83.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Íntegra oficial do despacho no DOU de 24/12, Seção 1, p. 83; contexto tributário corroborado pela nota conjunta RFB/CGIBS de 23/12.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/legislacao"
+    },
+    {
+      "id": "EVID-ATOS-20261228-04",
+      "fonte_id": "F003",
+      "url_documento": "https://www.in.gov.br/web/dou/-/portaria-sntep/mme-n-3.277-de-23-de-dezembro-de-2026-752642521",
+      "titulo": "Portaria SNTEP/MME nº 3.277/2026 · Prorrogação da CP 243/2026 (flexibilidade operativa)",
+      "data_publicacao": "2026-12-24",
+      "data_referencia_inicio": "2026-12-24",
+      "data_referencia_fim": "2027-02-01",
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Altera a Portaria SNTEP/MME nº 3.268/2026 e prorroga o prazo para contribuições à CP 243/2026, relativa à metodologia e às métricas de avaliação da flexibilidade operativa do SIN, de 11/01/2027 para 01/02/2027. As contribuições podem ser apresentadas no portal do MME ou no Brasil Participativo. Processo nº 48340.004797/2026-37. DOU, Seção 1, p. 83.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Íntegra oficial da Portaria no DOU de 24/12, Seção 1, p. 83; prazo confirmado pelo MME.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/mme/pt-br/servicos/consultas-publicas"
+    },
+    {
+      "id": "EVID-ATOS-20261228-05",
+      "fonte_id": "F003",
+      "url_documento": "https://www.in.gov.br/web/dou/-/portaria-sntep/mme-n-3.276-de-22-de-dezembro-de-2026-752632265",
+      "titulo": "Portaria SNTEP/MME nº 3.276/2026 · Prorrogação da consulta sobre fatores de emissão de CO₂",
+      "data_publicacao": "2026-12-24",
+      "data_referencia_inicio": "2026-12-24",
+      "data_referencia_fim": "2027-01-29",
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Altera a Portaria SNTEP/MME nº 3.271/2026 e amplia para 45 dias o período da CP nº 10.243/2026, sobre a padronização da coleta, cálculo e divulgação dos fatores de emissão de CO₂ do setor elétrico. O MME confirma a prorrogação de 04/01/2027 para 29/01/2027. A proposta trata das margens de construção e operação do SIN e coleta de dados dos sistemas isolados. Processo nº 48360.000037/2025-31. DOU, Seção 1, p. 83.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Íntegra oficial da Portaria no DOU de 24/12, Seção 1, p. 83; data final expressamente confirmada no comunicado do MME de 24/12.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/mme/pt-br/servicos/consultas-publicas"
+    },
+    {
+      "id": "EVID-ATOS-20261228-06",
+      "fonte_id": "F023",
+      "url_documento": "https://www.in.gov.br/web/dou/-/despacho-n-4.964-de-8-de-dezembro-de-2026-752641889",
+      "titulo": "Despacho ANEEL nº 4.964/2026 · Diretrizes complementares do Monitoramento Prudencial",
+      "data_publicacao": "2026-12-24",
+      "data_referencia_inicio": "2026-12-24",
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Formaliza o encerramento das CPs nº 33/2025 e 17/2026 e as diretrizes da REN nº 1.187/2026. A ANEEL determina à CCEE propostas em 90 dias sobre risco de crédito (parcelas inicialmente nulas) e divulgação de dados de contabilização; em 120 dias, sobre modulação do Fator de Alavancagem, tratamento de curtailment nas declarações de geradores e risco de submercado. A eficácia do desligamento associativo e da restrição temporária superior a seis meses no PSM depende de manifestação prévia da ANEEL. DOU, Seção 1, p. 83.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Íntegra oficial do despacho no DOU de 24/12, Seção 1, p. 83. Desdobramento da REN 1.187/2026.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/legislacao"
+    },
+    {
+      "id": "EVID-ATOS-20261228-07",
+      "fonte_id": "F041",
+      "url_documento": "https://juridicoempauta.com.br/materia/1475199-retificacao-diretoria-colegiada-agencia-nacional-de-energia-eletrica",
+      "titulo": "Retificação da REN ANEEL nº 1.187/2026 · Prazos do Monitoramento Prudencial e PSM",
+      "data_publicacao": "2026-12-24",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Retifica o art. 11 para explicitar a aprovação dos PdCs 1.4, 1.7 e 1.9, vigentes a partir de 01/01/2027, e substitui a tabela de implantação do Manual de Cálculo. Medidas sem alteração sistêmica (risco adicional e deduções do PLA) têm aplicação imediata; etapas seguintes: 7 meses para declarações e contrapartes, 11 meses para precificação do recurso de geração e aprimoramentos do FA, e 18 meses para divulgação do FA, risco de crédito e validação de portfólios. DOU, Seção 1, p. 84.",
+      "status_validacao": "fonte_secundaria_espelho_dou",
+      "metodo": "Íntegra em espelho do DOU de 24/12, Seção 1, p. 84; cronograma de implantação corroborado pelo CO CCEE nº 1004/26. A página certificada do DOU não retornou texto extraível.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://juridicoempauta.com.br/orgao/ministerio-de-minas-e-energia--agencia-nacional-de-energia-eletrica"
+    },
+    {
+      "id": "EVID-ATOS-20261228-08",
+      "fonte_id": "F023",
+      "url_documento": "https://www.in.gov.br/web/dou/-/despacho-n-4.983-de-24-de-dezembro-de-2026-752676740",
+      "titulo": "Despacho ANEEL nº 4.983/2026 · Suspensão da revisão dos contratos do Ambiente Livre",
+      "data_publicacao": "2026-12-28",
+      "data_referencia_inicio": "2027-01-01",
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Suspende, até decisão posterior, a vigência da revisão 6.0 do Submódulo 3.1 dos Procedimentos de Comercialização, que começaria em 01/01/2027. Permanece aplicável a revisão 5.0. A CCEE deverá apresentar em 30 dias da publicação proposta atualizada para a separação do registro de contratos e dos montantes das operações, com complementações técnicas e operacionais. Processos nº 48500.905020/2023-67, 48500.010966/2026-98 e 48500.020414/2026-98. DOU, Seção 1, p. 51.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Íntegra oficial do despacho no DOU de 28/12, Seção 1, p. 51.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/legislacao"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -5951,7 +6087,7 @@
   },
   "monitoramento_atos_aneel": {
     "versao": 1,
-    "atualizado_em": "2026-12-22",
+    "atualizado_em": "2026-12-28",
     "objetivo": "Identificar atos de materialidade regulatória, contratual, econômica ou operacional para a Diamante, seus ativos e processos efetivamente acompanhados pelo CORE; incluir atos setoriais somente quando houver nexo concreto.",
     "escopo": [
       "Despachos, resoluções, avisos, decisões, pautas e resultados de reuniões de diretoria",
@@ -5978,17 +6114,17 @@
     "validacao": "Validar documento primário ANEEL/DOU. Falha de acesso ou ausência em coleta parcial não significa ausência de publicação.",
     "estado_operacional": "Regras editoriais cadastradas; coleta automática de atos e alertas de prazo ainda dependem de implementação e validação.",
     "ultima_revisao_editorial": {
-      "data": "2026-12-22",
-      "inicio": "2026-12-02",
-      "fim": "2026-12-22",
+      "data": "2026-12-28",
+      "inicio": "2026-12-22",
+      "fim": "2026-12-28",
       "status": "revisao_parcial_fontes_oficiais_e_espelhos",
-      "novos_registros": 10,
-      "candidatos_despachos_integras_lidas": 36,
+      "novos_registros": 8,
       "observacoes": [
-        "Foram consultadas listagens e textos de atos ANEEL em espelhos do DOU, notícias e documentos oficiais das instituições; páginas de 02 a 18/12 disponíveis no espelho consultado, buscas dirigidas para 21 e 22/12. O DOU oficial não permitiu leitura integral de todos os dias; cobertura não exaustiva.",
-        "Não foi validado novo ato nominal de Pecém I, Pecém II ou Porto do Itaqui, nem nova retificação individual do Despacho nº 4.583. Despacho 4.729/2026 refere-se a UTE Camil Cambaí, no município de Itaqui/RS, sem nexo com a UTE Porto do Itaqui.",
-        "Despacho nº 4.886/2026 sobre Procedimentos de Rede foi localizado em notícia setorial; íntegra e data de publicação oficial não validadas nesta consulta, por isso não cadastrado como ato.",
-        "CPs ANEEL 48 e 50 excluídas por orientação expressa. Os registros de coleta automática permanecem intactos."
+        "Busca editorial nas fontes oficiais e nos espelhos indexados do DOU, com sobreposição em 22/12 à revisão anterior. Acesso às íntegras individuais de atos selecionados; cobertura do DOU não integral.",
+        "Despachos 4.942, 4.964 e 4.983 e Portarias 3.276 e 3.277 conferidos no DOU oficial. CP ANP 35 confirmada no portal oficial da agência; CO 1024/26 na CCEE. Retificação da REN 1.187/2026 localizada em espelho integral, com cronograma corroborado pelo CO CCEE 1004/26.",
+        "Despacho 4.886/2026, Procedimentos de Rede, localizado em duas fontes secundárias, com indicação de DOU 21/12, Seção 1, p. 89; nova tentativa de acesso ao DOU e à ANEEL sem íntegra extraível. Mantido fora do histórico até validação primária.",
+        "Sem novo ato nominal validado de CTJL, Pecém I, Pecém II ou Itaqui; não se conclui inexistência. Excluídos atos de terceiros e de segmentos sem nexo material demonstrado. CPs excluídas por orientação anterior não foram reinseridas.",
+        "Preservados metadados e resultados da coleta automática, que permanece inconclusiva."
       ]
     }
   },
