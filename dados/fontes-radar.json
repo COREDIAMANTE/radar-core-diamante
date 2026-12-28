@@ -417,8 +417,52 @@
       "url": "https://atlaspublico.com.br/",
       "tipo": "complementar",
       "acesso": "público",
-      "metodo": "Examinar íntegra e data de publicação, conferir em órgão emissor; identificar links secundários.",
-      "validacao": "Consultado em 22/12/2026 para REN 1187 e 1188 e Portaria SNTEP 3271."
+      "metodo": "Examinar íntegra e data de publicação, conferir em órgão emissor; identificar links secundários. Consultar por órgão, data, seção e edições extras/suplementares, usando pesquisa temática.",
+      "validacao": "Consultado em 22/12/2026 para REN 1187 e 1188 e Portaria SNTEP 3271. Em 28/12: Portaria Normativa MME 147/2026 localizada em edição extra e confrontada com publicação oficial."
+    },
+    {
+      "id": "F043",
+      "orgao": "MME",
+      "assunto": "Legislação MME — portarias normativas, portarias e alterações",
+      "url": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias",
+      "tipo": "primaria",
+      "acesso": "público",
+      "metodo": "Consulta obrigatória à lista do ano corrente, ano anterior na virada do ano, paginação e documentos individuais. Identificar número, objeto, íntegra, data DOU, vigência e efeitos. Examinar atos que alteram outras normas ainda que o título não explicite seu conteúdo.",
+      "validacao": "28/12/2026: Portaria Normativa MME 147/2026; PDF oficial e DOU de 21/12, Seção 1 Extra B, p. 19, conferidos."
+    },
+    {
+      "id": "F044",
+      "orgao": "Imprensa Nacional / DOU",
+      "assunto": "Diário Oficial da União — pesquisa, edições ordinárias, extras e suplementos",
+      "url": "https://pesquisa.in.gov.br/imprensa/core/start.action",
+      "tipo": "primaria",
+      "acesso": "público; extração automatizada pode ser incompleta",
+      "rotas": {
+        "leitura": "https://www.in.gov.br/leiturajornal",
+        "busca": "https://www.in.gov.br/consulta"
+      },
+      "metodo": "Consultar os índices de todas as edições, incluindo extras múltiplas e suplementos, em janela móvel dos sete dias anteriores mais o dia corrente. Priorizar seções 1 e 3 e demais atos pertinentes. Validar documento específico, órgão, edição, seção, página e publicação. Registrar indisponibilidade por edição; nunca presumir ausência.",
+      "validacao": "28/12/2026: índice oferece pesquisa de jornais, extras e suplementos; íntegra DOU da Portaria Normativa MME 147/2026 confirmada."
+    },
+    {
+      "id": "F045",
+      "orgao": "Imprensa Nacional / INLABS",
+      "assunto": "DOU em XML e PDF — varredura documental de edições",
+      "url": "https://inlabs.in.gov.br/acessar.php",
+      "tipo": "primaria",
+      "acesso": "conta autorizada; credenciais ausentes na última execução registrada",
+      "metodo": "Usar INLABS_EMAIL e INLABS_PASSWORD exclusivamente via GitHub Actions Secrets. Enumerar arquivos disponíveis por data e seção, incluindo edições extras e suplementares; ler títulos, metadados e corpo integral em janela móvel dos sete dias anteriores mais o dia corrente. Confirmar publicação certificada no DOU; sem credenciais ou arquivo, recorrer às demais fontes e registrar cobertura parcial.",
+      "validacao": "28/12/2026: portal oficial de XML/PDF localizado; integração operacional não validada; depende de credenciais."
+    },
+    {
+      "id": "F046",
+      "orgao": "Portal ComexBR",
+      "assunto": "Espelho complementar de atos do DOU sobre exportação e comércio exterior",
+      "url": "https://portalcomexbr.com/",
+      "tipo": "complementar",
+      "acesso": "público; pesquisa indexada",
+      "metodo": "Usar somente como alerta de atos pertinentes a exportação/importação de energia, com validação no DOU ou no órgão emissor; nunca como substituto da fonte primária.",
+      "validacao": "28/12/2026: reprodução da Portaria Normativa MME 147/2026 localizada e confrontada com DOU."
     }
   ],
   "indicadores": [
@@ -557,7 +601,8 @@
     "especial_publico_tecnico": "Público profissional do setor elétrico: escrever para especialistas. Priorizar dados inéditos, números, requisitos específicos, regras contratuais, atos e prazos. Eliminar definições elementares (MW/MWh, atribuições ordinárias de órgãos), perguntas introdutórias, exemplos didáticos, comentários óbvios, ressalvas redundantes e repetição de tabelas. Preservar qualificações materiais dos dados, como resultado provisório, data-base e natureza de estimativas.",
     "navegacao_edicoes": "Seletor sincronizado automaticamente por scripts/sincronizar_edicoes.py antes da publicação Pages. Todas as páginas regulares devem listar a edição atual e todos os arquivos edicoes/YYYY-MM-DD.html em ordem decrescente, com aria-current=page exclusivo da edição aberta. O validador bloqueia listas incompletas ou duplicadas. Não incluir a página dos leilões no seletor regular.",
     "exclusoes_monitor_22_12": "Por orientação expressa do CORE em 22/12/2026, retirar as CPs ANEEL 048/2026 e 050/2026 do acompanhamento ativo e do Horizonte de Atividades; preservar edições e evidências históricas. Notícias e notas laterais devem permanecer neutras, sem recomendações ou referências à Diamante, ressalvados registros próprios dos processos acompanhados.",
-    "acesso_atos_do_dia": "Atos do Dia deve aparecer exclusivamente no menu lateral de módulos do IRIS; não inserir atalho de Atos do Dia no cabeçalho da página do Radar, atual ou arquivada. Preservar os demais botões, os atos registrados e a navegação."
+    "acesso_atos_do_dia": "Atos do Dia deve aparecer exclusivamente no menu lateral de módulos do IRIS; não inserir atalho de Atos do Dia no cabeçalho da página do Radar, atual ou arquivada. Preservar os demais botões, os atos registrados e a navegação.",
+    "cobertura_regulatoria": "Pesquisa regulatória obrigatória (Radar semanal e Atos do Dia): consultar MME legislação/portarias (F043), DOU (F044), INLABS quando autorizado (F045), ANEEL e demais órgãos pertinentes; cruzar espelhos F041/F042/F046. Verificar edições ordinárias, todas as extras e suplementos, inclusive republicações e retificações, nos sete dias anteriores mais o dia corrente, com sobreposição ao último corte e ampliação se houver lacuna. Buscar por nome/CNPJ e por objeto, mesmo sem menção nominal: geração termelétrica, exportação/importação de energia, carvão, gás natural, inflexibilidade, despacho, CVU, CER, CRCAP, receita fixa, CONER, recontabilização, CCEE, comercialização, regras e procedimentos, consultas, prazos e capacidade. Ler íntegra de atos modificadores, confirmar pertinência material e deduplicar por órgão, tipo, número, ano e publicação; não presumir efeitos individuais. Registrar data efetiva e cobertura por fonte; falha não equivale a ausência. Janela de recuperação não autoriza republicação de notícia antiga na edição semanal."
   },
   "historico_evidencias": [
     {
@@ -5618,6 +5663,25 @@
       "edicao": "atos-2026-12-28",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/legislacao"
+    },
+    {
+      "id": "EVID-ATOS-20261228-PN147",
+      "fonte_id": "F044",
+      "url_documento": "https://www.in.gov.br/web/dou/-/portaria-normativa-mme-n-147-de-18-de-dezembro-de-2026-751972254",
+      "titulo": "Portaria Normativa MME nº 147/2026 · Exportação de energia elétrica e contratos termelétricos",
+      "data_publicacao": "2026-12-21",
+      "data_referencia_inicio": "2026-01-01",
+      "data_referencia_fim": null,
+      "coletado_em": "2026-12-28",
+      "unidade": null,
+      "valor_ou_resumo": "Altera os arts. 2º e 4º da Portaria Normativa MME nº 86/2024: comercializadores responsáveis pela exportação de energia elétrica devem se cadastrar na CCEE, desde que autorizados pelo MME. A regra do caput do art. 4º não se aplica a usinas termelétricas contratadas por lei específica, que devem observar as diretrizes de exportação previstas nos respectivos contratos, quando cabível. Vigência na publicação, com efeitos retroativos a 01/01/2026. Processo nº 48370.000570/2019-36. DOU de 21/12, edição 239-B, Seção 1 Extra B, p. 19.",
+      "status_validacao": "fonte_primaria_documento",
+      "metodo": "Íntegra no DOU, edição 239-B, Seção 1 Extra B, p. 19; corroborada pelo PDF oficial do MME; inclusão retroativa sem presumir efeitos contratuais individuais.",
+      "edicao": "atos-2026-12-28",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://pesquisa.in.gov.br/imprensa/core/start.action",
+      "fonte_complementar": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-147-2026.pdf",
+      "espelho_dou": "https://atlaspublico.com.br/regulacao/dou/portaria-normativa-mme-n-147-de-18-de-dezembro-de-2026-1059641"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -5644,6 +5708,7 @@
     "passos": [
       "Ler cadastro, edição atual e histórico",
       "Buscar notícias relevantes desde o corte anterior nos portais das instituições cadastradas e validar documentos exatos",
+      "Pesquisa regulatória obrigatória (Radar semanal e Atos do Dia): consultar MME legislação/portarias (F043), DOU (F044), INLABS quando autorizado (F045), ANEEL e demais órgãos pertinentes; cruzar espelhos F041/F042/F046. Verificar edições ordinárias, todas as extras e suplementos, inclusive republicações e retificações, nos sete dias anteriores mais o dia corrente, com sobreposição ao último corte e ampliação se houver lacuna. Buscar por nome/CNPJ e por objeto, mesmo sem menção nominal: geração termelétrica, exportação/importação de energia, carvão, gás natural, inflexibilidade, despacho, CVU, CER, CRCAP, receita fixa, CONER, recontabilização, CCEE, comercialização, regras e procedimentos, consultas, prazos e capacidade. Ler íntegra de atos modificadores, confirmar pertinência material e deduplicar por órgão, tipo, número, ano e publicação; não presumir efeitos individuais. Registrar data efetiva e cobertura por fonte; falha não equivale a ausência. Janela de recuperação não autoriza republicação de notícia antiga na edição semanal.",
       "Consultar e conferir os dados de mercado e cada um dos sete CVUs nas fontes confiáveis cadastradas",
       "Registrar evidências, períodos e pendências; sem novo valor, preservar valor e data de referência",
       "Arquivar integralmente a edição anterior sem sobrescrever versões e atualizar Edições anteriores",
@@ -6086,7 +6151,7 @@
     }
   },
   "monitoramento_atos_aneel": {
-    "versao": 1,
+    "versao": 2,
     "atualizado_em": "2026-12-28",
     "objetivo": "Identificar atos de materialidade regulatória, contratual, econômica ou operacional para a Diamante, seus ativos e processos efetivamente acompanhados pelo CORE; incluir atos setoriais somente quando houver nexo concreto.",
     "escopo": [
@@ -6094,7 +6159,8 @@
       "Abertura, prorrogação, retificação, suspensão, reabertura e encerramento de consultas públicas e tomadas de subsídios",
       "Procedimentos de Rede ONS, modalidades de operação, despacho termelétrico, CVU e inflexibilidade",
       "CER, receita fixa, reequilíbrio econômico-financeiro, reajustes, CCEE e recontabilização",
-      "LRCAP, leilões, segurança energética, combustíveis, transmissão e acesso com possível efeito nos ativos"
+      "LRCAP, leilões, segurança energética, combustíveis, transmissão e acesso com possível efeito nos ativos",
+      "Portarias normativas MME, atos modificadores e contratos de exportação/importação de energia, CONER, compensação, termelétricas contratadas por lei e cadastramento CCEE, mesmo sem menção nominal aos ativos."
     ],
     "ativos": [
       "Diamante Geração de Energia",
@@ -6111,8 +6177,8 @@
     },
     "controle_prazos": "Registrar publicação, prazo anterior, novo prazo, fonte oficial, data de verificação, dias restantes e situação; avisar antes do encerramento. Nunca afirmar nova data sem documento oficial.",
     "historico": "Atribuir cada ato à data efetiva de publicação; inclusões retroativas devem ser identificadas.",
-    "validacao": "Validar documento primário ANEEL/DOU. Falha de acesso ou ausência em coleta parcial não significa ausência de publicação.",
-    "estado_operacional": "Regras editoriais cadastradas; coleta automática de atos e alertas de prazo ainda dependem de implementação e validação.",
+    "validacao": "Validar documento primário do órgão emissor ou DOU, preferencialmente versão certificada; cruzar portal institucional e espelhos para descoberta. Falha de acesso ou ausência em coleta parcial não significa ausência de publicação.",
+    "estado_operacional": "Protocolo editorial ampliado; coleta INLABS depende de credenciais e teste real. Candidatos exigem conferência editorial.",
     "ultima_revisao_editorial": {
       "data": "2026-12-28",
       "inicio": "2026-12-22",
@@ -6124,8 +6190,29 @@
         "Despachos 4.942, 4.964 e 4.983 e Portarias 3.276 e 3.277 conferidos no DOU oficial. CP ANP 35 confirmada no portal oficial da agência; CO 1024/26 na CCEE. Retificação da REN 1.187/2026 localizada em espelho integral, com cronograma corroborado pelo CO CCEE 1004/26.",
         "Despacho 4.886/2026, Procedimentos de Rede, localizado em duas fontes secundárias, com indicação de DOU 21/12, Seção 1, p. 89; nova tentativa de acesso ao DOU e à ANEEL sem íntegra extraível. Mantido fora do histórico até validação primária.",
         "Sem novo ato nominal validado de CTJL, Pecém I, Pecém II ou Itaqui; não se conclui inexistência. Excluídos atos de terceiros e de segmentos sem nexo material demonstrado. CPs excluídas por orientação anterior não foram reinseridas.",
-        "Preservados metadados e resultados da coleta automática, que permanece inconclusiva."
-      ]
+        "Preservados metadados e resultados da coleta automática, que permanece inconclusiva.",
+        "Complemento retroativo verificado em 28/12: Portaria Normativa MME 147/2026 publicada em 21/12, edição 239-B, Seção 1 Extra B, p. 19. Não altera a janela registrada da revisão anterior."
+      ],
+      "complementos_retroativos": 1
+    },
+    "protocolo_pesquisa": {
+      "janela": "sete dias anteriores + dia corrente; ampliar se lacuna",
+      "fontes_obrigatorias": [
+        "F043",
+        "F044",
+        "F045",
+        "F023",
+        "F002",
+        "F003",
+        "F004",
+        "F032"
+      ],
+      "fontes_complementares": [
+        "F041",
+        "F042",
+        "F046"
+      ],
+      "regra": "Pesquisa regulatória obrigatória (Radar semanal e Atos do Dia): consultar MME legislação/portarias (F043), DOU (F044), INLABS quando autorizado (F045), ANEEL e demais órgãos pertinentes; cruzar espelhos F041/F042/F046. Verificar edições ordinárias, todas as extras e suplementos, inclusive republicações e retificações, nos sete dias anteriores mais o dia corrente, com sobreposição ao último corte e ampliação se houver lacuna. Buscar por nome/CNPJ e por objeto, mesmo sem menção nominal: geração termelétrica, exportação/importação de energia, carvão, gás natural, inflexibilidade, despacho, CVU, CER, CRCAP, receita fixa, CONER, recontabilização, CCEE, comercialização, regras e procedimentos, consultas, prazos e capacidade. Ler íntegra de atos modificadores, confirmar pertinência material e deduplicar por órgão, tipo, número, ano e publicação; não presumir efeitos individuais. Registrar data efetiva e cobertura por fonte; falha não equivale a ausência. Janela de recuperação não autoriza republicação de notícia antiga na edição semanal."
     }
   },
   "previa_2026_12_08": {
