@@ -453,7 +453,8 @@
       "status": "registro_editorial_retroativo",
       "candidatos_verificados": null,
       "avisos": [
-        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU."
+        "Inclusão editorial retroativa em 22/12/2026; não equivale à varredura integral do DOU.",
+        "Complemento retroativo em 28/12/2026: PN MME 147/2026, publicação efetiva em edição extra de 21/12."
       ],
       "atos": [
         {
@@ -470,6 +471,24 @@
           "status": "consulta_aprovada_divulgacao_oficial_aviso_pendente",
           "resumo": "A Diretoria da ANP aprovou a realização de consulta pública por 15 dias sobre minuta de acordo de cooperação para habilitação provisória da entidade administradora de mercado organizado de gás natural, nos termos do art. 32 da Lei nº 14.134/2021. A entidade atuará no registro de contratos e na administração da plataforma de negociação. A aprovação não equivale à abertura da consulta; o aviso com datas de início e encerramento ainda não foi localizado. Desdobramento: Aviso de CP ANP nº 35/2026 publicado em 23/12; contribuições entre 24/12/2026 e 07/01/2027.",
           "coletado_em": "2026-12-22",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "Portaria Normativa MME nº 147/2026 · Exportação de energia elétrica e contratos termelétricos",
+          "url": "https://www.in.gov.br/web/dou/-/portaria-normativa-mme-n-147-de-18-de-dezembro-de-2026-751972254",
+          "fonte_complementar": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-147-2026.pdf",
+          "data_dou": "2026-12-21",
+          "data_ato": "2026-12-18",
+          "veiculo_publicacao": "DOU",
+          "ativos": [
+            "Geração termelétrica",
+            "Exportação de energia",
+            "Comercialização",
+            "CCEE"
+          ],
+          "status": "publicacao_dou_conferida",
+          "resumo": "Altera os arts. 2º e 4º da Portaria Normativa MME nº 86/2024: comercializadores responsáveis pela exportação de energia elétrica devem se cadastrar na CCEE, desde que autorizados pelo MME. A regra do caput do art. 4º não se aplica a usinas termelétricas contratadas por lei específica, que devem observar as diretrizes de exportação previstas nos respectivos contratos, quando cabível. Vigência na publicação, com efeitos retroativos a 01/01/2026. Processo nº 48370.000570/2019-36. DOU de 21/12, edição 239-B, Seção 1 Extra B, p. 19.",
+          "coletado_em": "2026-12-28",
           "publicado_leis_org": null
         }
       ]
@@ -693,7 +712,9 @@
       "Despachos 4.942, 4.964 e 4.983 e Portarias 3.276 e 3.277 conferidos no DOU oficial. CP ANP 35 confirmada no portal oficial da agência; CO 1024/26 na CCEE. Retificação da REN 1.187/2026 localizada em espelho integral, com cronograma corroborado pelo CO CCEE 1004/26.",
       "Despacho 4.886/2026, Procedimentos de Rede, localizado em duas fontes secundárias, com indicação de DOU 21/12, Seção 1, p. 89; nova tentativa de acesso ao DOU e à ANEEL sem íntegra extraível. Mantido fora do histórico até validação primária.",
       "Sem novo ato nominal validado de CTJL, Pecém I, Pecém II ou Itaqui; não se conclui inexistência. Excluídos atos de terceiros e de segmentos sem nexo material demonstrado. CPs excluídas por orientação anterior não foram reinseridas.",
-      "Preservados metadados e resultados da coleta automática, que permanece inconclusiva."
-    ]
+      "Preservados metadados e resultados da coleta automática, que permanece inconclusiva.",
+      "Portaria Normativa MME 147/2026: inclusão retroativa em 21/12, com íntegra do DOU e PDF MME confirmados em 28/12."
+    ],
+    "complementos_retroativos": 1
   }
 }
