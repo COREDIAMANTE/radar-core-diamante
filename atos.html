@@ -54,9 +54,13 @@ label{color:#e5a767}
 </style><link rel="stylesheet" href="https://corediamante.github.io/radar-core-diamante/assets/core-modules.css?v=10">
 <script defer src="https://corediamante.github.io/radar-core-diamante/assets/core-modules.js?v=10"></script>
 <style>.core-module-link{position:relative}.core-module-link .iris-lock{position:absolute!important;width:13px!important;height:13px!important;right:3px;top:3px;color:#d49a45;pointer-events:none}</style><style>
-/* Histórico de publicações: cartões por data e detalhes em diálogo */
-.acts-toolbar{display:flex;align-items:flex-end;gap:24px;justify-content:space-between;padding:19px 22px;margin:0 0 26px}.acts-toolbar .search{max-width:none}.acts-toolbar label{color:#dcecf8}.acts-toolbar .status{margin:0;border:0;padding:0;text-align:right;white-space:nowrap}.coverage-note{margin:-13px 0 24px;color:#b8cce0;line-height:1.5;font-size:12px}.month-group{margin:0 0 30px}.month-heading{font-size:15px;font-weight:700;color:#b7cce0;margin:0 0 12px;text-transform:capitalize;display:flex;align-items:center;gap:14px}.month-heading::after{content:"";height:1px;background:var(--core-line);flex:1}.day-card{border:1px solid var(--core-line);border-radius:12px;background:rgba(17,44,69,.89);margin:0 0 10px;box-shadow:0 5px 18px #0002;overflow:hidden;transition:border-color .16s,background .16s}.day-card.is-open{border-color:#d39755;background:#163752}.day-toggle{width:100%;display:flex;align-items:center;gap:16px;padding:15px 18px;text-align:left;border:0;background:transparent;color:#f0f7fc;font:inherit;cursor:pointer}.day-toggle:focus-visible{outline-offset:-4px}.date-tile{flex:none;width:64px;min-height:66px;display:flex;align-items:center;justify-content:center;flex-direction:column;background:#0b243b;border:1px solid #36566f;border-radius:9px;color:#f2b875;line-height:1.1}.date-tile strong{font-size:28px;font-weight:700;letter-spacing:-1px}.date-tile span{font-size:10px;text-transform:uppercase;letter-spacing:.09em;margin-top:5px;color:#bcd3e5}.day-label{min-width:0;flex:1}.day-label strong{font-size:17px;display:block;font-weight:650;text-transform:capitalize}.day-label span{display:block;font-size:12px;color:#bdd4e7;margin-top:5px}.day-chevron{flex:none;width:12px;height:12px;border-right:2px solid #c2d8eb;border-bottom:2px solid #c2d8eb;transform:rotate(45deg);margin-right:7px;transition:transform .18s}.is-open .day-chevron{transform:rotate(225deg);border-color:#f2b875}.day-content{padding:0 18px 13px 98px}.day-content[hidden]{display:none}.act-list{list-style:none;padding:0;margin:0;border-top:1px solid #ffffff1d}.act-row{border-bottom:1px solid #ffffff15}.act-row:last-child{border:0}.act-button{width:100%;display:flex;gap:14px;align-items:center;text-align:left;padding:13px 12px;color:#eaf5ff;border:0;background:transparent;border-radius:6px;cursor:pointer;font:inherit}.act-button:hover,.act-button:focus-visible{background:#ffffff0b}.act-button-text{min-width:0;flex:1}.act-button-title{font-size:14px;line-height:1.45;font-weight:650;display:block;overflow-wrap:anywhere}.act-button-tags{display:block;font-size:11px;color:#a8c9de;margin-top:5px;line-height:1.5}.act-open-arrow{font-size:20px;color:#e8aa65;flex:none}.act-dialog{border:1px solid #718da5;border-top:3px solid #dd9a50;border-radius:15px;padding:0;width:min(780px,calc(100% - 32px));max-height:calc(100dvh - 48px);background:#102b44;color:#eef5fc;box-shadow:0 22px 90px #0009;overflow:auto}.act-dialog::backdrop{background:rgba(2,11,24,.78);backdrop-filter:blur(4px)}.dialog-head{padding:25px 68px 20px 28px;border-bottom:1px solid var(--core-line);position:relative}.dialog-date{font-size:12px;color:#edb47a;font-weight:700;margin:0 0 10px}.dialog-head h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(21px,3.8vw,30px);font-weight:500;line-height:1.25;margin:0;overflow-wrap:anywhere}.dialog-close{position:absolute;right:19px;top:19px;border:1px solid var(--core-line);border-radius:8px;background:#ffffff08;color:#eaf5ff;width:36px;height:36px;font:24px Arial;cursor:pointer}.dialog-close:hover{background:#ffffff18}.dialog-body{padding:22px 28px 28px}.dialog-body h3{font-size:13px;margin:22px 0 8px;color:#eab57f}.dialog-summary{font-size:15px;line-height:1.8;white-space:pre-line;overflow-wrap:anywhere;margin:0;color:#dcecf7}.dialog-meta{display:grid;gap:8px;margin:20px 0;font-size:13px;line-height:1.5}.dialog-meta:empty{display:none}.dialog-meta>div{padding:10px 12px;background:#ffffff08;border-left:2px solid #d39755;border-radius:4px;overflow-wrap:anywhere}.dialog-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.dialog-links a,.retry-acts{display:inline-flex;align-items:center;text-decoration:none;font:inherit;font-size:13px;font-weight:650;color:#ffe0b6;border:1px solid #bf8a50;border-radius:8px;background:#d78b431a;padding:10px 13px;cursor:pointer}.dialog-links a:hover,.retry-acts:hover{background:#d78b4338}body:has(.act-dialog[open]){overflow:hidden}.no-results{padding:22px;text-align:center;color:#c9dcec}
-@media(max-width:640px){.acts-toolbar{flex-direction:column;align-items:stretch;gap:12px;padding:15px}.acts-toolbar .status{text-align:left;white-space:normal}.day-toggle{padding:12px;gap:12px}.date-tile{width:52px;min-height:57px}.date-tile strong{font-size:23px}.day-label strong{font-size:15px}.day-content{padding:0 12px 10px}.act-button{padding:12px 5px}.dialog-head{padding:22px 55px 18px 19px}.dialog-body{padding:18px 19px 23px}.dialog-close{right:12px;top:12px}.act-dialog{max-height:calc(100dvh - 24px);width:calc(100% - 24px)}}@media(prefers-reduced-motion:reduce){.day-card,.day-chevron{transition:none}}
+/* Consulta de atos: painel mestre-detalhe, com busca global */
+.acts-toolbar{display:flex;align-items:flex-end;gap:20px;justify-content:space-between;padding:17px 20px;margin:0 0 18px}.acts-toolbar .search{max-width:none;min-width:0}.acts-toolbar label{color:#dcecf8}.acts-toolbar .status{margin:0;border:0;padding:0;text-align:right;white-space:nowrap}.search-input-wrap{position:relative}.search-input-wrap svg{width:17px;height:17px;color:#97b7d0;position:absolute;left:13px;top:50%;transform:translateY(-50%);pointer-events:none}.search-input-wrap #busca{padding-left:39px}.coverage-note{margin:0 0 16px;color:#b8cce0;line-height:1.5;font-size:12px}
+.acts-workspace{display:grid;grid-template-columns:minmax(205px,260px) minmax(0,1fr);align-items:start;gap:18px}.date-panel,.publication-panel{background:rgba(13,39,62,.91);border:1px solid var(--core-line);border-radius:12px;overflow:hidden;box-shadow:0 7px 24px #0002;min-width:0}.date-panel{position:sticky;top:16px}.date-panel-heading,.publication-heading{padding:19px 20px;border-bottom:1px solid var(--core-line);background:#ffffff04}.date-panel-heading h2,.publication-heading h2{font-size:16px;font-weight:700;margin:0;color:#eef6fc;line-height:1.35}.date-panel-heading p,.publication-heading p{font-size:12px;color:#a9c5db;margin:5px 0 0;line-height:1.5}.date-list{padding:9px 10px 14px;max-height:min(65vh,650px);overflow:auto;scrollbar-width:thin;scrollbar-color:#58778f transparent}.date-month{margin:13px 9px 6px;color:#a2bcd1;font-size:10px;text-transform:uppercase;letter-spacing:.09em;font-weight:750}.date-choice,.all-results{display:flex;width:100%;align-items:center;gap:9px;justify-content:space-between;background:transparent;color:#dcecf8;border:1px solid transparent;border-radius:7px;padding:10px 9px;text-align:left;cursor:pointer;font:inherit;font-size:13px;line-height:1.4;margin:2px 0}.date-choice:hover,.all-results:hover{background:#ffffff0b}.date-choice[aria-pressed=true],.all-results[aria-pressed=true]{background:#d78b4318;border-color:#d78b4370;color:#ffe1b7;font-weight:700}.date-choice:focus-visible,.all-results:focus-visible{outline-offset:-3px}.date-choice span:first-child{min-width:0}.date-count{color:#a9c5db;background:#ffffff0a;padding:2px 7px;min-width:25px;text-align:center;border-radius:5px;font-size:11px;font-variant-numeric:tabular-nums}.date-choice[aria-pressed=true] .date-count,.all-results[aria-pressed=true] .date-count{color:#ffce96;background:#d78b4326}.all-results{margin-bottom:9px}
+.publication-panel{min-height:348px}.publication-heading{padding:21px 24px}.publication-heading h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(20px,3vw,27px);font-weight:500;text-transform:none}.publication-content{padding:8px 20px 20px}.result-day-title{font-size:12px;font-weight:750;color:#e4ae78;margin:21px 5px 7px;letter-spacing:.025em}.act-list{list-style:none;padding:0;margin:0}.act-row{border-bottom:1px solid #ffffff16}.act-row:last-child{border-bottom:0}.act-button{width:100%;display:flex;gap:14px;align-items:center;text-align:left;padding:19px 10px;color:#eaf5ff;border:0;background:transparent;border-radius:7px;cursor:pointer;font:inherit}.act-button:hover,.act-button:focus-visible{background:#ffffff0b}.act-button-text{min-width:0;flex:1}.act-button-title{font-size:15px;line-height:1.5;font-weight:650;display:block;overflow-wrap:anywhere}.act-button-tags{display:block;font-size:11px;color:#a8c9de;margin-top:7px;line-height:1.5}.act-open-arrow{font-size:20px;color:#e8aa65;flex:none}.no-results{padding:28px 12px;text-align:center;color:#c9dcec;font-size:13px}.date-list .no-results{padding:20px 5px}
+.act-dialog{border:1px solid #718da5;border-top:3px solid #dd9a50;border-radius:15px;padding:0;width:min(780px,calc(100% - 32px));max-height:calc(100dvh - 48px);background:#102b44;color:#eef5fc;box-shadow:0 22px 90px #0009;overflow:auto}.act-dialog::backdrop{background:rgba(2,11,24,.78);backdrop-filter:blur(4px)}.dialog-head{padding:25px 68px 20px 28px;border-bottom:1px solid var(--core-line);position:relative}.dialog-date{font-size:12px;color:#edb47a;font-weight:700;margin:0 0 10px}.dialog-head h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(21px,3.8vw,30px);font-weight:500;line-height:1.25;margin:0;overflow-wrap:anywhere}.dialog-close{position:absolute;right:19px;top:19px;border:1px solid var(--core-line);border-radius:8px;background:#ffffff08;color:#eaf5ff;width:36px;height:36px;font:24px Arial;cursor:pointer}.dialog-close:hover{background:#ffffff18}.dialog-body{padding:22px 28px 28px}.dialog-body h3{font-size:13px;margin:22px 0 8px;color:#eab57f}.dialog-summary{font-size:15px;line-height:1.8;white-space:pre-line;overflow-wrap:anywhere;margin:0;color:#dcecf7}.dialog-meta{display:grid;gap:8px;margin:20px 0;font-size:13px;line-height:1.5}.dialog-meta:empty{display:none}.dialog-meta>div{padding:10px 12px;background:#ffffff08;border-left:2px solid #d39755;border-radius:4px;overflow-wrap:anywhere}.dialog-links{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.dialog-links a,.retry-acts{display:inline-flex;align-items:center;text-decoration:none;font:inherit;font-size:13px;font-weight:650;color:#ffe0b6;border:1px solid #bf8a50;border-radius:8px;background:#d78b431a;padding:10px 13px;cursor:pointer}.dialog-links a:hover,.retry-acts:hover{background:#d78b4338}body:has(.act-dialog[open]){overflow:hidden}.no-results{padding:22px;text-align:center;color:#c9dcec}
+
+@media(max-width:720px){.acts-toolbar{flex-direction:column;align-items:stretch;gap:10px;padding:15px}.acts-toolbar .status{text-align:left;white-space:normal}.acts-workspace{grid-template-columns:minmax(0,1fr);gap:12px}.date-panel{position:static}.date-panel-heading,.publication-heading{padding:14px 16px}.date-list{max-height:220px;padding:5px 10px 10px}.publication-panel{min-height:240px}.publication-content{padding:5px 12px 14px}.act-button{padding:15px 5px}.dialog-head{padding:22px 55px 18px 19px}.dialog-body{padding:18px 19px 23px}.dialog-close{right:12px;top:12px}.act-dialog{max-height:calc(100dvh - 24px);width:calc(100% - 24px)}}
 </style></head><body>
 <!-- CORE MODULE NAV -->
 <div id="core-module-nav"><button type="button" class="core-module-toggle" aria-label="Expandir menu de módulos" aria-expanded="false" aria-controls="core-module-links"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>CORE</span></button><nav id="core-module-links" aria-label="Módulos do CORE | IRIS"><a class="core-module-link" data-module="0" href="https://corediamante.github.io/radar-core-diamante/?view=radar#capa" aria-label="Radar Regulatório e de Mercado"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14l6 6v10M19 4v7h6M5 4v24h12M9 12h9M9 17h8M9 22h4"/><circle class="accent" cx="23" cy="23" r="5"/><path class="accent" d="m27 27 3 3"/></svg><span>Radar Regulatório e de Mercado</span></a>
@@ -67,7 +71,7 @@ label{color:#e5a767}
 <!-- /CORE MODULE NAV -->
 
 <header><div class="top"><div class="core-header-brand"><img class="core-header-logo" src="https://corediamante.github.io/radar-core-diamante/assets/core-white.png" alt="CORE - Comercialização e Regulação" width="220" height="145" decoding="async"><span class="core-iris-brand"><span class="core-iris-name">IRIS</span><span class="core-iris-subtitle">Inteligência Regulatória e Informação Setorial</span></span></div></div></header>
-<main><h1 class="atos-page-title">Atos do Dia</h1><p class="atos-page-subtitle">Publicações oficiais relacionadas ao Grupo Diamante e ao setor elétrico</p><div class="panel acts-toolbar"><div class="search"><label for="busca">Buscar em todas as datas</label><input id="busca" type="search" placeholder="Número do ato, assunto ou usina" disabled></div><div id="estado" class="status" role="status">Consultando o histórico...</div></div><p id="cobertura" class="coverage-note" hidden></p><div id="resultados"></div><div class="foot">Publicações organizadas pela data oficial. A presença de um ato no histórico não implica que ele esteja atualmente em vigor. Consulte a íntegra e eventuais alterações na fonte indicada.</div></main>
+<main><h1 class="atos-page-title">Atos do Dia</h1><p class="atos-page-subtitle">Publicações oficiais relacionadas ao Grupo Diamante e ao setor elétrico</p><div class="panel acts-toolbar"><div class="search"><label for="busca">Buscar em todas as datas</label><div class="search-input-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><input id="busca" type="search" placeholder="Número do ato, assunto ou usina" disabled></div></div><div id="estado" class="status" role="status">Consultando o histórico...</div></div><p id="cobertura" class="coverage-note" hidden></p><div class="acts-workspace"><aside class="date-panel" aria-labelledby="dates-title"><div class="date-panel-heading"><h2 id="dates-title">Histórico de datas</h2><p id="date-description">Data de publicação</p></div><div class="date-list" id="lista-datas"></div></aside><section class="publication-panel" aria-labelledby="publications-title"><div class="publication-heading"><h2 id="publications-title">Publicações</h2><p id="publication-count" aria-live="polite"></p></div><div class="publication-content" id="resultados"></div></section></div><div class="foot">Publicações organizadas pela data oficial. A presença de um ato no histórico não implica que ele esteja atualmente em vigor. Consulte a íntegra e eventuais alterações na fonte indicada.</div></main>
 <dialog class="act-dialog" id="act-dialog" aria-labelledby="act-dialog-title"><div class="dialog-head"><p class="dialog-date" id="act-dialog-date"></p><h2 id="act-dialog-title"></h2><button type="button" class="dialog-close" id="act-dialog-close" aria-label="Fechar detalhes" autofocus>×</button></div><div class="dialog-body"><div id="act-dialog-tags"></div><h3>Resumo do ato</h3><p class="dialog-summary" id="act-dialog-summary"></p><div class="dialog-meta" id="act-dialog-meta"></div><div class="dialog-links" id="act-dialog-links"></div></div></dialog>
 <script>
 
@@ -79,9 +83,10 @@ label{color:#e5a767}
  const normalize=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const tags=a=>Array.isArray(a.ativos)?a.ativos.map(String):[];
  const official=host=>/(^|\.)(gov\.br|jus\.br|leg\.br|ccee\.org\.br|ons\.org\.br)$/i.test(host);
- const selected=new Set();let records=[],lastTrigger=null;
+ const datesArea=$('lista-datas'), publicationsTitle=$('publications-title'), publicationCount=$('publication-count');
+ let records=[],lastTrigger=null,selectedDay=null,searchDay=null;
  const wanted=new URLSearchParams(location.search).get('data');
- if(datePattern.test(wanted||''))selected.add(wanted);
+ if(datePattern.test(wanted||''))selectedDay=wanted;
  function linkFor(url,label){
   if(typeof url!=='string')return null;
   try{const dest=new URL(url);if(dest.protocol!=='https:'||dest.username||dest.password)return null;
@@ -105,45 +110,64 @@ label{color:#e5a767}
  }
  $('act-dialog-close').addEventListener('click',()=>dialog.close());
  dialog.addEventListener('click',e=>{if(e.target!==dialog)return;const b=dialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dialog.close()});
- dialog.addEventListener('close',()=>{if(lastTrigger?.isConnected){const card=lastTrigger.closest('.day-card');if(card&&!card.classList.contains('is-open'))card.querySelector('.day-toggle').focus({preventScroll:true});else lastTrigger.focus({preventScroll:true})}lastTrigger=null});
- function setUrl(day,pinned){const url=new URL(location.href);if(pinned)url.searchParams.set('data',day);else if(url.searchParams.get('data')===day)url.searchParams.delete('data');history.replaceState(null,'',url)}
- function dayCard(day,acts,searching){
-  const card=node('article','day-card'),button=node('button','day-toggle');
-  button.type='button';button.setAttribute('aria-controls','day-'+day);button.setAttribute('aria-expanded','false');
-  const tile=node('span','date-tile');tile.setAttribute('aria-hidden','true');tile.append(node('strong','',day.slice(-2)),node('span','',fmt(day,{month:'short'}).replace('.','')));
-  const label=node('span','day-label');label.append(node('strong','',fmt(day,{weekday:'long',day:'numeric',month:'long'})),node('span','',acts.length+(acts.length===1?' publicação':' publicações')));
-  const arrow=node('span','day-chevron');arrow.setAttribute('aria-hidden','true');button.append(tile,label,arrow);
-  const content=node('div','day-content');content.id='day-'+day;content.hidden=true;
+ dialog.addEventListener('close',()=>{if(lastTrigger?.isConnected)lastTrigger.focus({preventScroll:true});lastTrigger=null});
+ function setUrl(day){const url=new URL(location.href);if(day)url.searchParams.set('data',day);else url.searchParams.delete('data');history.replaceState(null,'',url)}
+ function countLabel(n){return n+' '+(n===1?'publicação':'publicações')}
+ function dayButton(day,n,active,searching){
+  const button=node('button',day?'date-choice':'all-results');button.type='button';button.setAttribute('aria-pressed',String(active));button.setAttribute('aria-controls','resultados');
+  button.append(node('span','',day?formatDate(day):'Todos os resultados'),node('span','date-count',String(n)));
+  button.addEventListener('click',()=>{
+   if(searching)searchDay=day;else{selectedDay=day;setUrl(day)}
+   update(false);
+  });
+  return button;
+ }
+ function actList(acts){
   const list=node('ul','act-list');
-  let pinned=searching||selected.has(day);
-  function expand(open){card.classList.toggle('is-open',open);button.setAttribute('aria-expanded',String(open));content.hidden=!open}
-  for(const {ato} of acts){
-   const item=node('li','act-row'),actButton=node('button','act-button');actButton.type='button';
+  for(const {day,ato} of acts){
+   const item=node('li','act-row'),button=node('button','act-button');button.type='button';
    const txt=node('span','act-button-text');txt.append(node('span','act-button-title',ato.titulo));
    if(tags(ato).length)txt.append(node('span','act-button-tags',tags(ato).join(' · ')));
-   const ar=node('span','act-open-arrow','›');ar.setAttribute('aria-hidden','true');actButton.append(txt,ar);
-   actButton.addEventListener('click',()=>{pinned=true;selected.add(day);expand(true);openAct(day,ato,actButton)});
-   item.append(actButton);list.append(item);
+   const arrow=node('span','act-open-arrow','›');arrow.setAttribute('aria-hidden','true');button.append(txt,arrow);
+   button.addEventListener('click',()=>openAct(day,ato,button));item.append(button);list.append(item);
   }
-  content.append(list);card.append(button,content);
-  button.addEventListener('click',()=>{pinned=!pinned;if(pinned)selected.add(day);else selected.delete(day);expand(pinned);if(!searching)setUrl(day,pinned)});
-  card.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&matchMedia('(hover:hover) and (pointer:fine)').matches&&!pinned)expand(true)});
-  card.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'&&!pinned&&!card.contains(document.activeElement))expand(false)});
-  card.addEventListener('focusout',e=>{if(!pinned&&!card.contains(e.relatedTarget)&&!card.matches(':hover'))expand(false)});
-  expand(pinned);return card;
+  return list;
  }
- function update(){
-  const query=normalize(busca.value.trim()), terms=query.split(/\s+/).filter(Boolean);
+ function update(rebuild=true){
+  const terms=normalize(busca.value.trim()).split(/\s+/).filter(Boolean), searching=terms.length>0;
   const hits=records.filter(r=>terms.every(t=>r.text.includes(t)));
   const days=new Map();for(const rec of hits){if(!days.has(rec.day))days.set(rec.day,[]);days.get(rec.day).push(rec)}
-  area.replaceChildren();estado.textContent=hits.length+' '+(hits.length===1?'publicação':'publicações')+' · '+days.size+' '+(days.size===1?'dia':'dias');
-  let month='',section=null;
-  for(const [day,acts] of days){if(day.slice(0,7)!==month){month=day.slice(0,7);section=node('section','month-group');section.append(node('h2','month-heading',fmt(day,{month:'long',year:'numeric'})));area.append(section)}section.append(dayCard(day,acts,Boolean(query)))}
-  if(!hits.length)area.append(node('div','empty no-results',query?'Nenhuma publicação corresponde à busca.':'Nenhuma publicação cadastrada.'));
+  if(!searching&&!days.has(selectedDay))selectedDay=days.keys().next().value||null;
+  if(searching&&!days.has(searchDay))searchDay=null;
+  const active=searching?searchDay:selectedDay;
+  if(rebuild){
+   datesArea.replaceChildren();
+   if(searching&&hits.length)datesArea.append(dayButton(null,hits.length,!active,true));
+   let month='';
+   for(const [day,acts] of days){
+    if(day.slice(0,7)!==month){month=day.slice(0,7);datesArea.append(node('div','date-month',fmt(day,{month:'long',year:'numeric'})))}
+    datesArea.append(dayButton(day,acts.length,active===day,searching));
+   }
+   if(!days.size)datesArea.append(node('p','no-results',searching?'Nenhuma data encontrada.':'Sem publicações.'));
+   if(active){const chosen=datesArea.querySelector('[aria-pressed="true"]');if(chosen){const a=datesArea.getBoundingClientRect(),b=chosen.getBoundingClientRect();if(b.bottom>a.bottom)datesArea.scrollTop+=b.bottom-a.bottom;if(b.top<a.top)datesArea.scrollTop-=a.top-b.top}}
+  }else{
+   const buttons=datesArea.querySelectorAll('button');
+   const keys=[...(searching&&hits.length?[null]:[]),...days.keys()];
+   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(keys[i]===active)));
+  }
+  $('date-description').textContent=searching?'Datas com resultados':'Data de publicação';
+  estado.textContent=countLabel(hits.length)+' · '+days.size+' '+(days.size===1?'dia':'dias');
+  area.replaceChildren();
+  const shown=active?days.get(active)||[]:hits;
+  publicationsTitle.textContent=active?'Publicações de '+formatDate(active):searching?'Resultados da busca':'Publicações';
+  publicationCount.textContent=countLabel(shown.length);
+  if(!shown.length){area.append(node('div','no-results',searching?'Nenhuma publicação corresponde à busca.':'Nenhuma publicação cadastrada.'));return}
+  if(searching&&!active){for(const [day,acts] of days){area.append(node('h3','result-day-title',formatDate(day)),actList(acts))}}
+  else area.append(actList(shown));
  }
- busca.addEventListener('input',update);
+ busca.addEventListener('input',()=>{searchDay=null;update()});
  async function load(){
-  busca.disabled=true;area.replaceChildren();estado.textContent='Consultando o histórico...';cobertura.hidden=true;
+  busca.disabled=true;area.replaceChildren();datesArea.replaceChildren();publicationsTitle.textContent='Publicações';publicationCount.textContent='';estado.textContent='Consultando o histórico...';cobertura.hidden=true;
   const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),12000);
   try{
    const response=await fetch('./dados/atos-aneel.json?atualizacao='+Math.floor(Date.now()/300000),{cache:'no-store',signal:controller.signal});
@@ -158,7 +182,7 @@ label{color:#e5a767}
    if(wanted&&!records.some(r=>r.day===wanted))notes.push('Nenhum registro para a data solicitada');
    cobertura.textContent=notes.join(' · ');cobertura.hidden=!notes.length;
    busca.disabled=false;update();
-   if(wanted&&records.some(r=>r.day===wanted))requestAnimationFrame(()=>{document.getElementById('day-'+wanted)?.closest('.day-card').scrollIntoView({block:'nearest'})});
+   
   }catch{estado.textContent='Não foi possível carregar os atos.';const retry=node('button','retry-acts','Tentar novamente');retry.type='button';retry.addEventListener('click',load,{once:true});area.append(retry)}
   finally{clearTimeout(timer)}
  }
