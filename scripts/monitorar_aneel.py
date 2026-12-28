@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Triagem de publicacoes DIRETAS aos ativos CORE, com XML oficial do DOU quando acessivel.
+"""Triagem de publicacoes nominais e tematicas relevantes ao CORE, com XML oficial do DOU quando acessivel.
 Nao publica automaticamente: candidatos exigem conferencia editorial do documento.
 """
 import datetime as dt
@@ -24,6 +24,11 @@ SOURCES = {
     "aneel_noticias": "https://www.gov.br/aneel/pt-br/assuntos/noticias",
     "aneel_legislacao": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/legislacao",
     "mme": "https://www.gov.br/mme/pt-br/assuntos/noticias",
+    "dou": "https://www.in.gov.br/leiturajornal",
+    "dou_pesquisa": "https://pesquisa.in.gov.br/imprensa/core/start.action",
+    "atlas_publico": "https://atlaspublico.com.br/",
+    "juridico_em_pauta": "https://juridicoempauta.com.br/orgao/ministerio-de-minas-e-energia--agencia-nacional-de-energia-eletrica",
+    "comexbr": "https://portalcomexbr.com/",
     "ibama": "https://www.gov.br/ibama/pt-br/assuntos/noticias",
     "megawhat": "https://megawhat.energy/",
     "canalenergia": "https://www.canalenergia.com.br/",
@@ -34,6 +39,16 @@ SEARCH_TERMS = [
     '"Itaqui Geração de Energia"',
     '"Pecém II Geração de Energia"',
     '"Porto do Pecém Geração de Energia"',
+    '"exportação de energia"',
+    '"geração termelétrica"',
+    '"usinas termelétricas"',
+    '"carvão mineral"',
+    '"comercialização de energia"',
+    '"receita fixa"',
+    '"gás natural" "comercialização"',
+    '"Portaria Normativa MME"',
+    '"procedimentos de rede"',
+    '"monitoramento prudencial"',
 ]
 DIRECT = re.compile(
     r"diamante geracao de energia|jorge lacerda|\bctjl\b|"
@@ -50,6 +65,26 @@ def normalize(value):
 
 def direct_match(value):
     return bool(DIRECT.search(normalize(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(value))))))
+
+# A descoberta tematica gera candidatos, nunca confirma materialidade ou publica atos.
+TOPIC = re.compile(
+    r"exporta[cç][aã]o de energia|importa[cç][aã]o de energia|"
+    r"termel[eé]tric|carv[aã]o mineral|\bcvu\b|\bconer\b|\bcrcap\b|"
+    r"receita fixa|inflexibilidade|despacho t[eé]rmico|"
+    r"comercializa[cç][aã]o de (?:energia|g[aá]s)|"
+    r"c[aâ]mara de comercializa[cç][aã]o de energia|\bccee\b|"
+    r"procedimentos de rede|monitoramento prudencial|recontabiliza[cç][aã]o|"
+    r"reserva de capacidade|\blrcap\b", re.I
+)
+NORMATIVE = re.compile(r"portaria[\s_]+normativa[\s_]+mme", re.I)
+
+def thematic_match(value):
+    cleaned = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html.unescape(value)))
+    return bool(TOPIC.search(cleaned) or TOPIC.search(normalize(cleaned))
+                or NORMATIVE.search(normalize(cleaned)))
+
+def candidate_match(value):
+    return direct_match(value) or thematic_match(value)
 
 def http_get(url, opener=None, limit=4_000_000, timeout=12):
     req = urllib.request.Request(url, headers={
@@ -85,7 +120,14 @@ class Links(HTMLParser):
             self.href = None
 
 def scan_public_pages(report, seen):
-    for name, url in SOURCES.items():
+    sources = dict(SOURCES)
+    today = dt.datetime.now(TZ).date()
+    # A lista anual de portarias contém títulos genéricos; todos os normativos são candidatos.
+    years = {today.year, (today - dt.timedelta(days=7)).year}
+    for year in sorted(years, reverse=True):
+        base = f"https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/{year}"
+        sources[f"mme_portarias_{year}"] = base
+    for name, url in sources.items():
         try:
             parser = Links()
             parser.feed(http_get(url).decode("utf-8", "replace"))
@@ -94,7 +136,7 @@ def scan_public_pages(report, seen):
                 dest = urllib.parse.urljoin(url, html.unescape(href))
                 if not dest.startswith("https://") or len(title) < 12:
                     continue
-                if not direct_match(title) or dest in seen:
+                if not candidate_match(title) or dest in seen:
                     continue
                 seen.add(dest)
                 report["candidatos"].append({
@@ -118,7 +160,7 @@ def scan_news_rss(report, seen):
             for item in root.findall(".//item"):
                 title = item.findtext("title") or ""
                 href = item.findtext("link") or ""
-                if not direct_match(title) or not href.startswith("https://") or href in seen:
+                if not candidate_match(title) or not href.startswith("https://") or href in seen:
                     continue
                 seen.add(href)
                 report["candidatos"].append({
@@ -183,7 +225,7 @@ def scan_inlabs(report, seen, now):
         report["fontes"]["inlabs"] = {"status": "credenciais_ausentes",
                                        "observacao": "Configurar INLABS_EMAIL e INLABS_PASSWORD nos Actions Secrets"}
         return
-    days = max(1, min(int(os.getenv("INLABS_LOOKBACK_DAYS", "7")), 21))
+    days = max(8, min(int(os.getenv("INLABS_LOOKBACK_DAYS", "8")), 21))
     files = 0
     errors = 0
     unavailable = 0
@@ -193,11 +235,19 @@ def scan_inlabs(report, seen, now):
     exhausted = False
     for offset in range(days):
         date = (now.date() - dt.timedelta(days=offset)).isoformat()
-        for section in ("DO1", "DO1E", "DO3", "DO3E"):
+        # A listagem do dia pode revelar extras A/B/... e suplementos.
+        filenames = {f"{date}-{section}.zip" for section in ("DO1", "DO1E", "DO3", "DO3E")}
+        try:
+            listing = http_get(f"{BASE}index.php?p={date}", opener, limit=2_000_000)
+            pattern = re.escape(date) + r"-DO[123][A-Za-z0-9_-]*\.zip"
+            filenames.update(re.findall(pattern, html.unescape(urllib.parse.unquote(listing.decode("utf-8", "replace"))), re.I))
+        except Exception as exc:
+            report["avisos"].append(f"INLABS {date}: índice de extras/suplementos indisponível: {str(exc)[:100]}")
+        for filename in sorted(filenames):
+            section = filename[len(date) + 1:-4]
             if time.monotonic() >= deadline:
                 exhausted = True
                 break
-            filename = f"{date}-{section}.zip"
             url = f"{BASE}index.php?p={date}&dl={filename}"
             try:
                 raw = http_get(url, opener, limit=40_000_000, timeout=25)
@@ -209,7 +259,7 @@ def scan_inlabs(report, seen, now):
                     raise ValueError("ZIP sem artigos XML reconhecidos")
                 files += 1
                 for meta, text in articles:
-                    if not direct_match(text):
+                    if not candidate_match(text + " " + " ".join(meta["atributos"].values())):
                         continue
                     identity = f"{date}:{section}:{meta['arquivo']}:{meta['indice']}"
                     if identity in seen:
@@ -259,7 +309,7 @@ def main():
     report["cobertura_dou_xml"] = False
     report["status"] = "triagem_parcial_com_dou_xml" if report["xml_oficial_disponivel"] else "triagem_parcial_sem_dou_xml"
     total_candidates = len(report["candidatos"])
-    report["candidatos"] = report["candidatos"][:250]
+    # Preserve todos os candidatos; prioridade editorial e deduplicação de atos ocorrem após validação.
     report["resumo"] = {
         "candidatos_total": total_candidates,
         "candidatos_listados": len(report["candidatos"]),
