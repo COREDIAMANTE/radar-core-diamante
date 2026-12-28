@@ -1,7 +1,7 @@
 {
   "fonte": "Publicações oficiais (ANEEL, DOU, MME, IBAMA, INPI, TCU, ONS, ANP, Fazenda e CCEE); fontes secundárias identificadas por registro",
   "timezone": "America/Sao_Paulo",
-  "ultima_execucao": "2026-11-05T11:04:58.356338-03:00",
+  "ultima_execucao": "2026-12-28T14:16:11.332976-03:00",
   "dias": {
     "2026-01-14": {
       "data": "2026-01-14",
@@ -490,6 +490,100 @@
           "resumo": "Altera os arts. 2º e 4º da Portaria Normativa MME nº 86/2024: comercializadores responsáveis pela exportação de energia elétrica devem se cadastrar na CCEE, desde que autorizados pelo MME. A regra do caput do art. 4º não se aplica a usinas termelétricas contratadas por lei específica, que devem observar as diretrizes de exportação previstas nos respectivos contratos, quando cabível. Vigência na publicação, com efeitos retroativos a 01/01/2026. Processo nº 48370.000570/2019-36. DOU de 21/12, edição 239-B, Seção 1 Extra B, p. 19.",
           "coletado_em": "2026-12-28",
           "publicado_leis_org": null
+        },
+        {
+          "titulo": "Despacho ANEEL nº 4.886/2026 · Revisão dos Procedimentos de Rede",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=515&pagina=89",
+          "fonte_complementar": "https://juridicoempauta.com.br/materia/1466099-despacho-n-4-886-de-18-de-dezembro-de-2026-superintendencia-de-regulacao-dos-servicos-de",
+          "data_dou": "2026-12-21",
+          "veiculo_publicacao": "DOU",
+          "data_ato": "2026-12-18",
+          "ativos": [
+            "ONS",
+            "Operação",
+            "Procedimentos de Rede",
+            "Transmissão"
+          ],
+          "status": "publicacao_inlabs_espelho_integra_confirmada",
+          "resumo": "Aprova a revisão 2026.12 de dez submódulos dos Procedimentos de Rede do ONS: 2.5, 3.5, 3.8, 4.2, 4.3, 4.5, 4.7, 5.7, 8.1 e 8.3. Abrange critérios e programação da operação, intervenções, administração de contratos e apuração de serviços e encargos da transmissão e setoriais. As novas versões e sua aplicação às decisões finais do ONS iniciam em 04/01/2027. Processo nº 48500.007785/2026-84. DOU de 21/12, edição 239, Seção 1, p. 89.",
+          "vigencia": "04/01/2027 (novas versões)",
+          "coletado_em": "2026-12-28",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "Portaria Normativa MME nº 148/2026 · Exportação de excedentes hidrelétricos",
+          "url": "https://www.in.gov.br/web/dou/-/portaria-normativa-mme-n-148-de-18-de-dezembro-de-2026-751972333",
+          "fonte_complementar": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-normativa-mme-n-148-2026.pdf/view",
+          "data_dou": "2026-12-21",
+          "veiculo_publicacao": "DOU",
+          "data_ato": "2026-12-18",
+          "ativos": [
+            "Exportação de energia",
+            "Comercialização",
+            "CCEE",
+            "ONS"
+          ],
+          "status": "publicacao_dou_conferida",
+          "resumo": "Estabelece diretrizes para exportação de Energia Vertida Turbinável (EVT) à Argentina e ao Uruguai, sem devolução. Prevê processo competitivo entre comercializadores pela CCEE, ofertas de preço e montante, preço mínimo não inferior ao piso do PLD e rateio de 1% do resultado financeiro positivo entre consumidores do ACL e ACR. A CCEE e o ONS devem definir procedimentos específicos. Arts. 13 e 15 vigentes desde a publicação; demais dispositivos em 01/03/2027. Não altera o regime de exportação termelétrica da PN 147/2026. Processo nº 48370.000632/2019-18. DOU 21/12, edição 239-B, Seção 1 Extra B, p. 19.",
+          "vigencia": "21/12/2026 (arts. 13 e 15); 01/03/2027 (demais)",
+          "coletado_em": "2026-12-28",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "Portaria MME nº 952/2026 · Tomada de subsídios sobre exportação de renováveis",
+          "url": "https://www.in.gov.br/web/dou/-/portaria-mme-n-952-de-18-de-dezembro-de-2026-751854568",
+          "fonte_complementar": "https://www.gov.br/mme/pt-br/acesso-a-informacao/legislacao/portarias/2026/portaria-mme-n-952-2026.pdf/view",
+          "data_dou": "2026-12-21",
+          "veiculo_publicacao": "DOU",
+          "data_ato": "2026-12-18",
+          "ativos": [
+            "Exportação de energia",
+            "Comercialização",
+            "Consulta pública"
+          ],
+          "status": "publicacao_dou_conferida",
+          "resumo": "Abre tomada de subsídios sobre diretrizes para exportação interruptível, sem devolução, de excedentes transmissíveis de fontes renováveis não hidrelétricas a países vizinhos interconectados. Discute modelo de negócio, segurança operativa e alocação de custos e riscos entre envolvidos. Contribuições nos portais MME ou Brasil Participativo por 45 dias contados da publicação. Não estabelece regra final de exportação. Processo nº 48370.000165/2020-51. DOU 21/12, edição 239-B, Seção 1 Extra B, p. 19.",
+          "vigencia": "21/12/2026 (abertura)",
+          "prazo_contribuicoes_texto": "45 dias da publicação (21/12/2026)",
+          "coletado_em": "2026-12-28",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "3º Termo Aditivo ao Convênio UFPE nº 82/2022 · Pecém II e Itaqui",
+          "url": "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21%2F12%2F2026&jornal=530&pagina=100",
+          "fonte_complementar": "https://juridicoempauta.com.br/materia/1467781-extrato-de-termo-aditivo-pro-reitoria-de-planejamento-orcamentario-e-financas",
+          "data_dou": "2026-12-21",
+          "veiculo_publicacao": "DOU",
+          "data_ato": "2026-11-06",
+          "ativos": [
+            "Pecém II",
+            "Itaqui",
+            "Convênio",
+            "UFPE"
+          ],
+          "status": "publicacao_inlabs_espelho_integra_confirmada",
+          "resumo": "Extrato de aditivo firmado em 06/11/2026 entre UFPE, Pecém II, Itaqui e outros partícipes. Retifica o número e altera o preâmbulo do acordo, prorroga a vigência do convênio por nove meses e a execução dos serviços por doze meses. Vigência indicada: 16/12/2022 a 15/09/2027. Valor global informado no extrato: R$ 4.741.673,75, sem individualização por partícipe. Trata-se de publicação contratual, não de norma regulatória. Processo nº 23076.089345/2022-39. DOU de 21/12, edição 239, Seção 3, p. 100.",
+          "vigencia": "Até 15/09/2027, conforme extrato",
+          "coletado_em": "2026-12-28",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "CO CCEE nº 1013/2026 · Novo fluxo de liberação de operação de usinas",
+          "url": "https://www.ccee.org.br/-/co-ccee-automatiza-etapas-da-operacionalizacao-de-usinas-com-novo-processo-de-declaracao-de-operacao-em-teste-e-comercial",
+          "data_publicacao": "2026-12-21",
+          "veiculo_publicacao": "portal oficial",
+          "data_ato": "2026-12-21",
+          "ativos": [
+            "ONS",
+            "CCEE",
+            "Operação",
+            "Geração"
+          ],
+          "status": "publicacao_institucional_conferida",
+          "resumo": "Comunica a operacionalização do novo fluxo previsto na REN ANEEL nº 1.067/2023, a partir de 19/12/2026. Solicitações de operação em teste e comercial passam ao sistema do ONS, que emite as declarações em substituição aos despachos da ANEEL. A CCEE automatiza notificações e etapas cadastrais via SigaCCEE; o agente mantém responsabilidade pelos dados e aceite. Extingue-se a situação de usina apta à operação comercial. Alteração de capacidade, garantia física, outorga, suspensão e restabelecimento de operação comercial continuam em fluxos próprios da ANEEL.",
+          "vigencia": "19/12/2026 (novo fluxo)",
+          "coletado_em": "2026-12-28",
+          "publicado_leis_org": null
         }
       ]
     },
@@ -532,6 +626,23 @@
           ],
           "status": "documento_procedimental_oficial_ccee",
           "resumo": "A CCEE disponibilizou os cadernos aprovados pela REN ANEEL nº 1.188/2026, com vigência geral em janeiro de 2027. Entre as alterações estão equacionamento de débitos no MCP quando há suspensão contratual, tratamento da receita de leilões de parcela única, pagamento e recebimento de encargos de perfis com carga e usina, exportação de térmicas (Portaria nº 86/2024) e operação diferenciada (Portaria nº 88/2024). O comunicado também identifica hipóteses de vigência retroativa, sem estendê-las indistintamente aos demais módulos.",
+          "coletado_em": "2026-12-28",
+          "publicado_leis_org": null
+        },
+        {
+          "titulo": "Despacho ANEEL nº 4.902/2026 · Adiamento do modelo simplificado varejista",
+          "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=23%2F12%2F2026&jornal=515&pagina=393#page=1",
+          "data_dou": "2026-12-23",
+          "veiculo_publicacao": "DOU",
+          "data_ato": "2026-12-18",
+          "ativos": [
+            "Comercialização Varejista",
+            "CCEE",
+            "ACL"
+          ],
+          "status": "publicacao_dou_conferida",
+          "resumo": "Altera exclusivamente o início de vigência da revisão 2.0 do Submódulo 1.8 dos Procedimentos de Comercialização, relativo ao modelo simplificado de comercialização varejista, de 01/01/2027 para 01/05/2027. Mantém o conteúdo do PdC e as demais disposições da REN ANEEL nº 1.174/2026, inclusive os prazos do art. 16. Processo nº 48500.900503/2024-56 e Carta CT-CCEE nº 1296/2026. DOU de 23/12, edição 241, Seção 1, p. 393.",
+          "vigencia": "23/12/2026 (despacho); 01/05/2027 (PdC)",
           "coletado_em": "2026-12-28",
           "publicado_leis_org": null
         }
@@ -671,24 +782,19 @@
       ]
     }
   },
-  "ultimo_status": "inconclusivo",
+  "ultimo_status": "triagem_parcial_com_dou_xml",
   "fontes_status": {
-    "inlabs": "credenciais_ausentes",
+    "inlabs": "xml_lido",
     "aneel": "pagina_de_encaminhamento_acessivel",
     "dou": "listagem_nao_extraivel",
     "leis_org": "indisponivel",
     "busca_indexada": "sem_links_oficiais"
   },
   "avisos_ultima_execucao": [
-    "INLABS não configurado: cadastrar INLABS_EMAIL e INLABS_PASSWORD em Actions Secrets.",
-    "Busca oficial do DOU sem links de atos extraíveis; resultado não é uma varredura validada.",
-    "Leis.org indisponível: HTTP Error 403: Forbidden",
-    "Busca indexada não retornou RSS verificável: site:in.gov.br/web/dou/-/ \"Jorge Lacerda\"",
-    "Busca indexada não retornou RSS verificável: site:in.gov.br/web/dou/-/ \"Diamante Geração\"",
-    "Busca indexada não retornou RSS verificável: site:in.gov.br/web/dou/-/ \"Pecém\"",
-    "Busca indexada não retornou RSS verificável: site:in.gov.br/web/dou/-/ \"Itaqui\" \"ANEEL\""
+    "INLABS autenticado: 24 ZIPs lidos, 17 indisponíveis, zero falhas de processamento; cobertura parcial.",
+    "83 candidatos analisados editorialmente; seis novos registros validados."
   ],
-  "candidatos_verificados_ultima_execucao": 0,
+  "candidatos_verificados_ultima_execucao": 83,
   "registro_coletas_sem_ato": {
     "2026-12-04": {
       "data": "2026-12-04",
@@ -703,7 +809,7 @@
   },
   "ultima_revisao_editorial": {
     "data": "2026-12-28",
-    "inicio": "2026-12-22",
+    "inicio": "2026-12-21",
     "fim": "2026-12-28",
     "status": "revisao_parcial_fontes_oficiais_e_espelhos",
     "novos_registros": 8,
@@ -713,8 +819,138 @@
       "Despacho 4.886/2026, Procedimentos de Rede, localizado em duas fontes secundárias, com indicação de DOU 21/12, Seção 1, p. 89; nova tentativa de acesso ao DOU e à ANEEL sem íntegra extraível. Mantido fora do histórico até validação primária.",
       "Sem novo ato nominal validado de CTJL, Pecém I, Pecém II ou Itaqui; não se conclui inexistência. Excluídos atos de terceiros e de segmentos sem nexo material demonstrado. CPs excluídas por orientação anterior não foram reinseridas.",
       "Preservados metadados e resultados da coleta automática, que permanece inconclusiva.",
-      "Portaria Normativa MME 147/2026: inclusão retroativa em 21/12, com íntegra do DOU e PDF MME confirmados em 28/12."
+      "Portaria Normativa MME 147/2026: inclusão retroativa em 21/12, com íntegra do DOU e PDF MME confirmados em 28/12.",
+      "Revisão de 83 candidatos da execução INLABS 45; seis novos registros, incluindo Despacho 4.886 anteriormente pendente."
     ],
-    "complementos_retroativos": 1
+    "complementos_retroativos": 1,
+    "revisao_inlabs": {
+      "data": "2026-12-28",
+      "execucao": "2026-12-28T14:16:11.332976-03:00",
+      "run_id": 52345504339,
+      "artefato": 18071436166,
+      "janela": "21–28/12/2026 (recorte efetivo dos candidatos)",
+      "candidatos_total": 83,
+      "xml_oficial": 45,
+      "zip_lidos": 24,
+      "zip_indisponiveis": 17,
+      "falhas_processamento": 0,
+      "cobertura_integral": false,
+      "novos_registros": 6,
+      "criterio": "Triagem de todos os 83 resultados por materialidade, data e duplicidade; validação documental dos selecionados. Não implica revisão integral de todos os atos do DOU.",
+      "classificacao": {
+        "publicados": [
+          {
+            "indice": 37,
+            "titulo": "Despacho ANEEL nº 4.886/2026 · Revisão dos Procedimentos de Rede"
+          },
+          {
+            "indice": 42,
+            "titulo": "Portaria Normativa MME nº 148/2026 · Exportação de excedentes hidrelétricos"
+          },
+          {
+            "indice": 43,
+            "titulo": "Portaria MME nº 952/2026 · Tomada de subsídios sobre exportação de renováveis"
+          },
+          {
+            "indice": 44,
+            "titulo": "3º Termo Aditivo ao Convênio UFPE nº 82/2022 · Pecém II e Itaqui"
+          },
+          {
+            "indice": 66,
+            "titulo": "CO CCEE nº 1013/2026 · Novo fluxo de liberação de operação de usinas"
+          },
+          {
+            "indice": 13,
+            "titulo": "Despacho ANEEL nº 4.902/2026 · Adiamento do modelo simplificado varejista"
+          }
+        ],
+        "ja_registrados": [
+          1,
+          4,
+          6,
+          41
+        ],
+        "pistas_redundantes": [
+          45,
+          47,
+          51,
+          52,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ],
+        "sem_pertinencia_concreta": [
+          0,
+          2,
+          3,
+          5,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          38,
+          39,
+          40,
+          46,
+          48,
+          49,
+          50,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          67,
+          68,
+          69,
+          70,
+          80,
+          81,
+          82
+        ]
+      },
+      "observacoes": [
+        "Índices base zero do artefato. Atos individuais de terceiros, outorgas e incentivos de outros titulares, delegações internas, atos de pessoal, notícias/colunas ou certames passados não foram inseridos. Despacho 4.894/2026 (CER-D UTE Manaus I) indeferiu cautelar específica, sem vinculação demonstrada aos contratos Diamante; mantido como referência técnica fora da aba. CO 1013 confirmado na CCEE. Extrato UFPE incluído como publicação contratual direta envolvendo Pecém II e Itaqui, não como norma. PN MME 148 e 952 são relevantes à comercialização/exportação, sem atribuir efeitos às térmicas. As fontes complementares não substituem o DOU. Atlas retornou 403 na execução; 17 arquivos indisponíveis não significam ausência de atos."
+      ]
+    }
   }
 }
