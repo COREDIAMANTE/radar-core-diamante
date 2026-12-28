@@ -32,6 +32,14 @@ class MonitorTest(unittest.TestCase):
             with self.subTest(sample=sample):
                 self.assertFalse(m.direct_match(sample))
 
+    def test_portaria_mme_sem_mencao_nominal(self):
+        title = "Portaria_Normativa_MME_nº_147/2026"
+        body = "Agentes comercializadores responsáveis pela exportação de energia elétrica. Usinas termelétricas contratadas por lei específica."
+        self.assertFalse(m.direct_match(body))
+        self.assertTrue(m.candidate_match(title))
+        self.assertTrue(m.candidate_match(body))
+        self.assertFalse(m.candidate_match("Designação de servidor para férias"))
+
     def test_xml_verifica_corpo_e_nao_so_titulo(self):
         xml = b'<article name="DESPACHO N 99"><body>Contrato da Diamante Geracao de Energia Ltda.</body></article>'
         memory = io.BytesIO()
