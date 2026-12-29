@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-22",
+  "atualizado_em": "2026-12-29",
   "eventos": [
     {
       "data": "2026-12-14",
@@ -55,10 +55,11 @@
       "data": "2027-01-01",
       "orgao": "ANEEL",
       "tipo": "Vigência",
-      "titulo": "REN 1.182/2026 | Efeitos da transição tributária nos contratos",
-      "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/aneel-aprova-medidas-para-adequar-segmentos-do-setor-eletrico-a-reforma-tributaria",
+      "titulo": "REN 1.182/2026 | Início da suspensão parcial dos efeitos tributários",
+      "url": "https://www.in.gov.br/web/dou/-/despacho-n-4.942-de-22-de-dezembro-de-2026-752633603",
       "id": "aneel-ren-1182-2026",
-      "validacao": "fonte_institucional"
+      "validacao": "fonte_institucional",
+      "nota": "Despacho 4.942/2026: apenas disposições incompatíveis com as decisões do STF suspensas de 01/01 a 28/02/2027; demais providências compatíveis preservadas."
     },
     {
       "id": "aneel-cp-042-2026",
@@ -82,24 +83,14 @@
       "url_oficial": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/ACS-ONS%20DTA%200005-2026%20-%20SISTEM%C3%81TICA%20DA%201%C2%AA%20TEMPORADA%20DE%20ACESSO%20DE%202027%201.pdf#page=56"
     },
     {
-      "id": "mme-cp-10243-2026",
-      "data": "2027-01-04",
-      "orgao": "MME",
+      "id": "anp-cp-35-2026",
+      "data": "2027-01-07",
+      "orgao": "ANP",
       "tipo": "Consulta pública",
-      "titulo": "CP MME 10243/2026 | Fatores de emissão de CO₂ do setor elétrico",
-      "url": "https://www.gov.br/mme/pt-br/assuntos/noticias/dezembro-26/mme-abre-consulta-publica-para-padronizar-coleta-calculo-e-publicacao-dos-fatores-de-emissao-de-co2-no-setor-eletrico/",
-      "url_oficial": "https://consultas-publicas.mme.gov.br/",
+      "titulo": "CP ANP 35/2026 | Entidade administradora do mercado de gás natural",
+      "url": "https://www.gov.br/anp/pt-br/assuntos/consultas-e-audiencias-publicas/consulta-audiencia-publica/2026/consulta-publica-no-35-2026",
       "validacao": "fonte_institucional",
-      "nota": "Encerramento do prazo para contribuições à portaria interministerial MME/MCTI; identificação no portal de consultas do MME."
-    },
-    {
-      "data": "2027-01-11",
-      "orgao": "MME",
-      "tipo": "Consulta pública",
-      "titulo": "CP 243/2026 | Flexibilidade operativa do SIN",
-      "url": "https://brasilparticipativo.presidencia.gov.br/processes/cpmme243",
-      "id": "mme-cp-243-2026",
-      "validacao": "fonte_institucional"
+      "nota": "Prazo final para envio de contribuições escritas à minuta de acordo de cooperação."
     },
     {
       "data": "2027-01-18",
@@ -113,6 +104,19 @@
       "url_oficial": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/ACS-ONS%20DTA%200005-2026%20-%20SISTEM%C3%81TICA%20DA%201%C2%AA%20TEMPORADA%20DE%20ACESSO%20DE%202027%201.pdf#page=56"
     },
     {
+      "id": "mme-cp-10243-2026",
+      "data": "2027-01-29",
+      "orgao": "MME",
+      "tipo": "Consulta pública",
+      "titulo": "CP MME 10243/2026 | Fatores de emissão de CO₂ do setor elétrico",
+      "url": "https://www.in.gov.br/web/dou/-/portaria-sntep/mme-n-3.276-de-22-de-dezembro-de-2026-752632265",
+      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sntep/mme-n-3.276-de-22-de-dezembro-de-2026-752632265",
+      "validacao": "fonte_institucional",
+      "nota": "Prazo prorrogado de 04/01 para 29/01/2027 pela Portaria SNTEP/MME nº 3.276/2026, publicada em 24/12.",
+      "situacao": "prorrogado",
+      "data_aviso": "2027-01-04"
+    },
+    {
       "id": "aneel-cp-044-2026",
       "data": "2027-01-31",
       "orgao": "ANEEL",
@@ -121,6 +125,19 @@
       "url": "https://www.gov.br/aneel/pt-br/assuntos/noticias/2026/consulta-publica-discutira-proposta-de-sandbox-para-coordenar-acionamentos-de-mmgd-entre-ons-e-distribuidoras",
       "validacao": "fonte_institucional",
       "nota": "Acompanhamento indireto, com foco na operação do SIN."
+    },
+    {
+      "data": "2027-02-01",
+      "orgao": "MME",
+      "tipo": "Consulta pública",
+      "titulo": "CP 243/2026 | Flexibilidade operativa do SIN",
+      "url": "https://brasilparticipativo.presidencia.gov.br/processes/cpmme243",
+      "id": "mme-cp-243-2026",
+      "validacao": "fonte_institucional",
+      "situacao": "prorrogado",
+      "data_aviso": "2027-01-11",
+      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sntep/mme-n-3.277-de-23-de-dezembro-de-2026-752642521",
+      "nota": "Prazo prorrogado de 11/01 para 01/02/2027 pela Portaria SNTEP/MME nº 3.277/2026, publicada em 24/12."
     },
     {
       "data": "2027-02-02",
@@ -154,6 +171,26 @@
       "validacao": "fonte_institucional",
       "url_oficial": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-fazenda-abre-consultas-publicas-sobre-regras-do-mercado-regulado-de-carbono",
       "nota": "Consultas abertas em 07/12/2026; publicação da Fazenda confirma prazo 05/02/2027, em substituição à previsão anterior de 29/01."
+    },
+    {
+      "id": "epe-pnast-chamada-2026-fim",
+      "data": "2027-02-16",
+      "orgao": "EPE",
+      "tipo": "Obrigação",
+      "titulo": "PNAST | Fim do cadastramento da 1ª Chamada Pública EPE",
+      "url": "https://epe.gov.br/pt/imprensa/noticias/epe-publica-sistematica-e-cronograma-da-1-chamada-publica-da-pnast",
+      "validacao": "fonte_institucional",
+      "nota": "Projetos de longo prazo: consumo 2031–2041 e geração 2033–2041; não confundir com a Temporada ONS."
+    },
+    {
+      "id": "aneel-ren-1182-2026-marco",
+      "data": "2027-03-01",
+      "orgao": "ANEEL",
+      "tipo": "Vigência",
+      "titulo": "REN 1.181 e 1.182/2026 | Marco dos efeitos tributários suspensos",
+      "url": "https://www.in.gov.br/web/dou/-/despacho-n-4.942-de-22-de-dezembro-de-2026-752633603",
+      "validacao": "fonte_institucional",
+      "nota": "Data para as disposições suspensas pelo Despacho 4.942/2026, ressalvadas decisões supervenientes."
     },
     {
       "data": "2027-03-02",
@@ -229,6 +266,16 @@
       "validacao": "fonte_institucional",
       "nota": "Limite para indicação de atendimento direto (AD) ou necessidade de processo competitivo (PC) ou anulação.",
       "url_oficial": "https://www.ons.org.br/AcervoDigitalDocumentosEPublicacoes/ACS-ONS%20DTA%200005-2026%20-%20SISTEM%C3%81TICA%20DA%201%C2%AA%20TEMPORADA%20DE%20ACESSO%20DE%202027%201.pdf#page=56"
+    },
+    {
+      "id": "aneel-pdc-1-8-varejo-2027",
+      "data": "2027-05-01",
+      "orgao": "ANEEL",
+      "tipo": "Vigência",
+      "titulo": "Submódulo 1.8 | Modelo simplificado varejista",
+      "url": "https://pesquisa.in.gov.br/imprensa/servlet/INPDFViewer?captchafield=firstAccess&data=23%2F12%2F2026&jornal=515&pagina=393#page=1",
+      "validacao": "fonte_institucional",
+      "nota": "Nova vigência da revisão 2.0 definida pelo Despacho 4.902/2026. Demais prazos da REN 1.174/2026 não alterados."
     },
     {
       "data": "2027-05-04",
