@@ -11,7 +11,7 @@
       "url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "CSV anual ONS recebido em 22/12: EAR observado de 20/12, SE 61,7562%, S 86,3229%, NE 58,7844%, N 43,1994%."
+      "validacao": "29/12/2026: painel público Reservatórios do ONS, atualização 27/12; SE/CO 61,30%, S 86,66%, NE 58,04%, N 41,50%. CSV anual para conciliação."
     },
     {
       "id": "F002",
@@ -78,7 +78,7 @@
       "url": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "CSV CCEE recebido: PLD diário 22/12 = 60,15 nos quatro submercados; média simples 15–21/12 = 87,38, 28 registros."
+      "validacao": "29/12/2026: explorador público CCEE, 28 registros completos de 22–28/12; média simples 57,72 R$/MWh. 29/12: 57,31 R$/MWh nos quatro submercados."
     },
     {
       "id": "F009",
@@ -216,7 +216,7 @@
       "tipo": "primaria",
       "acesso": "público sem login; GET retornou HTTP 200 e JSON success=true em 16/10/2026",
       "metodo": "GET endpoint_publico. Ler data.indices_curva_forward_por_data: data_base, data_publicacao, descricao_semana e tabela. Tabela possui convencional_trimestre, convencional_longo_prazo, incentivada_50_trimestre e incentivada_50_longo_prazo. Converter indice para decimal. SE; Trimestre M+1 a M+3 e Longo Prazo A+1 a A+4. Não chamar de preço médio geral nem de curva completa BBCE.",
-      "validacao": "Endpoint público Dcide/Denergia consultado em 22/12/2026: success=true, semana 51, data-base 14/12 e publicação 15/12; convencional trimestre 140,23, convencional longo prazo 221,72, incentivada 50% trimestre 167,46 e longo prazo 248,40 R$/MWh. Produtos e horizontes separados; não equivalem a preço médio universal nem à curva completa BBCE.",
+      "validacao": "29/12/2026: endpoint público aberto em navegador retornou success=true, semana 52, base 21/12, publicação 22/12. Convencional trimestre 177,80; convencional longo prazo 224,27; incentivada 50% trimestre 206,36 e longo prazo 250,95 R$/MWh. Não equivale a curva completa BBCE.",
       "endpoint_publico": "https://widget-api.denergia.com.br/indices-curva-forward"
     },
     {
@@ -463,6 +463,16 @@
       "acesso": "público; pesquisa indexada",
       "metodo": "Usar somente como alerta de atos pertinentes a exportação/importação de energia, com validação no DOU ou no órgão emissor; nunca como substituto da fonte primária.",
       "validacao": "28/12/2026: reprodução da Portaria Normativa MME 147/2026 localizada e confrontada com DOU."
+    },
+    {
+      "id": "F047",
+      "orgao": "eSignal / ICE",
+      "assunto": "Cotações distribuídas de futuros Newcastle Coal por contrato específico",
+      "url": "https://quotes.esignal.com/esignalprod/quote.action?symbol=NCF+27F-ICE&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund",
+      "tipo": "complementar",
+      "acesso": "público; atraso conforme regras da bolsa",
+      "metodo": "Selecionar contrato, validar mês/ano e bolsa ICE. Distinguir Last e Old/New Settle; identificar data, horário e fuso. Usar ajuste oficial ICE diretamente quando disponível; eSignal redistribui dados da bolsa.",
+      "validacao": "29/12/2026: Jan27 NCF 27F-ICE, Old Settle 158,35; Last 157,25 em 29/12 às 05:25:16 EST, atraso declarado de 10 minutos; histórico Investing coincide com ajuste anterior."
     }
   ],
   "indicadores": [
@@ -5845,7 +5855,7 @@
         "SE/CO": 61.3,
         "S": 86.1,
         "NE": 58.6,
-        "N": 42.0
+        "N": 42
       },
       "status_validacao": "validado_pmo",
       "metodo": "Seção 3, nível inicial de 25/12, não projeção de 31/01 nem CSV diário verificado.",
@@ -5886,7 +5896,7 @@
       "coletado_em": "2026-12-29",
       "unidade": "R$/MWh",
       "valor_ou_resumo": {
-        "24": 366.0,
+        "24": 366,
         "25": 428.75,
         "26": 546.27,
         "27": 438.72,
@@ -6222,6 +6232,112 @@
       "edicao": "2026-12-29",
       "substitui_id": null,
       "fonte_url_na_coleta": "https://www.ons.org.br/paginas/imprensa/sala-de-imprensa"
+    },
+    {
+      "coletado_em": "2026-12-29",
+      "edicao": "2026-12-29",
+      "id": "EVID-20261229-PLD7-R6",
+      "fonte_id": "F008",
+      "url_documento": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria/resource/3ca83769-de89-4dc5-84a7-0128167b594d",
+      "titulo": "PLD médio diário CCEE — média dos sete dias 22–28/12",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-22",
+      "data_referencia_fim": "2026-12-28",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "media": 57.72,
+        "media_sem_arredondar": 57.715714285714284,
+        "registros": 28,
+        "por_dia": {
+          "22/12": 60.15,
+          "23/12": 57.31,
+          "24/12": 57.31,
+          "25/12": 57.31,
+          "26/12": 57.31,
+          "27/12": 57.31,
+          "28/12": 57.31
+        },
+        "submercados": [
+          "SE/CO",
+          "S",
+          "NE",
+          "N"
+        ]
+      },
+      "status_validacao": "validado_tabela_oficial",
+      "metodo": "Explorador de dados CCEE aberto em navegador, linhas 5–32: sete datas, quatro submercados em cada data; valores iguais entre submercados em cada dia. Média aritmética dos 28 registros; validação da referência 29/12 pelas linhas 1–4. CSV não baixado.",
+      "substitui_id": "EVID-20261222-PLD7-R2",
+      "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria/resource/3ca83769-de89-4dc5-84a7-0128167b594d"
+    },
+    {
+      "coletado_em": "2026-12-29",
+      "edicao": "2026-12-29",
+      "id": "EVID-20261229-EAR-R6",
+      "fonte_id": "F001",
+      "url_documento": "https://www.ons.org.br/paginas/energia-agora/reservatorios",
+      "titulo": "EAR observado do painel Reservatórios ONS",
+      "data_publicacao": "2026-12-27",
+      "data_referencia_inicio": "2026-12-27",
+      "data_referencia_fim": "2026-12-27",
+      "unidade": "% EARmáx",
+      "valor_ou_resumo": {
+        "SE/CO": 61.3,
+        "S": 86.66,
+        "NE": 58.04,
+        "N": 41.5
+      },
+      "status_validacao": "validado_painel_oficial",
+      "metodo": "Painel Reservatórios ONS consultado em navegador: última atualização 27/12/2026; quatro cabeçalhos EAR atual. CSV ONS indica atualização 28/12, porém não foi baixado; não confundir data de atualização do catálogo com data da observação.",
+      "substitui_id": "EVID-20261229-EAR",
+      "fonte_url_na_coleta": "https://www.ons.org.br/paginas/energia-agora/reservatorios"
+    },
+    {
+      "coletado_em": "2026-12-29",
+      "edicao": "2026-12-29",
+      "id": "EVID-20261229-FORWARD52-R6",
+      "fonte_id": "F022",
+      "url_documento": "https://widget-api.denergia.com.br/indices-curva-forward",
+      "titulo": "Índices públicos Dcide/Denergia — semana 52",
+      "data_publicacao": "2026-12-22",
+      "data_referencia_inicio": "2026-12-21",
+      "data_referencia_fim": "2026-12-21",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "submercado": "SE/CO",
+        "semana": 52,
+        "data_base": "2026-12-21",
+        "convencional_trimestre": 177.8,
+        "convencional_longo_prazo": 224.27,
+        "incentivada_50_trimestre": 206.36,
+        "incentivada_50_longo_prazo": 250.95
+      },
+      "status_validacao": "fonte_primaria_endpoint_publico",
+      "metodo": "Observado JSON success=true em navegador, data_referencia e data_base 21/12/2026, data_publicacao 22/12, quatro valores da tabela. Semana 52 é última retornada; sem dados da semana 53.",
+      "substitui_id": "EVID-20261222-FORWARD51-R5",
+      "fonte_url_na_coleta": "https://widget-api.denergia.com.br/indices-curva-forward"
+    },
+    {
+      "coletado_em": "2026-12-29",
+      "edicao": "2026-12-29",
+      "id": "EVID-20261229-NEWCASTLE-R6",
+      "fonte_id": "F047",
+      "url_documento": "https://quotes.esignal.com/esignalprod/quote.action?symbol=NCF+27F-ICE&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund",
+      "titulo": "Newcastle Jan27 — ajuste anterior e último negócio",
+      "data_publicacao": "2026-12-29",
+      "data_referencia_inicio": "2026-12-28",
+      "data_referencia_fim": "2026-12-29",
+      "unidade": "US$/t",
+      "valor_ou_resumo": {
+        "contrato": "Jan27 / NCF 27F-ICE",
+        "ajuste_2026_12_28": 158.35,
+        "ultimo_negocio_2026_12_29": 157.25,
+        "hora_brt": "07:25:16",
+        "atraso_min_declarado": 10
+      },
+      "status_validacao": "validado_distribuidor_de_dados_bolsa_e_fonte_complementar",
+      "metodo": "eSignal exibe Old Settle 158.35 e Last 157.25 em 29/12 às 05:25:16 EST. New Settle indisponível. Investing.com histórico confirma valor de 28/12; ICE especificação confirma vencimento. Ajuste direto ICE não disponível; descrição não implica cotação de fechamento de 29/12.",
+      "substitui_id": "EVID-20261229-NEWCASTLE",
+      "fonte_url_na_coleta": "https://quotes.esignal.com/esignalprod/quote.action?symbol=NCF+27F-ICE&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund"
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -7369,19 +7485,21 @@
       "EVID-20261229-PN148",
       "EVID-20261229-CMSE",
       "EVID-20261229-BANDEIRA",
-      "EVID-20261229-CARGA"
+      "EVID-20261229-CARGA",
+      "EVID-20261229-PLD7-R6",
+      "EVID-20261229-EAR-R6",
+      "EVID-20261229-FORWARD52-R6",
+      "EVID-20261229-NEWCASTLE-R6"
     ],
-    "referencias_preservadas": [
-      "EVID-20261222-PLD7-R2",
-      "EVID-20261222-FORWARD51-R5"
-    ],
+    "referencias_preservadas": [],
     "lacunas": [
       "CSV fornecido CMO e CVU até semana 05–11/12; EAR até 06/12; PLD até 08/12. Atualização por documentos oficiais.",
-      "CSV CCEE atualizado listado no catálogo, mas arquivo/API e InfoPLD 28/12 não acessíveis na consulta; média 22–28/12 não calculada; última referência preservada com data explícita.",
-      "EAR de 25/12 é nível inicial do IPMO; CSV observado posterior não confirmado.",
-      "Forward F022 não acessível; preservados índices da semana 51 com referência explícita; ajuste oficial ICE não confirmado.",
+      "PLD médio semanal 22–28/12 recuperado na grade pública CCEE, 28 registros completos; CSV anual não baixado.",
+      "EAR observado 27/12 recuperado no painel público ONS. CSV atualizado em 28/12 segundo catálogo sem verificação da última linha; aguarda arquivo para conciliação.",
+      "Endpoint público Dcide consultado em navegador: semana 52, base 21/12, publicação 22/12. Semana 53 ainda não disponível na resposta; ajuste Newcastle de 28/12 confirmado em distribuidor eSignal de dados ICE, não diretamente na ICE.",
       "Varrredura DOU em índice público, MME, ONS, CCEE, ANEEL, EPE, ANP e dados existentes da triagem INLABS de 28/12; leitura integral de todas as edições de 29/12 não confirmada.",
       "Processos internos sem confirmação nova; preservadas datas anteriores e atualizado regime tributário por despacho."
-    ]
+    ],
+    "revisao_mercado_r6": "29/12: PLD diário, CMO, ENA, sete CVUs, Henry Hub e Brent reconferidos; atualizados PLD semanal, EAR observado, índices forward e Newcastle."
   }
 }
