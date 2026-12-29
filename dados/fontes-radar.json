@@ -7749,6 +7749,11 @@
       "origem": "Informação fornecida pelo CORE; sem validação documental independente.",
       "escopo": "Atualização exclusiva do card Reequilíbrio do CER CTJL; preservados os demais cards e indicadores.",
       "evidencia": "EVID-20261229-CER-REQUERIMENTO28-R8"
+    },
+    "revisao_9": {
+      "data": "2026-12-29",
+      "escopo": "Promoção da Consulta Pública ANP nº 35/2026 para a edição principal, após reconferência da página oficial e do prazo de 07/01/2027.",
+      "resultado": "Item incluído exclusivamente por impacto direto na Comercializadora; permanece fora de Atos do Dia e não altera a cadência do workflow diário."
     }
   }
 }
