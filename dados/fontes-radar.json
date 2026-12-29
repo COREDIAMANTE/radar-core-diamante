@@ -11,7 +11,7 @@
       "url": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "29/12/2026: painel público Reservatórios do ONS, atualização 27/12; SE/CO 61,30%, S 86,66%, NE 58,04%, N 41,50%. CSV anual para conciliação."
+      "validacao": "29/12/2026: CSV anual fornecido, última observação 27/12, quatro subsistemas; 61,3041%, 86,6553%, 58,0392%, 41,4975%. Validação coincidente com painel oficial."
     },
     {
       "id": "F002",
@@ -69,7 +69,7 @@
       "url": "https://dados.ons.org.br/dataset/cvu-usitermica",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "PMO RV3 19–25/12 e CSV ONS conferidos: sete códigos e valores coincidentes."
+      "validacao": "29/12/2026: CSV anual fornecido até 25/12, PMO dezembro RV3; sete códigos conferidos na semana anterior. Para 26/12–01/01, prevalece IPMO janeiro RV0, pp. 4–5."
     },
     {
       "id": "F008",
@@ -78,7 +78,7 @@
       "url": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
       "tipo": "primaria",
       "papel": "ponto fixo de consulta; localizar e registrar documento/recurso específico em cada atualização",
-      "validacao": "29/12/2026: explorador público CCEE, 28 registros completos de 22–28/12; média simples 57,72 R$/MWh. 29/12: 57,31 R$/MWh nos quatro submercados."
+      "validacao": "29/12/2026: CSV anual fornecido, 29/12 57,31 R$/MWh nos quatro submercados; 28 registros únicos em 22–28/12, 57,715714285714284, média arredondada 57,72."
     },
     {
       "id": "F009",
@@ -285,7 +285,7 @@
       "tipo": "primaria",
       "acesso": "público; CSV anual",
       "metodo": "Extrair CMO_SEMANAL_2026.csv; usar val_cmomediasemanal por subsistema e referência din_instante. Não confundir com PLD ou CMO por patamar.",
-      "validacao": "CMO_SEMANAL_2026.csv e PMO RV3 19–25/12 coincidentes; CMO 0,00 SE/CO S NE; 289,25 N."
+      "validacao": "29/12/2026: CSV anual fornecido até 25/12, 0,00 SE/CO, S, NE; 289,25 N. Para 26/12–01/01, prevalece IPMO janeiro RV0: 0,06 SE/CO, S, NE; 302,64 N."
     },
     {
       "id": "F030",
@@ -6338,6 +6338,175 @@
       "metodo": "eSignal exibe Old Settle 158.35 e Last 157.25 em 29/12 às 05:25:16 EST. New Settle indisponível. Investing.com histórico confirma valor de 28/12; ICE especificação confirma vencimento. Ajuste direto ICE não disponível; descrição não implica cotação de fechamento de 29/12.",
       "substitui_id": "EVID-20261229-NEWCASTLE",
       "fonte_url_na_coleta": "https://quotes.esignal.com/esignalprod/quote.action?symbol=NCF+27F-ICE&types=stock%2Cindex%2Cfuture%2Cforex%2Cfund"
+    },
+    {
+      "id": "EVID-20261229-PLD-R7",
+      "fonte_id": "F008",
+      "url_documento": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria/resource/3ca83769-de89-4dc5-84a7-0128167b594d",
+      "titulo": "PLD médio diário CCEE em 29/12",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-29",
+      "data_referencia_fim": "2026-12-29",
+      "coletado_em": "2026-12-29",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "SE/CO": 57.31,
+        "S": 57.31,
+        "NE": 57.31,
+        "N": 57.31
+      },
+      "status_validacao": "validado_csv_oficial_fornecido",
+      "metodo": "Última data DIA do CSV; 4 registros, sem duplicidade DIA/SUBMERCADO. Valores coincidem com o PLD horário.",
+      "edicao": "2026-12-29",
+      "substitui_id": "EVID-20261229-PLD",
+      "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
+      "arquivo_validado": {
+        "arquivo": "pld_media_diaria_2026 (6).csv",
+        "sha256": "fae9734e2377e2b7d1c8b4a6de0cede9ae4f5e822d5bda2decfe3e81e377e128",
+        "linhas": 1452,
+        "ultima_data": "2026-12-29",
+        "registros_diarios": 4,
+        "registros_7_dias": 28,
+        "duplicados_chave_data_submercado": 0
+      }
+    },
+    {
+      "id": "EVID-20261229-PLD7-R7",
+      "fonte_id": "F008",
+      "url_documento": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria/resource/3ca83769-de89-4dc5-84a7-0128167b594d",
+      "titulo": "PLD médio dos sete dias CCEE",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-22",
+      "data_referencia_fim": "2026-12-28",
+      "coletado_em": "2026-12-29",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "media": 57.72,
+        "media_sem_arredondar": 57.715714285714284,
+        "registros": 28,
+        "por_dia": {
+          "22/12": 60.15,
+          "23/12": 57.31,
+          "24/12": 57.31,
+          "25/12": 57.31,
+          "26/12": 57.31,
+          "27/12": 57.31,
+          "28/12": 57.31
+        },
+        "submercados": [
+          "SE/CO",
+          "S",
+          "NE",
+          "N"
+        ]
+      },
+      "status_validacao": "validado_csv_oficial_fornecido",
+      "metodo": "Média aritmética sem ponderação de PLD_MEDIA_DIA, 7 dias × 4 submercados, 28 chaves únicas; coincide com R6.",
+      "edicao": "2026-12-29",
+      "substitui_id": "EVID-20261229-PLD7-R6",
+      "fonte_url_na_coleta": "https://dadosabertos.ccee.org.br/dataset/pld_media_diaria",
+      "arquivo_validado": {
+        "arquivo": "pld_media_diaria_2026 (6).csv",
+        "sha256": "fae9734e2377e2b7d1c8b4a6de0cede9ae4f5e822d5bda2decfe3e81e377e128",
+        "linhas": 1452,
+        "ultima_data": "2026-12-29",
+        "registros_diarios": 4,
+        "registros_7_dias": 28,
+        "duplicados_chave_data_submercado": 0
+      }
+    },
+    {
+      "id": "EVID-20261229-EAR-R7",
+      "fonte_id": "F001",
+      "url_documento": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+      "titulo": "EAR observado por subsistema ONS",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-27",
+      "data_referencia_fim": "2026-12-27",
+      "coletado_em": "2026-12-29",
+      "unidade": "% EARmáx",
+      "valor_ou_resumo": {
+        "SE/CO": 61.3041,
+        "S": 86.6553,
+        "NE": 58.0392,
+        "N": 41.4975
+      },
+      "status_validacao": "validado_csv_oficial_fornecido",
+      "metodo": "Maior ear_data; leitura direta de ear_verif_subsistema_percentual; 4 registros únicos, arredondados a duas casas no painel (61,30; 86,66; 58,04; 41,50).",
+      "edicao": "2026-12-29",
+      "substitui_id": "EVID-20261229-EAR-R6",
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/ear-diario-por-subsistema",
+      "arquivo_validado": {
+        "arquivo": "EAR_DIARIO_SUBSISTEMA_2026 (5).csv",
+        "sha256": "19cf583d6c473a1457aa8979b1bdbb9d793d27cc60a2dd4dbb5d17936d127f57",
+        "linhas": 1444,
+        "ultima_data": "2026-12-27",
+        "registros_ultima_data": 4,
+        "duplicados_chave_data_subsistema": 0
+      }
+    },
+    {
+      "id": "EVID-20261229-CMO-CSV-R7",
+      "fonte_id": "F029",
+      "url_documento": "https://dados.ons.org.br/dataset/cmo-semanal",
+      "titulo": "CMO CSV — semana anterior ao IPMO vigente",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-19",
+      "data_referencia_fim": "2026-12-25",
+      "coletado_em": "2026-12-29",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "SE/CO": 0,
+        "S": 0,
+        "NE": 0,
+        "N": 289.25
+      },
+      "status_validacao": "validado_csv_oficial_fornecido",
+      "metodo": "Última din_instante 25/12; quatro subsistemas únicos; val_cmomediasemanal. Evidência histórica, não substitui IPMO janeiro RV0 (26/12–01/01).",
+      "edicao": "2026-12-29",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cmo-semanal",
+      "arquivo_validado": {
+        "arquivo": "CMO_SEMANAL_2026 (5).csv",
+        "sha256": "c4c5e7f71217f6dd533b239481239bbd429f2f12eff35682f5847913e467d013",
+        "linhas": 208,
+        "ultima_data": "2026-12-25",
+        "registros_semana": 4,
+        "duplicados_chave_data_subsistema": 0
+      }
+    },
+    {
+      "id": "EVID-20261229-CVU-CSV-R7",
+      "fonte_id": "F007",
+      "url_documento": "https://dados.ons.org.br/dataset/cvu-usitermica",
+      "titulo": "CVU CSV — PMO dezembro RV3, semana anterior",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-19",
+      "data_referencia_fim": "2026-12-25",
+      "coletado_em": "2026-12-29",
+      "unidade": "R$/MWh",
+      "valor_ou_resumo": {
+        "24": 350.34,
+        "25": 410.4,
+        "26": 522.87,
+        "27": 419.92,
+        "163": 439.61,
+        "167": 434.33,
+        "176": 430.58
+      },
+      "status_validacao": "validado_csv_oficial_fornecido",
+      "metodo": "Última dat_fimsemana 25/12; revisão 3; sete códigos ONS, cada um com exatamente um registro. Evidência histórica, não substitui IPMO janeiro RV0 (26/12–01/01).",
+      "edicao": "2026-12-29",
+      "substitui_id": null,
+      "fonte_url_na_coleta": "https://dados.ons.org.br/dataset/cvu-usitermica",
+      "arquivo_validado": {
+        "arquivo": "CVU_USINA_TERMICA_2026 (8).csv",
+        "sha256": "a1552c9ae2ab6057c56832c4c699eeb427a997f71171cbc9f48636cf8e57bdf2",
+        "linhas": 5290,
+        "ultima_data": "2026-12-25",
+        "registros_monitorados": 7,
+        "codigos_monitorados_unicos": true
+      }
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -7462,7 +7631,7 @@
     "janela_editorial": "23–29/12/2026, corte da manhã; recuperação pontual dos atos de 21/12 não publicados na edição anterior",
     "status": "fechamento_documental_com_ressalvas",
     "evidencias": [
-      "EVID-20261229-PLD",
+      "EVID-20261229-PLD-R7",
       "EVID-20261229-CMO",
       "EVID-20261229-EAR",
       "EVID-20261229-ENA",
@@ -7486,20 +7655,67 @@
       "EVID-20261229-CMSE",
       "EVID-20261229-BANDEIRA",
       "EVID-20261229-CARGA",
-      "EVID-20261229-PLD7-R6",
-      "EVID-20261229-EAR-R6",
+      "EVID-20261229-PLD7-R7",
+      "EVID-20261229-EAR-R7",
       "EVID-20261229-FORWARD52-R6",
-      "EVID-20261229-NEWCASTLE-R6"
+      "EVID-20261229-NEWCASTLE-R6",
+      "EVID-20261229-CMO-CSV-R7",
+      "EVID-20261229-CVU-CSV-R7"
     ],
     "referencias_preservadas": [],
     "lacunas": [
-      "CSV fornecido CMO e CVU até semana 05–11/12; EAR até 06/12; PLD até 08/12. Atualização por documentos oficiais.",
-      "PLD médio semanal 22–28/12 recuperado na grade pública CCEE, 28 registros completos; CSV anual não baixado.",
-      "EAR observado 27/12 recuperado no painel público ONS. CSV atualizado em 28/12 segundo catálogo sem verificação da última linha; aguarda arquivo para conciliação.",
+      "CSV CMO e CVU fornecidos encerram em 25/12/2026; IPMO janeiro RV0 vigente (26/12–01/01) preservado; conciliar CSV da competência de 2027 quando publicado.",
       "Endpoint público Dcide consultado em navegador: semana 52, base 21/12, publicação 22/12. Semana 53 ainda não disponível na resposta; ajuste Newcastle de 28/12 confirmado em distribuidor eSignal de dados ICE, não diretamente na ICE.",
       "Varrredura DOU em índice público, MME, ONS, CCEE, ANEEL, EPE, ANP e dados existentes da triagem INLABS de 28/12; leitura integral de todas as edições de 29/12 não confirmada.",
       "Processos internos sem confirmação nova; preservadas datas anteriores e atualizado regime tributário por despacho."
     ],
-    "revisao_mercado_r6": "29/12: PLD diário, CMO, ENA, sete CVUs, Henry Hub e Brent reconferidos; atualizados PLD semanal, EAR observado, índices forward e Newcastle."
+    "revisao_mercado_r6": "29/12: PLD diário, CMO, ENA, sete CVUs, Henry Hub e Brent reconferidos; atualizados PLD semanal, EAR observado, índices forward e Newcastle.",
+    "revisao_mercado_r7": {
+      "data": "2026-12-29",
+      "escopo": "Conciliação dos quatro CSVs oficiais fornecidos pelo CORE; sem alteração numérica ou editorial dos demais indicadores e módulos.",
+      "csv_validacao": {
+        "PLD": {
+          "arquivo": "pld_media_diaria_2026 (6).csv",
+          "sha256": "fae9734e2377e2b7d1c8b4a6de0cede9ae4f5e822d5bda2decfe3e81e377e128",
+          "linhas": 1452,
+          "ultima_data": "2026-12-29",
+          "registros_diarios": 4,
+          "registros_7_dias": 28,
+          "duplicados_chave_data_submercado": 0
+        },
+        "EAR": {
+          "arquivo": "EAR_DIARIO_SUBSISTEMA_2026 (5).csv",
+          "sha256": "19cf583d6c473a1457aa8979b1bdbb9d793d27cc60a2dd4dbb5d17936d127f57",
+          "linhas": 1444,
+          "ultima_data": "2026-12-27",
+          "registros_ultima_data": 4,
+          "duplicados_chave_data_subsistema": 0
+        },
+        "CMO": {
+          "arquivo": "CMO_SEMANAL_2026 (5).csv",
+          "sha256": "c4c5e7f71217f6dd533b239481239bbd429f2f12eff35682f5847913e467d013",
+          "linhas": 208,
+          "ultima_data": "2026-12-25",
+          "registros_semana": 4,
+          "duplicados_chave_data_subsistema": 0
+        },
+        "CVU": {
+          "arquivo": "CVU_USINA_TERMICA_2026 (8).csv",
+          "sha256": "a1552c9ae2ab6057c56832c4c699eeb427a997f71171cbc9f48636cf8e57bdf2",
+          "linhas": 5290,
+          "ultima_data": "2026-12-25",
+          "registros_monitorados": 7,
+          "codigos_monitorados_unicos": true
+        }
+      },
+      "resultado": "PLD e EAR confirmados integralmente. CMO e CVU conferidos na semana 19–25/12; valores mais recentes do IPMO janeiro RV0 preservados. Links e metodologia atualizados; arquivos brutos não publicados.",
+      "evidencias": [
+        "EVID-20261229-PLD-R7",
+        "EVID-20261229-PLD7-R7",
+        "EVID-20261229-EAR-R7",
+        "EVID-20261229-CMO-CSV-R7",
+        "EVID-20261229-CVU-CSV-R7"
+      ]
+    }
   }
 }
