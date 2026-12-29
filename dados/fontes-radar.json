@@ -6507,6 +6507,29 @@
         "registros_monitorados": 7,
         "codigos_monitorados_unicos": true
       }
+    },
+    {
+      "id": "EVID-20261229-CER-REQUERIMENTO28-R8",
+      "fonte_id": "F019",
+      "url_documento": null,
+      "titulo": "Requerimento Diamante CE-DGE-CORE-00032/2026 — Reequilíbrio do CER CTJL",
+      "data_publicacao": null,
+      "data_referencia_inicio": "2026-12-28",
+      "data_referencia_fim": "2026-12-28",
+      "coletado_em": "2026-12-29",
+      "unidade": null,
+      "valor_ou_resumo": {
+        "processo": "48500.011033/2026-18",
+        "documento": "CE-DGE-CORE-00032/2026",
+        "andamento": "Em 28/12/2026, a Diamante requereu à ANEEL (CE-DGE-CORE-00032/2026) a manutenção da recomposição da Receita Fixa e dos CVUs até 28/02/2027, em razão da decisão do STF que preservou a cobrança de PIS/COFINS em janeiro e fevereiro.",
+        "status": "Status: aguardando republicação do Despacho nº 4.583/2026 e manifestação da ANEEL sobre o requerimento de 28/12/2026.",
+        "prazo_requerido": "2027-02-28"
+      },
+      "status_validacao": "informado_pelo_CORE",
+      "metodo": "Atualização expressamente informada pelo CORE em 29/12/2026. Requerimento e manifestação da ANEEL não consultados de forma independente nesta revisão. Mantidos os documentos públicos anteriores como referências do Despacho nº 4.583/2026.",
+      "edicao": "2026-12-29",
+      "substitui_id": null,
+      "fonte_url_na_coleta": null
     }
   ],
   "campos_obrigatorios_evidencia": [
@@ -7660,14 +7683,15 @@
       "EVID-20261229-FORWARD52-R6",
       "EVID-20261229-NEWCASTLE-R6",
       "EVID-20261229-CMO-CSV-R7",
-      "EVID-20261229-CVU-CSV-R7"
+      "EVID-20261229-CVU-CSV-R7",
+      "EVID-20261229-CER-REQUERIMENTO28-R8"
     ],
     "referencias_preservadas": [],
     "lacunas": [
       "CSV CMO e CVU fornecidos encerram em 25/12/2026; IPMO janeiro RV0 vigente (26/12–01/01) preservado; conciliar CSV da competência de 2027 quando publicado.",
       "Endpoint público Dcide consultado em navegador: semana 52, base 21/12, publicação 22/12. Semana 53 ainda não disponível na resposta; ajuste Newcastle de 28/12 confirmado em distribuidor eSignal de dados ICE, não diretamente na ICE.",
       "Varrredura DOU em índice público, MME, ONS, CCEE, ANEEL, EPE, ANP e dados existentes da triagem INLABS de 28/12; leitura integral de todas as edições de 29/12 não confirmada.",
-      "Processos internos sem confirmação nova; preservadas datas anteriores e atualizado regime tributário por despacho."
+      "Reequilíbrio CER CTJL atualizado por informação do CORE sobre requerimento de 28/12; restante dos processos internos sem confirmação nova."
     ],
     "revisao_mercado_r6": "29/12: PLD diário, CMO, ENA, sete CVUs, Henry Hub e Brent reconferidos; atualizados PLD semanal, EAR observado, índices forward e Newcastle.",
     "revisao_mercado_r7": {
@@ -7716,6 +7740,15 @@
         "EVID-20261229-CMO-CSV-R7",
         "EVID-20261229-CVU-CSV-R7"
       ]
+    },
+    "revisao_processo_r8": {
+      "data": "2026-12-29",
+      "processo": "48500.011033/2026-18",
+      "andamento": "Em 28/12/2026, a Diamante requereu à ANEEL (CE-DGE-CORE-00032/2026) a manutenção da recomposição da Receita Fixa e dos CVUs até 28/02/2027, em razão da decisão do STF que preservou a cobrança de PIS/COFINS em janeiro e fevereiro.",
+      "status": "Status: aguardando republicação do Despacho nº 4.583/2026 e manifestação da ANEEL sobre o requerimento de 28/12/2026.",
+      "origem": "Informação fornecida pelo CORE; sem validação documental independente.",
+      "escopo": "Atualização exclusiva do card Reequilíbrio do CER CTJL; preservados os demais cards e indicadores.",
+      "evidencia": "EVID-20261229-CER-REQUERIMENTO28-R8"
     }
   }
 }
