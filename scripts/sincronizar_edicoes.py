@@ -52,8 +52,9 @@ def normalize_shell(html, current, shell):
     html = re.sub(r'<title>(?!CORE \| IRIS — )([^<]+)</title>', r'<title>CORE | IRIS — \1</title>', html, count=1)
     # Mantém a nomenclatura atual dos módulos, inclusive em edições geradas a partir de modelos antigos.
     html = html.replace("Horizonte Regulatório", "Horizonte de Atividades").replace("Horizonte · ", "Horizonte de Atividades · ")
-    # Atos do Dia permanece exclusivamente no menu lateral.
-    html = ATOS_HEADER.sub("", html)
+    # O atalho Atos do dia deve permanecer ao lado de Edições na edição principal.
+    if current and not ATOS_HEADER.search(html):
+        html = html.replace('</details><button class="btn"', '</details><a class="btn" href="atos.html">Atos do dia</a><button class="btn"', 1)
     if current:
         html = re.sub(r'<span class="use">\s*Uso interno\s*</span>', "", html, flags=re.I)
     return html
