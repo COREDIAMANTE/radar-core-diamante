@@ -7754,6 +7754,11 @@
       "data": "2026-12-29",
       "escopo": "Promoção da Consulta Pública ANP nº 35/2026 para a edição principal, após reconferência da página oficial e do prazo de 07/01/2027.",
       "resultado": "Item incluído exclusivamente por impacto direto na Comercializadora; permanece fora de Atos do Dia e não altera a cadência do workflow diário."
+    },
+    "revisao_10": {
+      "data": "2026-12-29",
+      "escopo": "Correção de interface no cabeçalho: atalho Atos do dia exibido ao lado de Edições, preservando atos.html e o workflow diário independente.",
+      "resultado": "Atalho direto para atos.html visível na edição principal; nenhuma alteração de conteúdo ou cadência do módulo Atos do Dia."
     }
   }
 }
